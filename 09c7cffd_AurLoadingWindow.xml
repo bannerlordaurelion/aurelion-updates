@@ -1,0 +1,89 @@
+<Prefab>
+<!-- Aurelion loading (option C «cinematic», approved by Ahmed 28/11): the approved picture fills the screen; one calm centred block at the foot:
+     the title, the game's status and the percentage, a thin blue progress line, the four steps as small labels, the note and one law of the realm.
+     Small seal and wordmark at the top centre, the live chip at the top left. No panels, no heavy lines. -->
+<Window>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="false" DoNotPassEventsToChildren="true" Sprite="BlankWhiteSquare_9" Color="#0E0D10FF" IsVisible="false" DoNotUseCustomScale="true">
+<Children>
+<LoadingWindowWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1920" SuggestedHeight="1080" ImageName="@LoadingImageName" IsVisible="false" HorizontalAlignment="Center" VerticalAlignment="Center" IsActive="@Enabled" ClipContents="true" DoNotUseCustomScale="true">
+<Children>
+<Widget Id="AurLoadBg" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1968" SuggestedHeight="1128" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="aur_load\bg" DoNotUseCustomScale="true" />
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="180" VerticalAlignment="Top" Sprite="aur_v6\shade_t" DoNotUseCustomScale="true" />
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="520" VerticalAlignment="Bottom" Sprite="aur_v6\shade_b" DoNotUseCustomScale="true" />
+
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="44" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="34" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotUseCustomScale="true">
+<Children>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="240" SuggestedHeight="21" VerticalAlignment="Center" Sprite="aur_v5\wm_aurelion" DoNotUseCustomScale="true" />
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="42" SuggestedHeight="42" VerticalAlignment="Center" MarginLeft="14" Sprite="aur_v5\seal_70" DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+
+<Widget Id="AurLoadChipBox" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="32" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="48" MarginTop="40" Sprite="aur_v6\chip_dk_9" DoNotUseCustomScale="true">
+<Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotUseCustomScale="true">
+<Children>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_b" DoNotUseCustomScale="true" />
+<TextWidget Id="AurLoadChip" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="Aur.V6.Chip" Brush.FontSize="14" Text=" " DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+</Children>
+</Widget>
+
+<Widget Id="AurLoadRight" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="980" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="44" DoNotUseCustomScale="true">
+<Children>
+<ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotUseCustomScale="true">
+<Children>
+<TextWidget Id="AurLoadTitle" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" Brush="Aur.V6.H2C" Text="@TitleText" DoNotUseCustomScale="true" />
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="28" HorizontalAlignment="Center" MarginTop="2" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotUseCustomScale="true">
+<Children>
+<TextWidget Id="AurLoadDesc" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MaxWidth="760" Brush="Aur.V6.StatusC" Brush.FontSize="18" Text="@DescriptionText" DoNotUseCustomScale="true" />
+<TextWidget Id="AurLoadPct" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="12" Brush="Aur.V6.Kick" Brush.FontSize="18" Text=" " DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+<Widget Id="AurLoadBar" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="760" SuggestedHeight="4" HorizontalAlignment="Center" MarginTop="16" Sprite="aur_v6\white" Color="#F7F2E01F" ClipContents="true" DoNotUseCustomScale="true">
+<Children>
+<Widget Id="AurLoadFill" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="10" HorizontalAlignment="Right" Sprite="aur_v6\white" Color="#80AEE8FF" DoNotUseCustomScale="true" />
+</Children>
+</Widget>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="24" HorizontalAlignment="Center" MarginTop="12" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotUseCustomScale="true">
+<Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotUseCustomScale="true">
+<Children>
+<Widget Id="AurStI0" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" VerticalAlignment="Center" Sprite="aur_v5\st_on" IsVisible="false" DoNotUseCustomScale="true" />
+<TextWidget Id="AurStT0" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.L.StDim" Text=" " DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotUseCustomScale="true">
+<Children>
+<Widget Id="AurStI1" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" VerticalAlignment="Center" Sprite="aur_v5\st_on" IsVisible="false" DoNotUseCustomScale="true" />
+<TextWidget Id="AurStT1" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.L.StDim" Text=" " DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotUseCustomScale="true">
+<Children>
+<Widget Id="AurStI2" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" VerticalAlignment="Center" Sprite="aur_v5\st_on" IsVisible="false" DoNotUseCustomScale="true" />
+<TextWidget Id="AurStT2" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.L.StDim" Text=" " DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotUseCustomScale="true">
+<Children>
+<Widget Id="AurStI3" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" VerticalAlignment="Center" Sprite="aur_v5\st_on" IsVisible="false" DoNotUseCustomScale="true" />
+<TextWidget Id="AurStT3" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.L.StDim" Text=" " DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+</Children>
+</ListPanel>
+<TextWidget Id="AurLoadNote" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="820" HorizontalAlignment="Center" MarginTop="16" Brush="Aur.V6.CapC" Brush.FontSize="15" Brush.FontColor="#F7F2E0B3" Text=" " DoNotUseCustomScale="true" />
+<TextWidget Id="AurLoadLaw" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" MarginTop="10" Brush="Aur.V6.Kick" Brush.TextHorizontalAlignment="Center" Text=" " DoNotUseCustomScale="true" />
+<TextWidget Id="AurLoadTip" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="760" HorizontalAlignment="Center" Brush="Aur.V6.CapC" Brush.FontSize="15" Text=" " DoNotUseCustomScale="true" />
+</Children>
+</ListPanel>
+</Children>
+</Widget>
+<AurMotionWidget Mode="load" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="0" SuggestedHeight="0" DoNotAcceptEvents="true" />
+</Children>
+</LoadingWindowWidget>
+</Children>
+</Widget>
+</Window>
+</Prefab>

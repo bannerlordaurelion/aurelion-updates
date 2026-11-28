@@ -1,0 +1,149 @@
+<Prefab>
+  <Window>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_v6\white" Color="#0E0D10FF"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1920" SuggestedHeight="1080" HorizontalAlignment="Center" VerticalAlignment="Center" ClipContents="true" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="2038.4" SuggestedHeight="1164.8" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="aur_bg_hall_dim\bg" DoNotAcceptEvents="true" /><Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_v5\hall_shade" DoNotAcceptEvents="true" /><Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_v6\white" Color="#0E0D108C" DoNotAcceptEvents="true" /><ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="40" IsVisible="@IsLoading" DoNotAcceptEvents="true" StackLayout.LayoutMethod="VerticalTopToBottom"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="220" HorizontalAlignment="Center" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="168" SuggestedHeight="168" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="aur_v5\seal_256" DoNotAcceptEvents="true" /><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="220" HorizontalAlignment="Center" VerticalAlignment="Center" Id="AurChRing0" Sprite="aur_v5\ring_f00" DoNotAcceptEvents="true" /></Children></Widget><TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1300" SuggestedHeight="60" HorizontalAlignment="Center" MarginTop="28" Brush="Aur.V6.H1C" Text="@Title" DoNotAcceptEvents="true" /><TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="760" HorizontalAlignment="Center" MarginTop="8" Brush="Aur.V6.BodyC" Text="@Sub" DoNotAcceptEvents="true" /><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="760" SuggestedHeight="64" HorizontalAlignment="Center" MarginTop="30" Sprite="aur_v6\glass_9" DoNotAcceptEvents="true"><Children><TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Aur.V6.StatusC" Text="@LoadingText" DoNotAcceptEvents="true" /></Children></Widget></Children></ListPanel><ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="56" MarginBottom="36" IsVisible="@IsLoading" DoNotAcceptEvents="true" StackLayout.LayoutMethod="HorizontalRightToLeft"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="38" SuggestedHeight="38" VerticalAlignment="Center" Sprite="aur_v5\seal_70" DoNotAcceptEvents="true" /><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="196" SuggestedHeight="17" VerticalAlignment="Center" MarginRight="12" Sprite="aur_v5\wm_aurelion" AlphaFactor="0.85" DoNotAcceptEvents="true" /></Children></ListPanel><Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsHidden="@IsLoading"><Children>
+<!-- 28/11 b: the approved mockup, closer: the title on the reading side and the live pill opposite; two equal cards, each the
+     chosen people's high-quality painting (the in-game hero is no longer drawn over it); slot pill, name, blue kingdom pill and
+     last-seen pill, four small blue numbers; the chosen card framed in blue. The bar at the foot: back, and the enter button. -->
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="100" VerticalAlignment="Top" MarginTop="34" MarginLeft="66" MarginRight="66" IsVisible="@LangAr" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="1200" HorizontalAlignment="Right" VerticalAlignment="Center" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="56" Brush="Aur.V6.H1" Brush.TextHorizontalAlignment="Right" Text="@Title" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" Brush="Aur.V6.Body" Brush.FontColor="#9A9499FF" Brush.TextHorizontalAlignment="Right" Text="@Sub" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" IsVisible="@NoFront" Brush="Aur.V6.Kick" Brush.TextHorizontalAlignment="Right" Text="@Hint" DoNotAcceptEvents="true" />
+</Children></ListPanel>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_b_9" IsVisible="@HasLive" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_b" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" Brush="Aur.V6.ChipB" Text="@LiveText" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget></Children></Widget>
+</Children></Widget>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="100" VerticalAlignment="Top" MarginTop="34" MarginLeft="66" MarginRight="66" IsVisible="@LangEn" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="1200" HorizontalAlignment="Left" VerticalAlignment="Center" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="56" Brush="Aur.V6.H1" Brush.TextHorizontalAlignment="Left" Text="@Title" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" Brush="Aur.V6.Body" Brush.FontColor="#9A9499FF" Brush.TextHorizontalAlignment="Left" Text="@Sub" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" IsVisible="@NoFront" Brush="Aur.V6.Kick" Brush.TextHorizontalAlignment="Left" Text="@Hint" DoNotAcceptEvents="true" />
+</Children></ListPanel>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Center" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_b_9" IsVisible="@HasLive" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_b" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="Aur.V6.ChipB" Text="@LiveText" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget></Children></Widget>
+</Children></Widget>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="770" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="148" DataSource="{Cards}" StackLayout.LayoutMethod="HorizontalLeftToRight"><ItemTemplate>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="852" SuggestedHeight="770" MarginLeft="18" MarginRight="18" AlphaFactor="@Alpha" PositionYOffset="@Y"><Children>
+<ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.Click="ExecuteCard" IsSelected="@IsBig" UpdateChildrenStates="true" DoNotPassEventsToChildren="true"><Children>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="aur_v6\white" Color="#18161AFF" DoNotAcceptEvents="true" />
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" ClipContents="true" IsVisible="@IsFilled" DoNotAcceptEvents="true"><Children>
+<CharacterCreationCultureVisualBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1370" SuggestedHeight="770" HorizontalAlignment="Center" VerticalAlignment="Center" UseSmallVisuals="false" CurrentCultureId="@CultureId" Layer1Widget="ChArt" Brush="Aur.UI.Clear" DoNotAcceptEvents="true"><Children>
+<ParallaxItemBrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Id="ChArt" Brush="Aur.Cult6.Bg" OneDirectionDuration="6" OneDirectionDistance="0" DoNotAcceptEvents="true" />
+</Children></CharacterCreationCultureVisualBrushWidget>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="470" VerticalAlignment="Bottom" Sprite="aur_v6\shade_b" DoNotAcceptEvents="true" />
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="300" VerticalAlignment="Bottom" Sprite="aur_v6\shade_b" DoNotAcceptEvents="true" />
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="110" VerticalAlignment="Top" Sprite="aur_v6\shade_t" DoNotAcceptEvents="true" />
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_v6\white" Color="#F7F2E0FF" AlphaFactor="@Flash" DoNotAcceptEvents="true" />
+</Children></Widget>
+<ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="80" MarginRight="80" IsVisible="@IsEmpty" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="96" SuggestedHeight="96" HorizontalAlignment="Center" Sprite="aur_v6b\frame_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Aur.V6.Plus" Text="+" DoNotAcceptEvents="true" />
+</Children></Widget>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44" MarginTop="24" Brush="Aur.V6.H2C" Text="@EmptyTitle" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="6" Brush="Aur.V6.BodyC" Text="@EmptySub" DoNotAcceptEvents="true" />
+</Children></ListPanel>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsAr" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="20" MarginTop="20" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_dk_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_b" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="Aur.V6.Chip" Text="@Badge" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget></Children></Widget>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="20" MarginTop="20" IsVisible="@IsBusy" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_g_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_g" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" Brush="Aur.V6.Good" Text="@BusyText" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget></Children></Widget>
+<ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" MarginLeft="34" MarginRight="34" MarginBottom="30" IsVisible="@IsFilled" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="58" Brush="Aur.V6.H1" Brush.TextHorizontalAlignment="Right" Text="@Name" DoNotAcceptEvents="true" />
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" HorizontalAlignment="Right" MarginTop="8" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_b_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.V6.ChipB" Text="@Line" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_dk_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.V6.Chip" Text="@Seen" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget>
+</Children></ListPanel>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="8" IsVisible="@HasAway" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Right" Text="@Away" DoNotAcceptEvents="true" />
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="18" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@Gold" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@GoldL" DoNotAcceptEvents="true" />
+</Children></Widget>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@Troops" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@TroopsL" DoNotAcceptEvents="true" />
+</Children></Widget>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@Renown" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@RenownL" DoNotAcceptEvents="true" />
+</Children></Widget>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@AgeShow" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@AgeL" DoNotAcceptEvents="true" />
+</Children></Widget>
+</Children></ListPanel>
+</Children></ListPanel>
+</Children></Widget>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsEn" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="20" MarginTop="20" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_dk_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_b" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" Brush="Aur.V6.Chip" Text="@Badge" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget></Children></Widget>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="20" MarginTop="20" IsVisible="@IsBusy" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_g_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_g" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="Aur.V6.Good" Text="@BusyText" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget></Children></Widget>
+<ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" MarginLeft="34" MarginRight="34" MarginBottom="30" IsVisible="@IsFilled" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="58" Brush="Aur.V6.H1" Brush.TextHorizontalAlignment="Left" Text="@Name" DoNotAcceptEvents="true" />
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" HorizontalAlignment="Left" MarginTop="8" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_b_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.V6.ChipB" Text="@Line" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="4" MarginRight="4" Sprite="aur_v6\chip_dk_9" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.V6.Chip" Text="@Seen" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget>
+</Children></ListPanel>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="8" IsVisible="@HasAway" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Left" Text="@Away" DoNotAcceptEvents="true" />
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="18" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@Gold" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@GoldL" DoNotAcceptEvents="true" />
+</Children></Widget>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@Troops" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@TroopsL" DoNotAcceptEvents="true" />
+</Children></Widget>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@Renown" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@RenownL" DoNotAcceptEvents="true" />
+</Children></Widget>
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="76" MarginLeft="5" MarginRight="5" Sprite="aur_v6\tile_9" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" MarginTop="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Val" Brush.FontColor="#80AEE8FF" Brush.TextHorizontalAlignment="Center" Text="@AgeShow" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" VerticalAlignment="Bottom" MarginBottom="9" MarginLeft="8" MarginRight="8" Brush="Aur.V6.Cap" Brush.TextHorizontalAlignment="Center" Text="@AgeL" DoNotAcceptEvents="true" />
+</Children></Widget>
+</Children></ListPanel>
+</Children></ListPanel>
+</Children></Widget>
+<BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Aur.V6.CardF" DoNotAcceptEvents="true" />
+</Children></ButtonWidget>
+</Children></Widget>
+</ItemTemplate></ListPanel>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="60" VerticalAlignment="Bottom" MarginLeft="84" MarginRight="84" MarginBottom="72"><Children>
+<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="200" HorizontalAlignment="Right" Brush="Aur.V6.Btn2" Command.Click="ExecuteBack" UpdateChildrenStates="true" DoNotPassEventsToChildren="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Aur.V6.Btn2T" Text="@BackText" DoNotAcceptEvents="true" />
+</Children></ButtonWidget>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" DataSource="{Cards}" StackLayout.LayoutMethod="HorizontalLeftToRight"><ItemTemplate>
+<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="380" IsVisible="@IsBig" Brush="Aur.V6.BtnPr" Command.Click="ExecutePick" IsEnabled="@CanEnter" UpdateChildrenStates="true" DoNotPassEventsToChildren="true"><Children>
+<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Aur.V6.BtnT" Text="@ActionText" DoNotAcceptEvents="true" />
+</Children></ButtonWidget>
+</ItemTemplate></ListPanel>
+</Children></Widget>
+</Children></Widget><Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@Entering" AlphaFactor="@EnterA"><Children><Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_v6\white" Color="#0E0D10FF" AlphaFactor="0.86" DoNotAcceptEvents="true" /><ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="40" DoNotAcceptEvents="true" StackLayout.LayoutMethod="VerticalTopToBottom"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="220" HorizontalAlignment="Center" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="168" SuggestedHeight="168" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="aur_v5\seal_256" DoNotAcceptEvents="true" /><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="220" HorizontalAlignment="Center" VerticalAlignment="Center" Id="AurChRing1" Sprite="aur_v5\ring_f00" DoNotAcceptEvents="true" /></Children></Widget><TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1300" SuggestedHeight="60" HorizontalAlignment="Center" MarginTop="28" Brush="Aur.V6.H1C" Text="@EnterText" DoNotAcceptEvents="true" /></Children></ListPanel></Children></Widget><AurMotionWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="0" SuggestedHeight="0" Mode="chooser" DoNotAcceptEvents="true" /></Children></Widget></Children></Widget>
+  </Window>
+</Prefab>

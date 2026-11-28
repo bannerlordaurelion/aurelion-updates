@@ -1,0 +1,46 @@
+﻿<Prefab>
+  <Window>
+    <!-- Aurelion herald, option ج (approved 28/11): a card with the painting of the player's culture on the left, fading into the night;
+         on the right the realm's date in blue, the greeting, and three pills: the culture, the clan and kingdom, the players online.
+         Slides in, stays a few seconds, leaves by itself. Pass-through: it never takes the mouse. -->
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" DoNotPassEventsToChildren="true">
+      <Children>
+        <Widget Id="AurWCard" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="740" SuggestedHeight="164" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="96" PositionYOffset="@Y" AlphaFactor="@Alpha" DoNotAcceptEvents="true">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_v6\glass_9" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="292" HorizontalAlignment="Left" MarginLeft="2" MarginTop="2" MarginBottom="2" ClipContents="true" DoNotAcceptEvents="true">
+              <Children>
+                <Widget Id="AurWPic" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="296" SuggestedHeight="166" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="aur_load\bg" DoNotAcceptEvents="true" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_cult6\shade_r" DoNotAcceptEvents="true" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="60" HorizontalAlignment="Right" Sprite="aur_cult6\shade_r" DoNotAcceptEvents="true" />
+              </Children>
+            </Widget>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="aur_v6b\frame_9" AlphaFactor="0.55" DoNotAcceptEvents="true" />
+            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="300" MarginRight="30" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="22" Brush="Aur.V6.Kick" Text="@Kicker" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44" MarginTop="2" Brush="Aur.V6.H2" Text="@Title" DoNotAcceptEvents="true" />
+                <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="28" HorizontalAlignment="Right" MarginTop="8" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true">
+                  <Children>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginLeft="6" Sprite="aur_v6\chip_b_9" IsVisible="@HasP1" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="12" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.V6.ChipB" Text="@P1" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginLeft="6" Sprite="aur_v6\chip_dk_9" IsVisible="@HasP2" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="12" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children>
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Aur.V6.Chip" Text="@P2" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget>
+<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginLeft="6" Sprite="aur_v6\chip_dk_9" IsVisible="@HasP3" DoNotAcceptEvents="true"><Children>
+<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="12" StackLayout.LayoutMethod="HorizontalRightToLeft" DoNotAcceptEvents="true"><Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" Sprite="aur_v6\dot_b" DoNotAcceptEvents="true" />
+<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="7" Brush="Aur.V6.Chip" Text="@P3" DoNotAcceptEvents="true" />
+</Children></ListPanel></Children></Widget>
+                  </Children>
+                </ListPanel>
+              </Children>
+            </ListPanel>
+          </Children>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>
