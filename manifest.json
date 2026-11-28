@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 76,
-          "sha256": "05DDC907EBE7CD3EC55E57ADAABEA7D325C9B221A07D5E32ADDF8DFBD8C7A549",
-          "url": "05ddc907_build.json"
+          "sha256": "98235CADB23A674E365D3200EE4AE59C0CB4ED55940933C244B81F4A6589BC28",
+          "url": "98235cad_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 883857,
-          "sha256": "55F6BF938429A40EB11DF2BA79CF6DD73CDE665BF92E33DC72EBA67A063A60F8",
-          "url": "55f6bf93_studio-project.json"
+          "size": 883914,
+          "sha256": "065F516525A074A937BAD7DEA18246580B75352A0B7CDB940A59A93311F077A8",
+          "url": "065f5165_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -70,8 +70,8 @@
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
           "size": 604672,
-          "sha256": "0931BE73D7EAE3510E50350FF2747F98FBE87C99604B0D5D94802B59AA8D695A",
-          "url": "0931be73_Aurelion.Core.dll"
+          "sha256": "6ADCC68D8656943CC3064670AA59ACADA0555CEAD9736A1CCB9DD6968999B4AB",
+          "url": "6adcc68d_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -592,8 +592,38 @@
         {
           "path": "GUI/AurelionScreens/Crafting.xml",
           "size": 52922,
-          "sha256": "B20758F44087486406643DDBC37F0D21FAC496557E9E45F51E0F7D14BCE78E57",
-          "url": "b20758f4_Crafting.xml"
+          "sha256": "014D63533DE0A029FADDB717A551FCDD0BDC4F5FAD1FE1D3DB3C9C75F1E73235",
+          "url": "014d6353_Crafting.xml"
+        },
+        {
+          "path": "GUI/AurelionScreens/CraftingCategory.xml",
+          "size": 18259,
+          "sha256": "29751AE398FA14F5AE09A7C3254D042787103B86A4E021BC21B01F377E7058D1",
+          "url": "29751ae3_CraftingCategory.xml"
+        },
+        {
+          "path": "GUI/AurelionScreens/CraftingHeroPopup.xml",
+          "size": 15930,
+          "sha256": "786078C08659FE12CD1C3DFE0415787942992801D73E80581532DFFAC8ABA26D",
+          "url": "786078c0_CraftingHeroPopup.xml"
+        },
+        {
+          "path": "GUI/AurelionScreens/CraftingHistoryPopup.xml",
+          "size": 9480,
+          "sha256": "8D8215B6896BDF66D175345C1E3AF08FBC66986A444F880B9CB995C4854D33C3",
+          "url": "8d8215b6_CraftingHistoryPopup.xml"
+        },
+        {
+          "path": "GUI/AurelionScreens/CraftingOrderPopup.xml",
+          "size": 18784,
+          "sha256": "3D40B1D6DB7B073E39EA0F7A010C9C8B6A90023DE7ECDF523255D52BD7307869",
+          "url": "3d40b1d6_CraftingOrderPopup.xml"
+        },
+        {
+          "path": "GUI/AurelionScreens/CraftingTemplateSelectionPopup.xml",
+          "size": 7897,
+          "sha256": "D64E22F237B5F10FFC03CA9A94252F6DF9FBE7B0AD381D75711E4587E169C591",
+          "url": "d64e22f2_CraftingTemplateSelectionPopup.xml"
         },
         {
           "path": "GUI/AurelionScreens/DiplomacyPanel.xml",
@@ -747,9 +777,9 @@
         },
         {
           "path": "GUI/AurelionScreens/Inventory.xml",
-          "size": 67380,
-          "sha256": "99094155F50325AF9188682CFAE2740FE44E4784825CC38D4C805DFF8FD23BC9",
-          "url": "99094155_Inventory.xml"
+          "size": 67482,
+          "sha256": "AFF4905693D5A39701011EF0762351542C24BAE7DCA22F42B3B644A21978976A",
+          "url": "aff49056_Inventory.xml"
         },
         {
           "path": "GUI/AurelionScreens/InventoryItemTuple.xml",
@@ -771,9 +801,9 @@
         },
         {
           "path": "GUI/AurelionScreens/MapBar.xml",
-          "size": 23396,
-          "sha256": "BB53C3FD1080AC7E58776700F0294503E8AD334F5F76CF75F4C4C2A148258F23",
-          "url": "bb53c3fd_MapBar.xml"
+          "size": 23212,
+          "sha256": "1DC7CFCAA061E66D9DB73078668897891E7800F512A5EEAC51AAF81BA3BFC2D5",
+          "url": "1dc7cfca_MapBar.xml"
         },
         {
           "path": "GUI/AurelionScreens/MapNotificationItem.xml",
@@ -786,6 +816,12 @@
           "size": 10970,
           "sha256": "FC0457CE0F4D20555E4F811CA6B1CE5BE2A21EA573EFDB60BA9FF4B6F3801DDB",
           "url": "fc0457ce_MultiSelectionQueryPopup.xml"
+        },
+        {
+          "path": "GUI/AurelionScreens/NewCraftedWeaponPopup.xml",
+          "size": 17088,
+          "sha256": "C1BA4F43126C384F7C637FF0DB061FAFC9E5B1EBC1C31D5ADCCF6850968D830F",
+          "url": "c1ba4f43_NewCraftedWeaponPopup.xml"
         },
         {
           "path": "GUI/AurelionScreens/PartyScreen.xml",
@@ -828,6 +864,12 @@
           "size": 3683,
           "sha256": "924A25A71A585A3E8268821BABB4AEEEF8A5696EB567E62965601E0D87C64B13",
           "url": "924a25a7_RecruitTroopPanel.xml"
+        },
+        {
+          "path": "GUI/AurelionScreens/ReservePopup.xml",
+          "size": 4344,
+          "sha256": "50887E9D329E9D8AC873E59389E648F2A26094E47F920BCCCBD9D82B4DD98F0A",
+          "url": "50887e9d_ReservePopup.xml"
         },
         {
           "path": "GUI/AurelionScreens/RundownTooltip.xml",
@@ -904,8 +946,8 @@
         {
           "path": "GUI/AurelionScreens/TownManagement.xml",
           "size": 30688,
-          "sha256": "4ECB12F22DABFBCEEBB0AB700D7DB737B50E53C980C53BBB77914C2591011738",
-          "url": "4ecb12f2_TownManagement.xml"
+          "sha256": "4E3B2D9FAEDA75F74C0A2CCB89D024910865F2A9CE3D4A76E1F6BFF9987E3683",
+          "url": "4e3b2d9f_TownManagement.xml"
         },
         {
           "path": "GUI/AurelionScreens/TruceTuple.xml",
@@ -928,32 +970,32 @@
         {
           "path": "GUI/Brushes/AurelionCulture.xml",
           "size": 10241,
-          "sha256": "4E794B17837D3CD814B589B019308A24E07A487388F1756E02C6AE1D42731B4E",
-          "url": "4e794b17_AurelionCulture.xml"
+          "sha256": "763B12C29A6BC37318F205815E884A7D1EDC7EF99CF25CEFFDAE9B5A30AB5F81",
+          "url": "763b12c2_AurelionCulture.xml"
         },
         {
           "path": "GUI/Brushes/AurelionSlots.xml",
           "size": 6673,
-          "sha256": "CB28F3A463FF75044A0D435151B52D16ACC38B25E424CFAC37BE4EBD141328E1",
-          "url": "cb28f3a4_AurelionSlots.xml"
+          "sha256": "B4E00583D4A714B01C5B802C959425A5184FCCB1E555A9B577F5E89CA493EDB9",
+          "url": "b4e00583_AurelionSlots.xml"
         },
         {
           "path": "GUI/Brushes/AurelionUi.xml",
           "size": 11366,
-          "sha256": "33EBBC3C590BBB8C2709A5EF4E17A6DFC142019772AF90BEACBDCAD22E2C6B84",
-          "url": "33ebbc3c_AurelionUi.xml"
+          "sha256": "1A3D545DFF2C82F7BEC5A83A18EF579A4ABC28F7C27966615BBFD026A3E6EC61",
+          "url": "1a3d545d_AurelionUi.xml"
         },
         {
           "path": "GUI/Brushes/AurelionV5.xml",
           "size": 35077,
-          "sha256": "A1AD425754FDBEB4B3A274FC6654801B1CB2D773EFAE7BCF011F3D206D24F22A",
-          "url": "a1ad4257_AurelionV5.xml"
+          "sha256": "6FBB1C01CA98C61EA4CF41206275C86FE674C607B6520F047E4254F9EBE674D5",
+          "url": "6fbb1c01_AurelionV5.xml"
         },
         {
           "path": "GUI/Brushes/AurelionV6.xml",
-          "size": 42166,
-          "sha256": "75924093AC80CDBDC17826A18E0378F2544EA7ACBC4A14E88CB353C081494BF7",
-          "url": "75924093_AurelionV6.xml"
+          "size": 45775,
+          "sha256": "4FBB14BCC219193DBB2F8128F11F1C67F50122A0893061AFB2EFABE777CEDB3F",
+          "url": "4fbb14bc_AurelionV6.xml"
         },
         {
           "path": "GUI/Brushes/CoopButtons.xml",
@@ -1197,21 +1239,21 @@
         },
         {
           "path": "GUI/SpriteSheets/aur_skin2_1.png",
-          "size": 159020,
-          "sha256": "6422366847B5CBE212F00553C9BFAF78D8D42DEAE655A2E69FE89E318C160EFB",
-          "url": "64223668_aur_skin2_1.png"
+          "size": 158913,
+          "sha256": "C91BA369EACDB9A7FF283D43180B031A32C5A82E08D4BB817811BF4B883E0576",
+          "url": "c91ba369_aur_skin2_1.png"
         },
         {
           "path": "GUI/SpriteSheets/aur_skin_1.png",
-          "size": 19984,
-          "sha256": "4331236976FE47EF240A358AFD9A09A77EADB44945BA32DB3E1A2525FA217C5E",
-          "url": "43312369_aur_skin_1.png"
+          "size": 19806,
+          "sha256": "31950ECF8B2B95C53DCDFB07E251AC9F7F3D1623C44BC7081556AADD2D92C4F6",
+          "url": "31950ecf_aur_skin_1.png"
         },
         {
           "path": "GUI/SpriteSheets/aur_slot_1.png",
-          "size": 764176,
-          "sha256": "A431C47DCB096393485FE6B49008AEA2FBBA4EE49AEF8620506C752029959B18",
-          "url": "a431c47d_aur_slot_1.png"
+          "size": 763638,
+          "sha256": "5E53CA8E43BB37C5AC293B2996BD370E0C4629605BC8C66D99287035511FDBCC",
+          "url": "5e53ca8e_aur_slot_1.png"
         },
         {
           "path": "GUI/SpriteSheets/aur_throne_1.png",
@@ -1227,9 +1269,9 @@
         },
         {
           "path": "GUI/SpriteSheets/aur_v5_1.png",
-          "size": 1583187,
-          "sha256": "4EF0F9586BB8CB65DA444FA180A79AE745792FF8F5FBC1A57A0BEE786978CD31",
-          "url": "4ef0f958_aur_v5_1.png"
+          "size": 1581606,
+          "sha256": "0EE5B4F6181377BC4C86B360D781A8649B951A60B2FEADCDDC26CD266B52710C",
+          "url": "0ee5b4f6_aur_v5_1.png"
         },
         {
           "path": "GUI/SpriteSheets/aur_v6b_1.png",
@@ -1239,9 +1281,9 @@
         },
         {
           "path": "GUI/SpriteSheets/aur_v6_1.png",
-          "size": 37746,
-          "sha256": "2EEEE1479671FC571D973760A71922874EC324331258DB13969C067A08C87D53",
-          "url": "2eeee147_aur_v6_1.png"
+          "size": 39013,
+          "sha256": "A0233B6BF9B633046B89E785AA8D47196281174E06A6418F5A4B719738577B21",
+          "url": "a0233b6b_aur_v6_1.png"
         },
         {
           "path": "GUI/SpriteSheets/palette-navy.txt",
