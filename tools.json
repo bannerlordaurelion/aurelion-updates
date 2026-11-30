@@ -1,4 +1,4 @@
 {
-  "studio": { "version": "1.1.9830.37585", "url": "https://github.com/bannerlordaurelion/aurelion-updates/releases/download/aurelion-tools/AurelionStudio-1.1.9830.37585.exe", "sha256": "77D81E7010E0562536A1C8D04D197B723F1C5371EDE2A5DF9C9FA5DFFE722F91" },
+  "studio": { "version": "1.2.9830.26682", "url": "https://github.com/bannerlordaurelion/aurelion-updates/releases/download/aurelion-tools/AurelionStudio-1.2.9830.26682.exe", "sha256": "E9B4299919B4B267E34418BA31E6C69DF9C222DEDCD22C510CF19A6B17E2B748" },
   "publisher": { "version": "1.1.9822.1410", "url": "AurelionPublisher-1.1.9822.1410.exe", "sha256": "7A45812F5F707CCDB450144A0102BA2A098A943165194DE1DC683E27BFD28A0F" }
 }
