@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 76,
-          "sha256": "FC10FC71E38464551292442E56D4EC1D832FABAF97EF48A194779CAA0DDAE38C",
-          "url": "fc10fc71_build.json"
+          "sha256": "32080941FEF4CE0403BED3C4DCF7866B8EA18E8819177C659C256F834BA5E621",
+          "url": "32080941_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 984505,
-          "sha256": "AC6D7972F1F9F30B679F471AEA7ABE2D06939947F27006FEAE313F8F325C3036",
-          "url": "ac6d7972_studio-project.json"
+          "size": 1022036,
+          "sha256": "D934B01A40428E184CD17D9A2E98C4A03A3778E31E2BC1DC79E31CA72F90C431",
+          "url": "d934b01a_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 634368,
-          "sha256": "EC0B26A38B7326C240BBB0A2BED01DCDD079A80AAC9DB3991F6E601046D01F94",
-          "url": "ec0b26a3_Aurelion.Core.dll"
+          "size": 652288,
+          "sha256": "552DCB076BABB0663A4EF62FBADF020AF793777F77DB87E4A4801EAB3D55AA4E",
+          "url": "552dcb07_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -722,12 +722,6 @@
           "url": "b9046025_aur_bg_hall_dim_1.png"
         },
         {
-          "path": "GUI/SpriteSheets/aur_bg_hall_dim_1.png.b64",
-          "size": 1853092,
-          "sha256": "33D16959D02B9149641BA5F9586DB2EAC39C84BE436B1BCE330FB298066AF1F7",
-          "url": "33d16959_aur_bg_hall_dim_1.png.b64"
-        },
-        {
           "path": "GUI/SpriteSheets/aur_cult5_1.png",
           "size": 6875380,
           "sha256": "F3C670B6E52EA088B1A0C1924DE5C9F202A45BCF926FC71A83E24BBAB4BE4FFE",
@@ -738,12 +732,6 @@
           "size": 14443770,
           "sha256": "16CCFD4A164F219E2A430E672E2CA33E7A1EB0DCF85A14303ECBDED5177DB739",
           "url": "16ccfd4a_aur_cult6_1.png"
-        },
-        {
-          "path": "GUI/SpriteSheets/aur_cult6_1.png.b64",
-          "size": 19250668,
-          "sha256": "4CD0901A05101CF561CFEB91EB7A22ADF9DDC3336FB7BCA6EFFD6A805BBCFBAD",
-          "url": "4cd0901a_aur_cult6_1.png.b64"
         },
         {
           "path": "GUI/SpriteSheets/aur_font_bold_1.png",
@@ -800,34 +788,16 @@
           "url": "9efcf96a_aur_v5_1.png"
         },
         {
-          "path": "GUI/SpriteSheets/aur_v5_1.png.b64",
-          "size": 1981716,
-          "sha256": "CE55F8D2647B36072940141A1A46E3C1A5CC4C2FACC88EBAEEE24CFAB60FD8FF",
-          "url": "ce55f8d2_aur_v5_1.png.b64"
-        },
-        {
           "path": "GUI/SpriteSheets/aur_v6b_1.png",
           "size": 8977,
           "sha256": "AF8B44EFCCE81F3C3EDEFAF99EA0C1A2877F94005781F96CDAEF6B2447483C15",
           "url": "af8b44ef_aur_v6b_1.png"
         },
         {
-          "path": "GUI/SpriteSheets/aur_v6b_1.png.b64",
-          "size": 4276,
-          "sha256": "19F31998ABD61180B0EF618C6296BEDD0EE61EB41175FD3DACA2E58C8E1E6149",
-          "url": "19f31998_aur_v6b_1.png.b64"
-        },
-        {
           "path": "GUI/SpriteSheets/aur_v6_1.png",
           "size": 34286,
           "sha256": "3B9C39519BC6D61D6AC7A09D77F010E6C4AC1C8981378063EA015629666CD2E4",
           "url": "3b9c3951_aur_v6_1.png"
-        },
-        {
-          "path": "GUI/SpriteSheets/aur_v6_1.png.b64",
-          "size": 38024,
-          "sha256": "8EC63EE0877614256CCE74C34F6F669405AE0C26295F915692A6557CE1D85BD7",
-          "url": "8ec63ee0_aur_v6_1.png.b64"
         },
         {
           "path": "GUI/Sprites/AurelionSpriteData.xml",
