@@ -13,9 +13,9 @@
     "website": ""
   },
   "launcher": {
-    "version": "1.3.14",
-    "url": "BannerlordAurelion-1.3.14.exe",
-    "sha256": "6C602C4346D4D951D2EF40382E54C429D1FB90F90BA4A37B28030B7B7364C252"
+    "version": "1.3.15",
+    "url": "BannerlordAurelion-1.3.15.exe",
+    "sha256": "722197933265A81926EB1BAE544C26CA3BD86BD417EE831405A8B03A62A074BA"
   },
   "cleanExtraFiles": true,
   "modules": [
@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 76,
-          "sha256": "57EA7A107F84CD25CF060A0999AB01572F63C22682D7BAC233D6AC18C24FCE61",
-          "url": "57ea7a10_build.json"
+          "sha256": "2CE19CA085CEE682BC1D7D196E1E2D4D20AB7CFCF52F02CBFC44C8F41874839C",
+          "url": "2ce19ca0_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 1066056,
-          "sha256": "6422AEA8576E6C2BAA2B7684BBE62516A416836C11C45D8908431F42AF8C2C3B",
-          "url": "6422aea8_studio-project.json"
+          "size": 1082800,
+          "sha256": "C6FA7D241CC0278EFBD25576C9B9A49DB3A9FB65E6B0BF46C84C9CA60351EB7D",
+          "url": "c6fa7d24_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 674304,
-          "sha256": "9155891F401F7034A9F3FF7D953DCC864BE76133ACE9EF146FD8CBAA04053A39",
-          "url": "9155891f_Aurelion.Core.dll"
+          "size": 683520,
+          "sha256": "4608BBFD2A7A99065D9B7F827E108A9DDC528DE252F26EF2C6916D37E75A5608",
+          "url": "4608bbfd_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
