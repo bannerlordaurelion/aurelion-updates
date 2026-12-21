@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "CFE63748D7F9CD44C171A1C89C9FE45BD4FA0B95DBAD9D29569D474E51469B91",
-          "url": "cfe63748_build.json"
+          "sha256": "2F120CCA1E0EB3C6BD2548BC29FFA0E32CA0D251B904D5EDB64A2696FE9F46CC",
+          "url": "2f120cca_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 2865086,
-          "sha256": "05EAC97FA5C7D8E1DD852898E1034699FF225367F838D1B810DA2ADB81CD1965",
-          "url": "05eac97f_studio-project.json"
+          "size": 2899728,
+          "sha256": "AE537BFCA66850C7079CEC3D07E749B3D31550AA324F3527655FD7FF3FEECA01",
+          "url": "ae537bfc_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 1799168,
-          "sha256": "DB0184CAEC6A191992FDDD8E7A93841D6239309B4B3C4A9FE3F1BFFECA9747A4",
-          "url": "db0184ca_Aurelion.Core.dll"
+          "size": 1815552,
+          "sha256": "8C923B4308FB12AABD53FF4CBA25C182E061D09DFAF3922EDE5629FE59AFC761",
+          "url": "8c923b43_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -616,8 +616,8 @@
         {
           "path": "GUI/Prefabs/AurelionRealm.xml",
           "size": 67897,
-          "sha256": "8C3628A4AC32750BE6A251ABC67767117C292C267288196F49E555061686BF17",
-          "url": "8c3628a4_AurelionRealm.xml"
+          "sha256": "0704A554D5E4F0800063EB25D54AB2FEEE9B6CA0FFABA2059A30079BB7CE888E",
+          "url": "0704a554_AurelionRealm.xml"
         },
         {
           "path": "GUI/Prefabs/AurSlots.xml",
@@ -923,6 +923,1136 @@
       "sources": [
         {
           "type": "github"
+        }
+      ]
+    },
+    {
+      "id": "RBM",
+      "folder": "RBM",
+      "name": "(RBM) Realistic Battle Mod Bannerlord",
+      "version": "v4.8.6",
+      "files": [
+        {
+          "path": "bin/Win64_Shipping_Client/0Harmony.dll",
+          "size": 2461696,
+          "sha256": "7B9E756306FA3D7620E02A857C8927A6AB04973F9BD8A77D3866700A6DEAC55C",
+          "url": "7b9e7563_0Harmony.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/0Harmony.pdb",
+          "size": 758756,
+          "sha256": "6860BCAE95778F31972980F5C3F84DFFA7F10EEF95402E703535CD29CF50D359",
+          "url": "6860bcae_0Harmony.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/0Harmony.xml",
+          "size": 299018,
+          "sha256": "5ACC36197D7A82C8DB7B98F6C9C8179369866AB9B126E4443D84466059E16899",
+          "url": "5acc3619_0Harmony.xml"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBM.dll",
+          "size": 78336,
+          "sha256": "8459A40AD399ED357510B559CE482D94F848B6BB6A0B6819B7E92A4F2B3C131D",
+          "url": "8459a40a_RBM.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBM.pdb",
+          "size": 157184,
+          "sha256": "6AB63CE0A824445AA54C38DEAC8EB715B0C1F2FB3E93EEC4E20305E4D504A974",
+          "url": "6ab63ce0_RBM.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMAI.dll",
+          "size": 1309184,
+          "sha256": "F6AD3FDBFD03459E500BDDFD8D24114222B6F3E56EAE4FF1A393F9F993A3E212",
+          "url": "f6ad3fdb_RBMAI.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMAI.pdb",
+          "size": 2631168,
+          "sha256": "6DF23CE970CC5EEB468F6BA12E48C03A501BAA70D9BFA93798CBC4DFA762407D",
+          "url": "6df23ce9_RBMAI.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMAutoResolve.dll",
+          "size": 195072,
+          "sha256": "532EEFFC878853FD4513D6B00B7E67828C3BBA19C677DBE732EA0B9DA067540F",
+          "url": "532eeffc_RBMAutoResolve.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMAutoResolve.pdb",
+          "size": 347648,
+          "sha256": "64C0B78EF9ABF8178332FA108C57DD63189A76B0EFAAFDB7288A7F740BE941F2",
+          "url": "64c0b78e_RBMAutoResolve.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMCampaign.dll",
+          "size": 999936,
+          "sha256": "44CB06564B4E73B2CF5F597C987704175F143E9072910CB42D2BF871AE032886",
+          "url": "44cb0656_RBMCampaign.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMCampaign.pdb",
+          "size": 2129408,
+          "sha256": "CDBF24EF019EF3E9F0E05F71F93D22388FC301F9E4F343E350C31DCDCB3A35A2",
+          "url": "cdbf24ef_RBMCampaign.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMCombat.dll",
+          "size": 204288,
+          "sha256": "DC3E6D3BA0B6CBB81BF97E0F59BF5B8AB2F16787DDBB1D2349D2CCB676A14E01",
+          "url": "dc3e6d3b_RBMCombat.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMCombat.pdb",
+          "size": 460288,
+          "sha256": "5F14D2B02AE42B291C6BD8F125497E62C4BFBE17E10576E596D59BAF4F86E2FD",
+          "url": "5f14d2b0_RBMCombat.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMConfig.dll",
+          "size": 251904,
+          "sha256": "B936E4E8C55BD05B1F8F7F2DD9C3B29ECBF2DDBC52DF0D87CF09C6612E38DC64",
+          "url": "b936e4e8_RBMConfig.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMConfig.pdb",
+          "size": 339456,
+          "sha256": "BAD2EA3E7E579C1A13CBE0C918285AFB91488E9E191093622A966822D52AE3E3",
+          "url": "bad2ea3e_RBMConfig.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMStance.dll",
+          "size": 74240,
+          "sha256": "55F15A9462E36D00CCBA3EAAFCBF6EC24F12C5BD6724DCFE80BA6D3354E4639F",
+          "url": "55f15a94_RBMStance.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMStance.pdb",
+          "size": 171520,
+          "sha256": "8FF561939D9C6E0058EDC527B7CF5840FACA18F7169D5D3EACE7674E2D8F9F84",
+          "url": "8ff56193_RBMStance.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMTournament.dll",
+          "size": 22528,
+          "sha256": "B3D436AA99B4399B5C8E13D14B421397D6B8F91B2ED3900C1FF9A39738140AA1",
+          "url": "b3d436aa_RBMTournament.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/RBMTournament.pdb",
+          "size": 44544,
+          "sha256": "31761E0F7A326097D3D0378354D44C3350DF57E096C6B947B391FF762D69C90A",
+          "url": "31761e0f_RBMTournament.pdb"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "size": 41700,
+          "sha256": "4243A4F1B0EE0F47AFB0019204351A2094DA2A365575CF25D993AB66962D13C2",
+          "url": "4243a4f1_CHANGELOG.md"
+        },
+        {
+          "path": "GUI/Brushes/CombatUI.xml",
+          "size": 4923,
+          "sha256": "ECC0C261F101071BD2541B1A3C6A2FDBCBEFFBADB0E54A9A019A727DC423492C",
+          "url": "ecc0c261_CombatUI.xml"
+        },
+        {
+          "path": "GUI/Brushes/RBMChangelog.xml",
+          "size": 3627,
+          "sha256": "7C6CB40315CE07D898021836AA63A093048B4E83C045F958D3F29CD1A4734D98",
+          "url": "7c6cb403_RBMChangelog.xml"
+        },
+        {
+          "path": "GUI/Brushes/RBMLedger.xml",
+          "size": 4597,
+          "sha256": "523EA87A410C6BD7792F041D8CDD559B0B28B6632A5A73693FBF5756273FB290",
+          "url": "523ea87a_RBMLedger.xml"
+        },
+        {
+          "path": "GUI/Prefabs/BattleStats.xml",
+          "size": 10531,
+          "sha256": "D182FF74A3056C01CF365265098BFF908EF74D39DF90C0A5D489B6B6AF67C240",
+          "url": "d182ff74_BattleStats.xml"
+        },
+        {
+          "path": "GUI/Prefabs/CombatUI.xml",
+          "size": 14895,
+          "sha256": "1758DF3AF83D0C6037F392F5E3E7C959EA7353922024811C381B0EA55137BB35",
+          "url": "1758df3a_CombatUI.xml"
+        },
+        {
+          "path": "GUI/Prefabs/CustomBattleHint.xml",
+          "size": 1040,
+          "sha256": "A093C8F1D84209984EC924595C989AE3769F217D9901EB13F2F9E3A4B90ECC6C",
+          "url": "a093c8f1_CustomBattleHint.xml"
+        },
+        {
+          "path": "GUI/Prefabs/PlayerArmorStatus.xml",
+          "size": 2346,
+          "sha256": "15C6A2C13B5D7291833F2EE7CA0A64067BAAF411CE909E619F83ACE18C559F5A",
+          "url": "15c6a2c1_PlayerArmorStatus.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMChangelog.xml",
+          "size": 9711,
+          "sha256": "63A1F16CA677EFB69B55A164D3A58DB6B86FEB3B41F4065C50E0D4BA51C1375C",
+          "url": "63a1f16c_RBMChangelog.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMChangelogBadge.xml",
+          "size": 4071,
+          "sha256": "D3032DBBF8A133B98B3A0DAEB23B513459AA4648DB816B5CD89AE4935718A6A4",
+          "url": "d3032dbb_RBMChangelogBadge.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMConfig.xml",
+          "size": 257565,
+          "sha256": "2F30507ED799B0BEA5812062C52076E968868BFD79C885518E757224EABBCF9B",
+          "url": "2f30507e_RBMConfig.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMFrontlineDebug.xml",
+          "size": 1408,
+          "sha256": "4AE7AB57A85B0437F06C066B6C0BB352154D99E694F82269DD4D5227433AA315",
+          "url": "4ae7ab57_RBMFrontlineDebug.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMLedger.xml",
+          "size": 102457,
+          "sha256": "2526DA49909E138405E3D3AC8DFC98A0A9A8E4F1B847E794275DE9659B6BCD66",
+          "url": "2526da49_RBMLedger.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMNavigableDebug.xml",
+          "size": 6470,
+          "sha256": "5B8082BC79364062C558ADAD5AADC30C200E811B498872E685EF7430283662B7",
+          "url": "5b8082bc_RBMNavigableDebug.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMPowerTooltip.xml",
+          "size": 3386,
+          "sha256": "F9E48AFCC872D236ED4DDA44A868B37EAC2788E2284553E02E84D0B5F6792E4F",
+          "url": "f9e48afc_RBMPowerTooltip.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMRangedAimArc.xml",
+          "size": 1815,
+          "sha256": "0E97FD884D6E4AA08894E6CF5359E0DFAA36BFB14403650459AE9A5751179BD1",
+          "url": "0e97fd88_RBMRangedAimArc.xml"
+        },
+        {
+          "path": "GUI/Prefabs/RBMTerrainFeatures.xml",
+          "size": 6788,
+          "sha256": "03FF14AF8DDA08E0BB0D0ED6CD4E90F6BFEB615E314F114924693FE2CAB3725B",
+          "url": "03ff14af_RBMTerrainFeatures.xml"
+        },
+        {
+          "path": "GUI/Prefabs/SimulationBattlePanel.xml",
+          "size": 14976,
+          "sha256": "73DE4CC2D26481773AF02DFBBE7AD255A78E18F670D14C9D1DFCC2BD73AF3AF9",
+          "url": "73de4cc2_SimulationBattlePanel.xml"
+        },
+        {
+          "path": "GUI/Prefabs/UnitStatus.xml",
+          "size": 2595,
+          "sha256": "BC4F9C87BD6BFC88C9150A748A72C67E2A1294765FA97C9AEC03833D17BF01E2",
+          "url": "bc4f9c87_UnitStatus.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/language_data.xml",
+          "size": 264,
+          "sha256": "F3286ACF5149E197AB29A4989944CAE235D52CE42B9AA1C9F05DF61D43838397",
+          "url": "f3286acf_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/LOC-cns.xml",
+          "size": 19391,
+          "sha256": "5A0360C8348F836407C291CBEF048F37549B3D56302CC791DD850565D8CFA567",
+          "url": "5a0360c8_LOC-cns.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/language_data.xml",
+          "size": 342,
+          "sha256": "81AFE3E3FF2A0B97290F8E59E52EBC9CC3C8DD0A42593E513178ADBBB5F4309A",
+          "url": "81afe3e3_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/LOC-fre.xml",
+          "size": 23843,
+          "sha256": "531FF03D926F3B627C0EA72D9BF05D838A844C3FAA3832418230F2881701DE9C",
+          "url": "531ff03d_LOC-fre.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/language_data.xml",
+          "size": 240,
+          "sha256": "F6CBA3D3D93C17E2A347FBA6A3952A758B6146F7BFA7163AB9D2BADF7E20093F",
+          "url": "f6cba3d3_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/LOC-jpn.xml",
+          "size": 24290,
+          "sha256": "605A1988161AE04216C5F264FECDEA7F05FE5960B190D5D19F9E7B0F83ED449B",
+          "url": "605a1988_LOC-jpn.xml"
+        },
+        {
+          "path": "ModuleData/Languages/LOC-eng.xml",
+          "size": 133412,
+          "sha256": "97B2EC5E23380415E9F0CCC348B027D24E80EB82AA0ACF128853A21844DBA48B",
+          "url": "97b2ec5e_LOC-eng.xml"
+        },
+        {
+          "path": "ModuleData/Languages/read_me.txt",
+          "size": 2145,
+          "sha256": "561D801EE7AFBE6DD0A320D16B733848C67A04E13F197911F49A435003AA0A29",
+          "url": "561d801e_read_me.txt"
+        },
+        {
+          "path": "ModuleData/Languages/TR/language_data.xml",
+          "size": 324,
+          "sha256": "67EA66B74316835FC575F160CF7230CA287B050A442B3E272918F107D405AD65",
+          "url": "67ea66b7_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/TR/LOC-tur.xml",
+          "size": 23050,
+          "sha256": "C02CBBD013976F12E01F5D3263ED56257DFC03FAF7ACB076A7C0316954EFC6C3",
+          "url": "c02cbbd0_LOC-tur.xml"
+        },
+        {
+          "path": "ModuleData/module_sounds.xml",
+          "size": 20418,
+          "sha256": "F7334A83D060687528D507150270F9FF45C7C25E9B07AFAE40FE5E86E32AF7AA",
+          "url": "f7334a83_module_sounds.xml"
+        },
+        {
+          "path": "ModuleData/project.mbproj",
+          "size": 764,
+          "sha256": "E6F6F2EEF6EAEFB38F176CEB51AA67928AF9A9D632404B0C13FCCF8814C024A6",
+          "url": "e6f6f2ee_project.mbproj"
+        },
+        {
+          "path": "ModuleData/RBMAI_module_strings.xml",
+          "size": 5059,
+          "sha256": "0FF5D6D884DF87F87D2A80C5490A23A60A59EE116ABCA97D7341C506E370BF56",
+          "url": "0ff5d6d8_RBMAI_module_strings.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_arm_armors.xml",
+          "size": 12689,
+          "sha256": "B7B3B1428086366915769E886A4E4605BFB4C898801943F235ECC4788B726D83",
+          "url": "b7b3b142_RBMCombat_arm_armors.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_arrow_visuals.xml",
+          "size": 65260,
+          "sha256": "F884B3643D86DA153D132926F9422A04BCC85AF4D91E8D5FF523E0F73CDFA757",
+          "url": "f884b364_RBMCombat_arrow_visuals.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_axe_pieces.xml",
+          "size": 31502,
+          "sha256": "EB7A1A1B3F9D0512D64D5821B8B2EE0F1C2683934E0F5A1328EFC54C9834EC52",
+          "url": "eb7a1a1b_RBMCombat_axe_pieces.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_body_armors.xml",
+          "size": 105961,
+          "sha256": "8A37CFEDA749B8155DD01AE0AF849A09BC63C001E394F872C65A7A6EAA2C9E1E",
+          "url": "8a37cfed_RBMCombat_body_armors.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_couched_lances.xml",
+          "size": 42999,
+          "sha256": "60101415328F83ABD5928B1A008872BD92ED5D877C4DA7059B8C76C222239D9A",
+          "url": "60101415_RBMCombat_couched_lances.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_gladius.xml",
+          "size": 16893,
+          "sha256": "6441C3A7266BBE68A19F52A4518474740DD5FD2C33A1CBD40202BC4C618C4C5C",
+          "url": "6441c3a7_RBMCombat_gladius.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_head_armors.xml",
+          "size": 115945,
+          "sha256": "07B92C7598FFAD36BD3411A16F9E16C37AC59DB26CDCC6E6CCFDB86035052D0C",
+          "url": "07b92c75_RBMCombat_head_armors.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_horses.xml",
+          "size": 67936,
+          "sha256": "3DF6C8EE2A2EB9FA0087EC8D6ED2E6EEC8F418AF254505665B1E6AF9AF1F8BA1",
+          "url": "3df6c8ee_RBMCombat_horses.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_horse_armors.xml",
+          "size": 22559,
+          "sha256": "553A7819030002CB8190CD6DB72575C6CAA4B8D9587B041964DFD9543B3EA0A5",
+          "url": "553a7819_RBMCombat_horse_armors.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_item_holsters.xml",
+          "size": 4799,
+          "sha256": "4563241DDAB4F00FD3DC296E3961850820D84C165DC67B4C87F666AD48D82406",
+          "url": "4563241d_RBMCombat_item_holsters.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_item_modifiers.xml",
+          "size": 40551,
+          "sha256": "E40128CCFCAD22D0B08D704CED570F8C64D44E04E89380373EA67029A9CC20BF",
+          "url": "e40128cc_RBMCombat_item_modifiers.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_lances.xml",
+          "size": 36623,
+          "sha256": "1D32843E872116B5014BBDB6EA04205E9F9761AEB8C22939A35ADD15709B64A0",
+          "url": "1d32843e_RBMCombat_lances.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_leg_armors.xml",
+          "size": 14009,
+          "sha256": "6405474348541582A0B3949F70DDCE6F0976FEC1A1402F742B6BA3EE22AC5254",
+          "url": "64054743_RBMCombat_leg_armors.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_lord_equipment_sets.xml",
+          "size": 148330,
+          "sha256": "054E247513A1585E02B417FCD586619608657BE1728E717095D58F97359CC533",
+          "url": "054e2475_RBMCombat_lord_equipment_sets.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_mace_pieces.xml",
+          "size": 31229,
+          "sha256": "0877D010E0E7E8E67BD2E6F3BA9BBC703853025E83D6835EC868EFC02526ABDB",
+          "url": "0877d010_RBMCombat_mace_pieces.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_no_bastard_axes.xml",
+          "size": 66110,
+          "sha256": "BF70F9E49C9ADFC2FA9E35DF7E7A659979032FB747B4B6E0746017C181A11DDA",
+          "url": "bf70f9e4_RBMCombat_no_bastard_axes.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_ranged.xml",
+          "size": 54786,
+          "sha256": "A28304E1D1D28669CD6F37CE9602C37374B1EABAE2EE6FCC12ECB3BA3066D1D8",
+          "url": "a28304e1_RBMCombat_ranged.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_shields.xml",
+          "size": 135156,
+          "sha256": "932ABC4E791E214AE4CF7356B5D76D2FBE0F8E4E38801A8EF712720AD9323747",
+          "url": "932abc4e_RBMCombat_shields.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_shoulder_armors.xml",
+          "size": 31832,
+          "sha256": "E2A848639CD23F0EFC0E6E56A68D7E778687B084EC109041915023E32D3C2F65",
+          "url": "e2a84863_RBMCombat_shoulder_armors.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_siege_engines.xml",
+          "size": 7394,
+          "sha256": "9C114F9249D507C85808141557AD47C2AAAE2B954CA5C2F86B65A1B579EB898C",
+          "url": "9c114f92_RBMCombat_siege_engines.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_siege_ranged.xml",
+          "size": 16600,
+          "sha256": "D8610BFAB5200D5280986E2D25CDE9C9DC56C75B571DE0DFF17ED979DBDEA791",
+          "url": "d8610bfa_RBMCombat_siege_ranged.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_sword_blades.xml",
+          "size": 116976,
+          "sha256": "1A133A3F039573F46B1ABA29D69AD53BE898A58818A2CF67C534E7FF4CD87C5D",
+          "url": "1a133a3f_RBMCombat_sword_blades.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_sword_pieces.xml",
+          "size": 175,
+          "sha256": "6F2A8E1EE75D036BDA0E7D952EE524C1B19CE383F4EAE0F2DBF41E2AE8996FD5",
+          "url": "6f2a8e1e_RBMCombat_sword_pieces.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_unit_overhaul.xml",
+          "size": 937173,
+          "sha256": "A6F212A22D302566BAC54A144B3FC76EB671926592CB8897D46EA515008A7160",
+          "url": "a6f212a2_RBMCombat_unit_overhaul.xml"
+        },
+        {
+          "path": "ModuleData/RBMCombat_weapon_descriptions.xml",
+          "size": 194445,
+          "sha256": "6C2F0C16EE2A32F13A4CD2E72EEA55A55AE548FC638E5DC979B6418135E84818",
+          "url": "6c2f0c16_RBMCombat_weapon_descriptions.xml"
+        },
+        {
+          "path": "ModuleData/RBMEconomyCombat_ranged.xml",
+          "size": 54841,
+          "sha256": "03BB80CBB248A09A870E440BDF7C7344E16CF3405172DA8DC4F9E7E047438F9A",
+          "url": "03bb80cb_RBMEconomyCombat_ranged.xml"
+        },
+        {
+          "path": "ModuleData/RBMEconomy_module_strings.xml",
+          "size": 1468,
+          "sha256": "7D549106061D9B8DAAB56B5D1BB245CEB0CE3FC29E0928C513834FCA47AD0A60",
+          "url": "7d549106_RBMEconomy_module_strings.xml"
+        },
+        {
+          "path": "ModuleData/RBMEconomy_patrols.xml",
+          "size": 16912,
+          "sha256": "6E2DA4EB8343823562FDA9BA6016DFF8A3FBF84710BCF677312AFA99768A4D5B",
+          "url": "6e2da4eb_RBMEconomy_patrols.xml"
+        },
+        {
+          "path": "ModuleData/RBMEconomy_trade_goods.xml",
+          "size": 7010,
+          "sha256": "5FC28B91D73BB08735258740E90B1BAC88B158DFF1DBD0EFFC7B424BF4BFD6EA",
+          "url": "5fc28b91_RBMEconomy_trade_goods.xml"
+        },
+        {
+          "path": "ModuleData/RBMEconomy_workshops_artisans.xml",
+          "size": 92281,
+          "sha256": "B7772053EC123A1D80B94DF44CCB3EAB840071D12ABCA164F468865C82315252",
+          "url": "b7772053_RBMEconomy_workshops_artisans.xml"
+        },
+        {
+          "path": "ModuleData/RBM_action_sets.xml",
+          "size": 839,
+          "sha256": "C7ACA8CB788C0FC7DA03FECA681F645F92B1DE301CE79F86A92DE4BB8B460BE0",
+          "url": "c7aca8cb_RBM_action_sets.xml"
+        },
+        {
+          "path": "ModuleData/RBM_custom_battle_skill_sets.xml",
+          "size": 6528,
+          "sha256": "7E167C5A4E0E6969C2E85AAF3A2BEEB0A10A802C37BDDECF75D8E1D962D734F8",
+          "url": "7e167c5a_RBM_custom_battle_skill_sets.xml"
+        },
+        {
+          "path": "ModuleData/RBM_native_parameters_tweaks.xml",
+          "size": 1882,
+          "sha256": "ED4070BD7339890678998BB152B798FBBC90259C014EF46F183C8CB73156E42B",
+          "url": "ed4070bd_RBM_native_parameters_tweaks.xml"
+        },
+        {
+          "path": "ModuleData/RBM_spear_combat_parameters.xml",
+          "size": 146936,
+          "sha256": "FE84594F2BF193C3E771E1FE01AE2510D67864376237DE64313BBC426CCE52D4",
+          "url": "fe84594f_RBM_spear_combat_parameters.xml"
+        },
+        {
+          "path": "ModuleData/RBM_spear_managed_core_parameters.xml",
+          "size": 6816,
+          "sha256": "8F758A2ABD51A1171679A03E099777AD9B31548F3022D2316B58AA3464125E3F",
+          "url": "8f758a2a_RBM_spear_managed_core_parameters.xml"
+        },
+        {
+          "path": "ModuleData/rbm_troop_perks.xml",
+          "size": 35078,
+          "sha256": "0EEEEB455FD39A75C9D3615791A3DB9367B32B80C3EC29A08E3CCB236BC06C59",
+          "url": "0eeeeb45_rbm_troop_perks.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/aserai_castle_002_19.xml",
+          "size": 24072,
+          "sha256": "9F7A422D028140736784E3F2001050FB073B7953AE357B87CE41BB322400F4DE",
+          "url": "9f7a422d_aserai_castle_002_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/aserai_castle_002_21.xml",
+          "size": 23703,
+          "sha256": "6D1D63B2E227938C9B42A793BF92975D100017DE4DFD34C60BE76B1B1753AD40",
+          "url": "6d1d63b2_aserai_castle_002_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/aserai_castle_002_25.xml",
+          "size": 23285,
+          "sha256": "7E93367CFD466A644B9FD85AD4FD7008A2C943446F9D2FB01577EA8792309F81",
+          "url": "7e93367c_aserai_castle_002_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_castle_a_19.xml",
+          "size": 19797,
+          "sha256": "88B8730E951F8EC18A1FCC4DB8EE764941A08B015725C522BAF1F09EBCA58A62",
+          "url": "88b8730e_battania_castle_a_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_castle_a_21.xml",
+          "size": 23532,
+          "sha256": "716FAA11A42F395015804FB4EBC9FC6AAA2179A050764AD6E00D6BCE0DEA5383",
+          "url": "716faa11_battania_castle_a_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_castle_a_25.xml",
+          "size": 24044,
+          "sha256": "A00C9DAA0DE4994DD9684F51A340634EFDB60C3DEB8A19AD5187167B16396030",
+          "url": "a00c9daa_battania_castle_a_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_castle_b_35.xml",
+          "size": 18574,
+          "sha256": "541EC4BEC3D051CB58C5745517D70B43DF52D260058516E285FE3B4548607635",
+          "url": "541ec4be_battania_castle_b_35.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_castle_b_37.xml",
+          "size": 23045,
+          "sha256": "45E2D9A507CDA63C9627368A7514D650BDD52FB3430BAB74EC9721CC08850C7C",
+          "url": "45e2d9a5_battania_castle_b_37.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_castle_b_41.xml",
+          "size": 23255,
+          "sha256": "E1585ED66082776B19EA1E56E0D75E2B5396BAB8E0811A445E1C55A51909C4A2",
+          "url": "e1585ed6_battania_castle_b_41.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_town_d_35.xml",
+          "size": 23704,
+          "sha256": "0B02AAFBBB1870C6521746BA27BC0122D0293427913DE96D5F7BE6A73DCCFC58",
+          "url": "0b02aafb_battania_town_d_35.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_town_d_37.xml",
+          "size": 20714,
+          "sha256": "5BF24ECCA0650928A4E75996925753521C86C700413BCBB9AC9D8FDC4CE4F350",
+          "url": "5bf24ecc_battania_town_d_37.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/battania_town_d_41.xml",
+          "size": 22676,
+          "sha256": "659BDB0EE6D8A806AB4E0989E4D25DC3ECB81CA2E7BF7A69BDD04F0F39EB8F1F",
+          "url": "659bdb0e_battania_town_d_41.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_004_35.xml",
+          "size": 22051,
+          "sha256": "0F711C0AC13B897724DFFE65753CE4E17FAD67361BF089D49CD95870EE3DDEB0",
+          "url": "0f711c0a_empire_castle_004_35.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_004_37.xml",
+          "size": 23928,
+          "sha256": "66DAF6CE87C82584F128DC9AFE2547EA7B0B4AF4D84B856CE08335CC5FF1AC0A",
+          "url": "66daf6ce_empire_castle_004_37.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_004_41.xml",
+          "size": 24434,
+          "sha256": "4FD31DDA324B4AF3C48144F8D3D557745914E6CA0C58A377C71DED6140001D39",
+          "url": "4fd31dda_empire_castle_004_41.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_b_19.xml",
+          "size": 18612,
+          "sha256": "BA930F546DF188D8B1900DE159D40911F720F4D7C66089A7B0BB3651B5CC1F36",
+          "url": "ba930f54_empire_castle_b_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_b_21.xml",
+          "size": 16975,
+          "sha256": "956044F44862C145248D6F9428140E92247AEDD52C84003A3425269D93275031",
+          "url": "956044f4_empire_castle_b_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_b_25.xml",
+          "size": 18681,
+          "sha256": "2B6144655174A356E51A664109921309C382C9D92BBBACF1B80ECD8F96431ECB",
+          "url": "2b614465_empire_castle_b_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_c_19.xml",
+          "size": 22276,
+          "sha256": "4BFC6B22BAD3A6BFCF8C05A2415A87F1B68BE66E02701A3227B8A096C59F4D92",
+          "url": "4bfc6b22_empire_castle_c_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_c_21.xml",
+          "size": 21197,
+          "sha256": "9C28A2819ACEA276062987D9EE231D036B18F8F4533E854D00A782C5C42D6F67",
+          "url": "9c28a281_empire_castle_c_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_c_25.xml",
+          "size": 24945,
+          "sha256": "929C551B6EC7DF4471A457FA306303681D6D642C1F75E4CB4034E9C7ADCE9B31",
+          "url": "929c551b_empire_castle_c_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_f_19.xml",
+          "size": 20027,
+          "sha256": "CECFFBB60F84F155EAF7ADFAFC0D22B6675A6EF60CFBE4F5DBD195F4F1A9E8C6",
+          "url": "cecffbb6_empire_castle_f_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_f_21.xml",
+          "size": 20374,
+          "sha256": "881962ADC184C9BCBA1136EEB5629BD27C88EE4E76CF78F323AF75EBAF2A5F5C",
+          "url": "881962ad_empire_castle_f_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_f_25.xml",
+          "size": 11117,
+          "sha256": "2A735C3777CD20DFB819F9EC3A4BF775FE2DCB3599424FAA49251A8D5C9777D7",
+          "url": "2a735c37_empire_castle_f_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_g_35.xml",
+          "size": 25245,
+          "sha256": "0FBE469411D95D15F62387364C5F7C8A4B16CAEE40723B83B84017D22AC6F7CB",
+          "url": "0fbe4694_empire_castle_g_35.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_castle_g_41.xml",
+          "size": 22508,
+          "sha256": "213EB02FA73F8753FADEC46A61E6F8B8DB0D86FC5E621F9F0FD694AE03F0DDA7",
+          "url": "213eb02f_empire_castle_g_41.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_siege_001_19.xml",
+          "size": 20844,
+          "sha256": "FDC1204AD244DEAF589AA6A61F3C31F5A477658D7CFD2E6845BA24C49A14F5D3",
+          "url": "fdc1204a_empire_siege_001_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_siege_001_21.xml",
+          "size": 22178,
+          "sha256": "6446218D939EFB1EBEFCC175DC132F0B8CA6E6E9A17AF7857024277CF60D603C",
+          "url": "6446218d_empire_siege_001_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_siege_001_25.xml",
+          "size": 23237,
+          "sha256": "6E13EABB7290630A972EA0804701947BF46BA4CC36A7CC76DBB4F55B02EA372A",
+          "url": "6e13eabb_empire_siege_001_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_d_19.xml",
+          "size": 21584,
+          "sha256": "84922908B7DEDE54AD3FDF3D560792792F46AC91E090D81C08F6CAB93DDB85C3",
+          "url": "84922908_empire_town_d_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_d_21.xml",
+          "size": 19979,
+          "sha256": "21207792C54AB74118747AD04711FEE76E35711787751AA0C754A48BCFB65221",
+          "url": "21207792_empire_town_d_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_d_25.xml",
+          "size": 24160,
+          "sha256": "810334E2EB7A72D7D2F1BBDB169AA5D7EF3C6D43A78CDA1B3FF37EDD10FBCB90",
+          "url": "810334e2_empire_town_d_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_f_35.xml",
+          "size": 20935,
+          "sha256": "3001180398780054D05309DCAA1AD07A2991F5E3C772809C9C21E7C7D3521BD9",
+          "url": "30011803_empire_town_f_35.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_f_37.xml",
+          "size": 21544,
+          "sha256": "68E97904487017BCAC9E1EE78FEF69920006CE99DEA4036D571DA6F4B4B35CE7",
+          "url": "68e97904_empire_town_f_37.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_f_41.xml",
+          "size": 22018,
+          "sha256": "D8262327E595828A9946213AF63D045AF502AE25CC7AC9D73A8E16D5CBB96277",
+          "url": "d8262327_empire_town_f_41.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_g_19.xml",
+          "size": 22177,
+          "sha256": "239384FAFC4E1D7BFA4973F6F098D13204486B5A6BA7BFB308B05F6C12C8E28E",
+          "url": "239384fa_empire_town_g_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_g_21.xml",
+          "size": 20788,
+          "sha256": "A39F6C164BB2F935FC67382B343A11AAE722C4A849FD53CCA94FA2205F1AB079",
+          "url": "a39f6c16_empire_town_g_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/empire_town_g_25.xml",
+          "size": 23851,
+          "sha256": "77822DE7059D22AEAE3FE0CCB1DCBD4CABF157AF0BE54BC22D581B0D0D86B647",
+          "url": "77822de7_empire_town_g_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/khuzait_town_g_19.xml",
+          "size": 20129,
+          "sha256": "063797C3B6CB2ADD37355F745190E053DBA1C8157C33E3847B66A6EC457E2ABE",
+          "url": "063797c3_khuzait_town_g_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/khuzait_town_g_21.xml",
+          "size": 23705,
+          "sha256": "3D086F438B328F96FD98F3795095CBAB7B3100438E2782E99E770AAC5DE792DC",
+          "url": "3d086f43_khuzait_town_g_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/khuzait_town_g_25.xml",
+          "size": 21936,
+          "sha256": "265296B3B9F7A022BA6DC5DE3EAC98CD64231AF07CEAFE41CEE00B1016784180",
+          "url": "265296b3_khuzait_town_g_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_castle_003_19.xml",
+          "size": 18870,
+          "sha256": "4AEBBB0A1C6EABC1A9E428C65596C8701FEA0788AF97A6FC033D028E454F60DC",
+          "url": "4aebbb0a_sturgia_castle_003_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_castle_003_21.xml",
+          "size": 20044,
+          "sha256": "5F39E0EEFEEA30DF2FECCABCCA8EAFDF2E8BB4CBE7B0538D79947D52F3F7FF00",
+          "url": "5f39e0ee_sturgia_castle_003_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_castle_003_25.xml",
+          "size": 21698,
+          "sha256": "9E7CA1B11A49B47FF283270DD2EB3A90C5E4A625DE1F4A4AE830479471BE4DC7",
+          "url": "9e7ca1b1_sturgia_castle_003_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_castle_siege_001_19.xml",
+          "size": 20921,
+          "sha256": "6B0177A7D71B89EC110631B7DE66E9CA96035FCB7E43A55DF28A41B1E83BA5B0",
+          "url": "6b0177a7_sturgia_castle_siege_001_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_castle_siege_001_21.xml",
+          "size": 21211,
+          "sha256": "3B493CD081A4BBA513CCD0367E6C9018AA65AE781B3D9A400A6E4CED26C3D85B",
+          "url": "3b493cd0_sturgia_castle_siege_001_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_castle_siege_001_25.xml",
+          "size": 21878,
+          "sha256": "AC8CD6A42CC6E45240E0C14142625CA82F0482458D3E401CD7CCCF264878A4AC",
+          "url": "ac8cd6a4_sturgia_castle_siege_001_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_town_g_19.xml",
+          "size": 22411,
+          "sha256": "C7595CCC462B2A3C7A5BE137AC3448684F24977B2558900EBB83F5D4E6BB5071",
+          "url": "c7595ccc_sturgia_town_g_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_town_g_21.xml",
+          "size": 22317,
+          "sha256": "6D6CE6CF4FC73399345A4717B92626FB2958FD9583E2E9ECF12458E55D3FBEE3",
+          "url": "6d6ce6cf_sturgia_town_g_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/sturgia_town_g_25.xml",
+          "size": 24052,
+          "sha256": "BE898667113B0ED562D55F1DA9711AA38524CDDD6BA198F4C3C86A2A1F00AFCD",
+          "url": "be898667_sturgia_town_g_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/vlandia_castle_005a_19.xml",
+          "size": 22280,
+          "sha256": "9A818509BC32061FA86A6E47DA1985469054E80FB7FBAC512C81A6857A3823BE",
+          "url": "9a818509_vlandia_castle_005a_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/vlandia_castle_005a_21.xml",
+          "size": 27262,
+          "sha256": "0D975C13587691D43D94A8A9223E2E8FE8E22F30907D4342A05A93A5ACDC3F44",
+          "url": "0d975c13_vlandia_castle_005a_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/vlandia_castle_005a_25.xml",
+          "size": 25041,
+          "sha256": "F2A6639FB6227D2195EA7E852ECA4E92F9AD7C0C3FA637099DF1CD35D0217BA5",
+          "url": "f2a6639f_vlandia_castle_005a_25.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/vlandia_castle_b_19.xml",
+          "size": 22826,
+          "sha256": "ED6E52ACA7278F0B8D140AD97F6FAB95A14A04DD369A50B431A701893A0C7EC7",
+          "url": "ed6e52ac_vlandia_castle_b_19.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/vlandia_castle_b_21.xml",
+          "size": 23383,
+          "sha256": "299F3B65C51DB1713C9B21D9544B1906E56632B6374DF6D099B079599A9B7121",
+          "url": "299f3b65_vlandia_castle_b_21.xml"
+        },
+        {
+          "path": "ModuleData/scene_positions/vlandia_castle_b_25.xml",
+          "size": 22451,
+          "sha256": "1AAB502B1C93FC7D548C4B14A20C4A9911C0CCFC9371235EDC3E5249688B313D",
+          "url": "1aab502b_vlandia_castle_b_25.xml"
+        },
+        {
+          "path": "ModuleSounds/horn_battle_1.ogg",
+          "size": 44931,
+          "sha256": "B67066561843A0CF409FED53C4FD565D20A9721F3416CBBBFC13D508B55CA776",
+          "url": "b6706656_horn_battle_1.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_d_1.ogg",
+          "size": 68325,
+          "sha256": "6D97D44D62F6538CB82090BA6A155F0EC957AD5F6CAF9E35331781C7137FBFDF",
+          "url": "6d97d44d_horn_d_1.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_d_2.ogg",
+          "size": 38321,
+          "sha256": "CB5D273E6FCBD621C2F87685E67876F1AE07F2411E9BB94638A44A641E7A0780",
+          "url": "cb5d273e_horn_d_2.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_shofar_1.ogg",
+          "size": 55937,
+          "sha256": "2A4E4FEFB9155B9C536C412070ECC3FAFC944B3378E074872794134092B89E68",
+          "url": "2a4e4fef_horn_shofar_1.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_shofar_2.ogg",
+          "size": 24364,
+          "sha256": "DBBF384ACB0CE56F447AA4B0D0A40290DA68A2B818137377DF90010F98EFDE5A",
+          "url": "dbbf384a_horn_shofar_2.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_shofar_3.ogg",
+          "size": 26473,
+          "sha256": "DE7E898A2C7609BAE10690F51B572851B7C4161E1422566070F8DA34957170E1",
+          "url": "de7e898a_horn_shofar_3.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_shofar_4.ogg",
+          "size": 16699,
+          "sha256": "426A550F5887CEE693CE1EFDD315E5AC029CAA0F34AA4C7E9EE5061C63B26B6C",
+          "url": "426a550f_horn_shofar_4.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_shofar_5.ogg",
+          "size": 52786,
+          "sha256": "0FE90CF332D86372AFB9F6AE90802EF94E18F742963EF6E0C99A8714728729D0",
+          "url": "0fe90cf3_horn_shofar_5.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_shofar_6.ogg",
+          "size": 24307,
+          "sha256": "6DA2DF5A86CDBB78094FA904C530012EE7269DA84F819274ED7F7F90B64CD56B",
+          "url": "6da2df5a_horn_shofar_6.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_1.ogg",
+          "size": 26637,
+          "sha256": "F7A21F4B9012FC44FC8EF6E1492E698FEF80E014DE58F72E7A237A15D9DD74DC",
+          "url": "f7a21f4b_horn_viking_1.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_10.ogg",
+          "size": 31443,
+          "sha256": "F1625E8785552D5C8D199FDD7F7B801810AE56FFC1760ABAB19609EE84546B07",
+          "url": "f1625e87_horn_viking_10.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_11.ogg",
+          "size": 28589,
+          "sha256": "FAAAC6EBC7EDE9E67FBA1217300BD52AE019DDE9A7BAC6D6AE6D7BFCD2A083CD",
+          "url": "faaac6eb_horn_viking_11.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_12.ogg",
+          "size": 23806,
+          "sha256": "59A0D074CA7AD7C563C49B7A3109D5E859EBDFD41DAC65AD0B6145177470001A",
+          "url": "59a0d074_horn_viking_12.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_2.ogg",
+          "size": 24512,
+          "sha256": "1E83EE761EC478D6F4D41255FA95927936E0186F259C9F4C2C77448C868CD994",
+          "url": "1e83ee76_horn_viking_2.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_3.ogg",
+          "size": 28392,
+          "sha256": "21A54280E1E033850DFB9464DC71E1A5DD2E9330A9B39409C264B8EECCA23381",
+          "url": "21a54280_horn_viking_3.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_4.ogg",
+          "size": 27355,
+          "sha256": "8BAA6C9B7B6FD366A847389E32B08092EB28A6BAB601A040FC2AA004D3FC9DAC",
+          "url": "8baa6c9b_horn_viking_4.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_5.ogg",
+          "size": 22489,
+          "sha256": "A6280864B2F4C0439366D2572B5A33E957240C65FBC998478FE3503CB754ED49",
+          "url": "a6280864_horn_viking_5.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_6.ogg",
+          "size": 25302,
+          "sha256": "7A128AECD579BFFB2C790C4EEDA16BF57C97CA3FD69620CC44300D6326E0F5FD",
+          "url": "7a128aec_horn_viking_6.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_7.ogg",
+          "size": 26299,
+          "sha256": "863C8EC243A384DED397A7E03F85F59EFACADCDAE7C52BA5D4E5FB0DE0D84BF4",
+          "url": "863c8ec2_horn_viking_7.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_8.ogg",
+          "size": 28861,
+          "sha256": "4D168143751A2605910411D09CEFA1C7D09542C5FA2A9E3CFB04C23DA2CC6D9F",
+          "url": "4d168143_horn_viking_8.ogg"
+        },
+        {
+          "path": "ModuleSounds/horn_viking_9.ogg",
+          "size": 29351,
+          "sha256": "8089B562FC8DE1CC9BDDE1714840D90CB2169D073FAB2CECC1AE5D14027FE513",
+          "url": "8089b562_horn_viking_9.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_1.ogg",
+          "size": 12006,
+          "sha256": "E8C878605B6B96087075129E4430E229351D21DE0332E9122DFC3AB5E6DF064C",
+          "url": "e8c87860_march_crowd_1.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_10.ogg",
+          "size": 11714,
+          "sha256": "267E36A825DE702CADE394CBD2506B2E0A416578CF185CEA1E6C38851BDC92A6",
+          "url": "267e36a8_march_crowd_10.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_11.ogg",
+          "size": 11686,
+          "sha256": "0B79A99330B1CA40141B7D75543256CA780A13E8CE216632C8821BF1817EC5CF",
+          "url": "0b79a993_march_crowd_11.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_12.ogg",
+          "size": 11733,
+          "sha256": "0C941FE0A783BFCCF1FED50858DED4665ECEA92825BA15105CD335092847503A",
+          "url": "0c941fe0_march_crowd_12.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_13.ogg",
+          "size": 11671,
+          "sha256": "A5D0220C4881880A4243D7C0700AEE529519535B71FD390EE84BFD4857EC969F",
+          "url": "a5d0220c_march_crowd_13.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_14.ogg",
+          "size": 11712,
+          "sha256": "0ED67F98528B8729AABDDEAFE4BCE17385DFDC5DE130D47B39A71BD40E4B593F",
+          "url": "0ed67f98_march_crowd_14.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_15.ogg",
+          "size": 11659,
+          "sha256": "B2F91116E7F83D4CF3C444C337290A3F150D8017498DDE1FD7CF3A647C9D1694",
+          "url": "b2f91116_march_crowd_15.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_16.ogg",
+          "size": 11537,
+          "sha256": "D3894DD9F95D71708CE1CC316DF387CAE32E4FCB3AC435DA8CCD1034973127BA",
+          "url": "d3894dd9_march_crowd_16.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_17.ogg",
+          "size": 11816,
+          "sha256": "134AFD17F83AF536F434672A178D8207553C8A85AD4E9DFA5FD25AF5E9BB2E7E",
+          "url": "134afd17_march_crowd_17.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_18.ogg",
+          "size": 11604,
+          "sha256": "8C15F9F1F90895C9A1603E2DA46AC8D1328F8BA328D0CD751CEAB3284F32C6A1",
+          "url": "8c15f9f1_march_crowd_18.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_19.ogg",
+          "size": 11642,
+          "sha256": "84068B1D31046F7571F134ED48FC2A34121E068A24FAA1C14922EA0D80090764",
+          "url": "84068b1d_march_crowd_19.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_2.ogg",
+          "size": 12026,
+          "sha256": "D349E9F12A6CEB2E513B044769FF22C499F0FB972B6695E3B6DC57FEF2F9A3BB",
+          "url": "d349e9f1_march_crowd_2.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_20.ogg",
+          "size": 11677,
+          "sha256": "E9E87A143412C040D256E77BD26A40561949744CB6988AFEE853898D72A63EF6",
+          "url": "e9e87a14_march_crowd_20.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_21.ogg",
+          "size": 11680,
+          "sha256": "AC3F1C3245919B1F2C7B3315466BB6488C7530407879398FA6D6E9F04CC2F7AF",
+          "url": "ac3f1c32_march_crowd_21.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_22.ogg",
+          "size": 11682,
+          "sha256": "25F4B6AB31C80124D68850E98A3DEE8BE88B338EEF2A15FA7488C9149A649EA9",
+          "url": "25f4b6ab_march_crowd_22.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_3.ogg",
+          "size": 11861,
+          "sha256": "BD0C18D69BE08107F6B83BB8398E9103B7EECA20D9921A7D3959E88E14EEC095",
+          "url": "bd0c18d6_march_crowd_3.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_4.ogg",
+          "size": 11871,
+          "sha256": "13FD4AB6DD970B352EB3257364159899777882C12DC4A64AB90C461C46AA9DC8",
+          "url": "13fd4ab6_march_crowd_4.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_5.ogg",
+          "size": 11768,
+          "sha256": "A3CEC0D2E47F1702D01E5953DA278F4396BBF7D66ED9D6B6AC229EB14F4DA2E6",
+          "url": "a3cec0d2_march_crowd_5.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_6.ogg",
+          "size": 11792,
+          "sha256": "1534EAE6A79A37E61403FD65F0F2A4F82280F1BC6182ABF8229495863686C570",
+          "url": "1534eae6_march_crowd_6.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_7.ogg",
+          "size": 11782,
+          "sha256": "EF5ACDDA2C410E743D04B8948169D26AFF6D72D1B05140DD7B17E42262158079",
+          "url": "ef5acdda_march_crowd_7.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_8.ogg",
+          "size": 11699,
+          "sha256": "E91DE25A2FF9FFEB4EEEEDC27AD13F444597FDEB0C8BAA5A294A193F695B2613",
+          "url": "e91de25a_march_crowd_8.ogg"
+        },
+        {
+          "path": "ModuleSounds/march_crowd_9.ogg",
+          "size": 11637,
+          "sha256": "2C94F34F7AFBCB7895B491498F4E38C1AD0C39EFF89A5F699CA7579D99DCAF9E",
+          "url": "2c94f34f_march_crowd_9.ogg"
+        },
+        {
+          "path": "SubModule.xml",
+          "size": 9490,
+          "sha256": "3529D6410AA738F1642B30FE3BC236CC563C36C923FDB08D85AC1043581368E4",
+          "url": "3529d641_SubModule.xml"
         }
       ]
     }

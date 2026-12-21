@@ -1,0 +1,1140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  RBM troop perks: hero perks for regular (non-hero) troops.
+
+  Format
+    <TroopPerks>
+      <Troop id="troop_string_id">        the troop's id, as in spnpccharacters.xml (e.g. vlandian_sharpshooter)
+        <Perk id="PerkStringId"/>          one per perk; any number
+      </Troop>
+    </TroopPerks>
+
+  Perk ids are the perk's StringId: the skill name followed by the perk name, no spaces, as in vanilla's
+  DefaultPerks (e.g. CrossbowSteady, CrossbowWindWinder, BowRapidFire, BowMountedArchery, RidingSagittarius,
+  OneHandedShieldBearer, AthleticsIgnorePain, PolearmFootwork, TwoHandedStrongGrip). War Sails perks use their
+  own ids (e.g. ShipwrightsInsight). The perk icon files in SandBox/GUI/SandBoxSpriteData.xml (SPPerks\<id>) list
+  them all.
+
+  How it works
+    - A listed perk counts as owned by that troop in battle, with its normal vanilla effect. Nothing on the
+      campaign map changes. Needs RBM Combat and the Troop Perks setting (RBM Configuration > Combat).
+    - Only PERSONAL perk effects do anything: a troop is never a captain, party leader, quartermaster or
+      governor, so the captain/party/leader halves of a perk are ignored. A perk with no personal effect at
+      all does nothing.
+    - Entries are not inherited along the upgrade tree: list each troop that should have a perk.
+    - Heroes (lords, companions, the player) are ignored; they have their own perks.
+    - The troop's perks are listed in its tooltip and on its encyclopedia page.
+    - Unknown troop or perk ids are skipped and reported in the game log (rgl_log), as are perks below.
+    - Other modules can ship their own ModuleData/rbm_troop_perks.xml; all active modules' files are merged.
+
+  Perks that do NOT work for troops (troop-perk audit, v1.5.4; full list with reasons in
+  tools/TroopPerkEditor/audit/README.md of the RBM repository):
+    Hero or player only (never checked for a troop): BowHorseMaster, CrossbowMountedCrossbowman,
+      TwoHandedProjectileDeflection, TwoHandedBaptisedInBlood, ThrowingRunningThrow, BowEagleEye,
+      ThrowingFocus, CrossbowLongShots, RidingWellStraped, AthleticsDurable, AthleticsSteady, AthleticsStrong,
+      VigorousSmith, StrongSmith, EnduringSmith, WeaponMasterSmith, MedicineMinisterOfHealth,
+      ShipwrightsInsight (War Sails).
+    Campaign only (map, trade, persuasion, smithing, post-battle healing): every personal Charm and Trade
+      perk, the smithing-screen Smithing perks (all but CraftingSharpenedEdge/SharpenedTip), and the
+      off-battlefield personal perks of Roguery, Leadership, Medicine, Tactics and Athletics (e.g.
+      RogueryScarface, LeadershipPresence, MedicineWalkItOff, TacticsBesieged, AthleticsStamina), plus Arr
+      and Resilience (War Sails).
+    Removed by RBM for everyone: OneHandedArrowCatcher (RBM fixes the shield's missile catch size).
+    Perks with no personal effect at all (captain, party leader, governor, ... only) also do nothing.
+  AthleticsMightyBlow is only given to a troop with Athletics above 250 (skipped otherwise, and logged): its HP
+  bonus is (Athletics skill - 250), so below that a troop would lose hit points.
+
+  Example (not active):
+    <Troop id="vlandian_sharpshooter">
+      <Perk id="CrossbowSteady"/>
+      <Perk id="CrossbowWindWinder"/>
+    </Troop>
+-->
+<TroopPerks>
+  <Troop id="aserai_recruit">
+    <Perk id="ThrowingQuickDraw"/>
+  </Troop>
+  <Troop id="aserai_mameluke_soldier">
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="aserai_tribesman">
+    <Perk id="ThrowingQuickDraw"/>
+  </Troop>
+  <Troop id="aserai_youth">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="RidingNimbleStead"/>
+  </Troop>
+  <Troop id="beni_zilal_tier_1">
+    <Perk id="OneHandedToBeBlunt"/>
+  </Troop>
+  <Troop id="jawwal_tier_1">
+    <Perk id="ThrowingHunter"/>
+  </Troop>
+  <Troop id="aserai_skirmisher">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowBodkin"/>
+  </Troop>
+  <Troop id="aserai_footman">
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="OneHandedWrappedHandles"/>
+  </Troop>
+  <Troop id="aserai_mameluke_axeman">
+    <Perk id="AthleticsFury"/>
+    <Perk id="TwoHandedHeadBasher"/>
+  </Troop>
+  <Troop id="aserai_mameluke_regular">
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="ThrowingSaddlebags"/>
+  </Troop>
+  <Troop id="aserai_militia_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="aserai_militia_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="mercenary_2">
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="aserai_tribal_horseman">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="ThrowingShieldBreaker"/>
+  </Troop>
+  <Troop id="beni_zilal_tier_2">
+    <Perk id="OneHandedToBeBlunt"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="jawwal_tier_2">
+    <Perk id="ThrowingHunter"/>
+    <Perk id="ThrowingResourceful"/>
+  </Troop>
+  <Troop id="aserai_archer">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowBodkin"/>
+  </Troop>
+  <Troop id="mercenary_4">
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="aserai_faris">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="ThrowingShieldBreaker"/>
+  </Troop>
+  <Troop id="aserai_infantry">
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="ThrowingQuickDraw"/>
+  </Troop>
+  <Troop id="aserai_mameluke_cavalry">
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="aserai_mameluke_guard">
+    <Perk id="AthleticsFury"/>
+    <Perk id="TwoHandedHeadBasher"/>
+  </Troop>
+  <Troop id="aserai_militia_veteran_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="aserai_militia_veteran_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="aserai_marine_t4">
+    <Perk id="PiratesProwess"/>
+    <Perk id="ShatteringBlow"/>
+  </Troop>
+  <Troop id="aserai_marine_t5">
+    <Perk id="ShatteringVolley"/>
+    <Perk id="BowStrongBows"/>
+    <Perk id="BowDiscipline"/>
+  </Troop>
+  <Troop id="aserai_mameluke_heavy_cavalry">
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="mamluke_palace_guard">
+    <Perk id="AthleticsFury"/>
+    <Perk id="TwoHandedHeadBasher"/>
+    <Perk id="TwoHandedBeastSlayer"/>
+  </Troop>
+  <Troop id="aserai_master_archer">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowQuickDraw"/>
+  </Troop>
+  <Troop id="mercenary_7">
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="ThrowingLastHit"/>
+    <Perk id="ThrowingHeadHunter"/>
+  </Troop>
+  <Troop id="aserai_veteran_faris">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="aserai_veteran_infantry">
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="AthleticsPowerful"/>
+  </Troop>
+  <Troop id="beni_zilal_tier_3">
+    <Perk id="OneHandedToBeBlunt"/>
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="jawwal_tier_3">
+    <Perk id="ThrowingHunter"/>
+    <Perk id="ThrowingResourceful"/>
+    <Perk id="ThrowingWeakSpot"/>
+  </Troop>
+  <Troop id="aserai_vanguard_faris">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="ThrowingLastHit"/>
+    <Perk id="ThrowingWeakSpot"/>
+  </Troop>
+  <Troop id="battanian_volunteer">
+    <Perk id="AthleticsWellBuilt"/>
+  </Troop>
+  <Troop id="battanian_clanwarrior">
+    <Perk id="AthleticsWellBuilt"/>
+  </Troop>
+  <Troop id="battanian_highborn_youth">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+  </Troop>
+  <Troop id="battanian_woodrunner">
+    <Perk id="AthleticsWellBuilt"/>
+  </Troop>
+  <Troop id="wolfskins_tier_1">
+    <Perk id="BowDeepQuivers"/>
+  </Troop>
+  <Troop id="battanian_highborn_warrior">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="battanian_militia_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="battanian_militia_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="battanian_raider">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="TwoHandedConfidence"/>
+  </Troop>
+  <Troop id="battanian_skirmisher">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="ThrowingWellPrepared"/>
+  </Troop>
+  <Troop id="battanian_trained_warrior">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="galloglass_tier_1">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+  </Troop>
+  <Troop id="wolfskins_tier_2">
+    <Perk id="BowDeepQuivers"/>
+    <Perk id="BowHunterClan"/>
+  </Troop>
+  <Troop id="battanian_falxman">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="TwoHandedConfidence"/>
+  </Troop>
+  <Troop id="battanian_hero">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="battanian_militia_veteran_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="battanian_militia_veteran_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="battanian_picked_warrior">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="battanian_marine_t4">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="ShatteringVolley"/>
+  </Troop>
+  <Troop id="battanian_scout">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="RidingHorseArcher"/>
+  </Troop>
+  <Troop id="battanian_veteran_skirmisher">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="ThrowingWellPrepared"/>
+  </Troop>
+  <Troop id="galloglass_tier_2">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+  </Troop>
+  <Troop id="battanian_fian">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowQuickDraw"/>
+  </Troop>
+  <Troop id="battanian_horseman">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="battanian_mounted_skirmisher">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="ThrowingSaddlebags"/>
+  </Troop>
+  <Troop id="battanian_oathsworn">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSureFooted"/>
+  </Troop>
+  <Troop id="battanian_marine_t5">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="ShatteringVolley"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="battanian_veteran_falxman">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="PolearmCounterweight"/>
+    <Perk id="PolearmGuards"/>
+  </Troop>
+  <Troop id="battanian_wildling">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="ThrowingWellPrepared"/>
+    <Perk id="ThrowingResourceful"/>
+  </Troop>
+  <Troop id="galloglass_tier_3">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="wolfskins_tier_3">
+    <Perk id="BowDeepQuivers"/>
+    <Perk id="BowHunterClan"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="battanian_fian_champion">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowQuickDraw"/>
+    <Perk id="BowStrongBows"/>
+  </Troop>
+  <Troop id="ghilman_tier_1">
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="RidingNimbleStead"/>
+  </Troop>
+  <Troop id="ghilman_tier_2">
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="RidingNimbleStead"/>
+  </Troop>
+  <Troop id="ghilman_tier_3">
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="PolearmSkewer"/>
+    <Perk id="PolearmLancer"/>
+  </Troop>
+  <Troop id="imperial_recruit">
+    <Perk id="OneHandedWrappedHandles"/>
+  </Troop>
+  <Troop id="hidden_hand_tier_1">
+    <Perk id="ThrowingQuickDraw"/>
+  </Troop>
+  <Troop id="imperial_archer">
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="imperial_infantryman">
+    <Perk id="OneHandedWrappedHandles"/>
+  </Troop>
+  <Troop id="imperial_vigla_recruit">
+    <Perk id="RidingVeterinary"/>
+    <Perk id="RidingFullSpeed"/>
+  </Troop>
+  <Troop id="eleftheroi_tier_1">
+    <Perk id="RidingSweepingWind"/>
+  </Troop>
+  <Troop id="sword_sisters_sister_t3">
+    <Perk id="CrossbowMarksmen"/>
+    <Perk id="CrossbowPiercer"/>
+  </Troop>
+  <Troop id="eleftheroi_tier_2">
+    <Perk id="RidingSweepingWind"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="legion_of_the_betrayed_tier_1">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="hidden_hand_tier_2">
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="ThrowingHeadHunter"/>
+  </Troop>
+  <Troop id="imperial_equite">
+    <Perk id="RidingVeterinary"/>
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="imperial_militia_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="imperial_militia_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="empire_marine_t3">
+    <Perk id="PiratesProwess"/>
+    <Perk id="ShatteringBlow"/>
+  </Troop>
+  <Troop id="imperial_trained_archer">
+    <Perk id="BowSkirmishPhaseMaster"/>
+    <Perk id="BowDeepQuivers"/>
+  </Troop>
+  <Troop id="imperial_trained_infantryman">
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="OneHandedSteelCoreShields"/>
+  </Troop>
+  <Troop id="guardians_tier_1">
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="ThrowingQuickDraw"/>
+  </Troop>
+  <Troop id="embers_of_flame_tier_1">
+    <Perk id="TwoHandedStrongGrip"/>
+    <Perk id="TwoHandedBladeMaster"/>
+  </Troop>
+  <Troop id="embers_of_flame_tier_2">
+    <Perk id="TwoHandedStrongGrip"/>
+    <Perk id="TwoHandedBladeMaster"/>
+  </Troop>
+  <Troop id="empire_marine_t4">
+    <Perk id="PiratesProwess"/>
+    <Perk id="ShatteringBlow"/>
+  </Troop>
+  <Troop id="imperial_crossbowman">
+    <Perk id="CrossbowCounterFire"/>
+    <Perk id="CrossbowDeftHands"/>
+  </Troop>
+  <Troop id="imperial_heavy_horseman">
+    <Perk id="RidingVeterinary"/>
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="imperial_menavliaton">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmGuards"/>
+  </Troop>
+  <Troop id="imperial_militia_veteran_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="imperial_militia_veteran_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="imperial_veteran_archer">
+    <Perk id="BowSkirmishPhaseMaster"/>
+    <Perk id="BowDeepQuivers"/>
+  </Troop>
+  <Troop id="imperial_veteran_infantryman">
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="OneHandedSteelCoreShields"/>
+  </Troop>
+  <Troop id="guardians_tier_2">
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="ThrowingQuickDraw"/>
+  </Troop>
+  <Troop id="legion_of_the_betrayed_tier_2">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="sword_sisters_sister_t4">
+    <Perk id="CrossbowMarksmen"/>
+    <Perk id="CrossbowPiercer"/>
+  </Troop>
+  <Troop id="sword_sisters_sister_t5">
+    <Perk id="PolearmLancer"/>
+    <Perk id="BowQuickDraw"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="bucellarii">
+    <Perk id="BowBodkin"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+    <Perk id="RidingHorseArcher"/>
+  </Troop>
+  <Troop id="imperial_cataphract">
+    <Perk id="RidingVeterinary"/>
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="RidingToughSteed"/>
+  </Troop>
+  <Troop id="imperial_elite_menavliaton">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmGuards"/>
+    <Perk id="PolearmSureFooted"/>
+  </Troop>
+  <Troop id="imperial_legionary">
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="OneHandedSteelCoreShields"/>
+    <Perk id="OneHandedDeadlyPurpose"/>
+  </Troop>
+  <Troop id="guardians_tier_3">
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="ThrowingHeadHunter"/>
+  </Troop>
+  <Troop id="empire_marine_t5">
+    <Perk id="PiratesProwess"/>
+    <Perk id="ShatteringBlow"/>
+    <Perk id="OneHandedSteelCoreShields"/>
+  </Troop>
+  <Troop id="imperial_palatine_guard">
+    <Perk id="BowSkirmishPhaseMaster"/>
+    <Perk id="BowDeepQuivers"/>
+    <Perk id="BowStrongBows"/>
+  </Troop>
+  <Troop id="imperial_sergeant_crossbowman">
+    <Perk id="CrossbowCounterFire"/>
+    <Perk id="CrossbowDeftHands"/>
+    <Perk id="CrossbowPuncture"/>
+  </Troop>
+  <Troop id="hidden_hand_tier_3">
+    <Perk id="ThrowingQuickDraw"/>
+    <Perk id="ThrowingHeadHunter"/>
+    <Perk id="ThrowingWeakSpot"/>
+  </Troop>
+  <Troop id="legion_of_the_betrayed_tier_3">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="ThrowingLastHit"/>
+    <Perk id="AthleticsPowerful"/>
+  </Troop>
+  <Troop id="eleftheroi_tier_3">
+    <Perk id="RidingSweepingWind"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="PolearmLancer"/>
+  </Troop>
+  <Troop id="imperial_elite_cataphract">
+    <Perk id="RidingVeterinary"/>
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="RidingToughSteed"/>
+    <Perk id="OneHandedUnwaveringDefense"/>
+  </Troop>
+  <Troop id="embers_of_flame_tier_3">
+    <Perk id="TwoHandedStrongGrip"/>
+    <Perk id="TwoHandedBladeMaster"/>
+    <Perk id="TwoHandedVandal"/>
+  </Troop>
+  <Troop id="khuzait_nomad">
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="karakhuzaits_tier_1">
+    <Perk id="RidingNimbleStead"/>
+  </Troop>
+  <Troop id="khuzait_footman">
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="khuzait_noble_son">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowStrongBows"/>
+  </Troop>
+  <Troop id="khuzait_tribal_warrior">
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="karakhuzaits_tier_2">
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="RidingHorseArcher"/>
+  </Troop>
+  <Troop id="khuzait_horseman">
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="PolearmLancer"/>
+  </Troop>
+  <Troop id="khuzait_hunter">
+    <Perk id="BowDeadAim"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="khuzait_militia_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="khuzait_militia_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="khuzait_qanqli">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowStrongBows"/>
+    <Perk id="BowQuickDraw"/>
+  </Troop>
+  <Troop id="khuzait_raider">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowDeepQuivers"/>
+  </Troop>
+  <Troop id="khuzait_spearman">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmGuards"/>
+  </Troop>
+  <Troop id="khuzait_archer">
+    <Perk id="BowDeadAim"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="khuzait_horse_archer">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowDeepQuivers"/>
+  </Troop>
+  <Troop id="khuzait_lancer">
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="PolearmLancer"/>
+  </Troop>
+  <Troop id="khuzait_militia_veteran_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="khuzait_militia_veteran_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="khuzait_spear_infantry">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmGuards"/>
+  </Troop>
+  <Troop id="khuzait_torguud">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowStrongBows"/>
+    <Perk id="BowQuickDraw"/>
+  </Troop>
+  <Troop id="karakhuzaits_tier_3">
+    <Perk id="RidingNimbleStead"/>
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="BowStrongBows"/>
+  </Troop>
+  <Troop id="khuzait_darkhan">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmGuards"/>
+    <Perk id="ThrowingHeadHunter"/>
+  </Troop>
+  <Troop id="khuzait_heavy_horse_archer">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowDeepQuivers"/>
+    <Perk id="RidingHorseArcher"/>
+  </Troop>
+  <Troop id="khuzait_heavy_lancer">
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="PolearmLancer"/>
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="khuzait_kheshig">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowStrongBows"/>
+    <Perk id="BowQuickDraw"/>
+    <Perk id="PolearmLancer"/>
+  </Troop>
+  <Troop id="khuzait_marksman">
+    <Perk id="BowDeadAim"/>
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowQuickDraw"/>
+  </Troop>
+  <Troop id="khuzait_khans_guard">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowStrongBows"/>
+    <Perk id="BowQuickDraw"/>
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingHorseArcher"/>
+  </Troop>
+  <Troop id="western_mercenary">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="eastern_mercenary">
+    <Perk id="ThrowingResourceful"/>
+    <Perk id="OneHandedWrappedHandles"/>
+  </Troop>
+  <Troop id="western_crossbow_t4">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="CrossbowWindWinder"/>
+  </Troop>
+  <Troop id="mercenary_6">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="ThrowingSaddlebags"/>
+  </Troop>
+  <Troop id="western_mercenary_t4">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="mercenary_1">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="TwoHandedHeadBasher"/>
+  </Troop>
+  <Troop id="eastern_mounted_mercenary_t4">
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="eastern_mercenary_t4">
+    <Perk id="ThrowingResourceful"/>
+    <Perk id="OneHandedWrappedHandles"/>
+  </Troop>
+  <Troop id="mercenary_5">
+    <Perk id="ThrowingResourceful"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="western_crossbow_t5">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowRapidFire"/>
+  </Troop>
+  <Troop id="eastern_mercenary_t5">
+    <Perk id="ThrowingResourceful"/>
+    <Perk id="OneHandedWrappedHandles"/>
+    <Perk id="OneHandedChinkInTheArmor"/>
+  </Troop>
+  <Troop id="sword_sisters_sister_infantry_t5">
+    <Perk id="BowQuickDraw"/>
+    <Perk id="BowDeepQuivers"/>
+    <Perk id="PolearmSwiftSwing"/>
+  </Troop>
+  <Troop id="western_mercenary_t5">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmGuards"/>
+  </Troop>
+  <Troop id="mercenary_3">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="TwoHandedHeadBasher"/>
+    <Perk id="TwoHandedBerserker"/>
+  </Troop>
+  <Troop id="mercenary_9">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="ThrowingSaddlebags"/>
+    <Perk id="PolearmLancer"/>
+  </Troop>
+  <Troop id="mercenary_8">
+    <Perk id="ThrowingResourceful"/>
+    <Perk id="ThrowingLastHit"/>
+    <Perk id="ThrowingWeakSpot"/>
+  </Troop>
+  <Troop id="eastern_mounted_mercenary_t5">
+    <Perk id="RidingHorseArcher"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="nord_youngling">
+    <Perk id="OneHandedToBeBlunt"/>
+  </Troop>
+  <Troop id="nord_huntsman">
+    <Perk id="PolearmSureFooted"/>
+  </Troop>
+  <Troop id="nord_ungmann">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="WarriorsMight"/>
+  </Troop>
+  <Troop id="nord_drengr">
+    <Perk id="OneHandedToBeBlunt"/>
+  </Troop>
+  <Troop id="nord_axe_warrior">
+    <Perk id="OneHandedToBeBlunt"/>
+    <Perk id="OneHandedShieldWall"/>
+  </Troop>
+  <Troop id="nord_freeman_archer">
+    <Perk id="PolearmSureFooted"/>
+    <Perk id="BowHunterClan"/>
+  </Troop>
+  <Troop id="nord_militia_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="nord_militia_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="nord_spear_warrior">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSteadKiller"/>
+  </Troop>
+  <Troop id="nord_thegn">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="WarriorsMight"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="skolderbrotva_tier_1">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="OneHandedPrestige"/>
+  </Troop>
+  <Troop id="nord_jarlsmann">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="WarriorsMight"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="nord_hew-bearer">
+    <Perk id="TwoHandedBerserker"/>
+    <Perk id="TwoHandedWoodChopper"/>
+  </Troop>
+  <Troop id="nord_marksman">
+    <Perk id="PolearmSureFooted"/>
+    <Perk id="BowHunterClan"/>
+  </Troop>
+  <Troop id="nord_militia_veteran_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="nord_militia_veteran_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="nord_boandi">
+    <Perk id="OneHandedToBeBlunt"/>
+    <Perk id="OneHandedShieldWall"/>
+  </Troop>
+  <Troop id="nord_vargr">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSteadKiller"/>
+  </Troop>
+  <Troop id="skolderbrotva_tier_2">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="OneHandedPrestige"/>
+  </Troop>
+  <Troop id="nord_berserkr">
+    <Perk id="TwoHandedBerserker"/>
+    <Perk id="TwoHandedShieldBreaker"/>
+    <Perk id="TwoHandedWoodChopper"/>
+  </Troop>
+  <Troop id="nord_hirdmann">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="WarriorsMight"/>
+    <Perk id="AthleticsFury"/>
+    <Perk id="AthleticsIgnorePain"/>
+  </Troop>
+  <Troop id="nord_skjaldbrestir">
+    <Perk id="OneHandedToBeBlunt"/>
+    <Perk id="OneHandedShieldWall"/>
+    <Perk id="OneHandedDeadlyPurpose"/>
+  </Troop>
+  <Troop id="nord_skathi">
+    <Perk id="PolearmSureFooted"/>
+    <Perk id="BowHunterClan"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="nord_ulfhednar">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="PolearmCounterweight"/>
+  </Troop>
+  <Troop id="nord_huscarl">
+    <Perk id="ThrowingShieldBreaker"/>
+    <Perk id="WarriorsMight"/>
+    <Perk id="AthleticsFury"/>
+    <Perk id="AthleticsIgnorePain"/>
+    <Perk id="TwoHandedVandal"/>
+  </Troop>
+  <Troop id="skolderbrotva_tier_3">
+    <Perk id="AthleticsWellBuilt"/>
+    <Perk id="OneHandedPrestige"/>
+    <Perk id="OneHandedUnwaveringDefense"/>
+  </Troop>
+  <Troop id="sturgian_recruit">
+    <Perk id="OneHandedShieldWall"/>
+  </Troop>
+  <Troop id="lakepike_tier_1">
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="sturgian_warrior_son">
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="AthleticsPowerful"/>
+  </Troop>
+  <Troop id="sturgian_warrior">
+    <Perk id="OneHandedShieldWall"/>
+  </Troop>
+  <Troop id="sturgian_woodsman">
+    <Perk id="ThrowingQuickDraw"/>
+  </Troop>
+  <Troop id="lakepike_tier_2">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="sturgian_brigand">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingShieldBreaker"/>
+  </Troop>
+  <Troop id="sturgia_marine_t3">
+    <Perk id="PiratesProwess"/>
+    <Perk id="ShatteringBlow"/>
+    <Perk id="WarriorsMight"/>
+  </Troop>
+  <Troop id="sturgian_hunter">
+    <Perk id="BowHunterClan"/>
+    <Perk id="TwoHandedBeastSlayer"/>
+  </Troop>
+  <Troop id="sturgian_militia_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="sturgian_militia_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="sturgian_soldier">
+    <Perk id="OneHandedShieldWall"/>
+    <Perk id="ThrowingSplinters"/>
+  </Troop>
+  <Troop id="varyag">
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="sturgian_archer">
+    <Perk id="BowHunterClan"/>
+    <Perk id="TwoHandedBeastSlayer"/>
+  </Troop>
+  <Troop id="sturgian_berzerker">
+    <Perk id="TwoHandedBerserker"/>
+    <Perk id="TwoHandedHeadBasher"/>
+  </Troop>
+  <Troop id="sturgian_militia_veteran_archer">
+    <Perk id="BowBodkin"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="sturgian_militia_veteran_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="sturgian_spearman">
+    <Perk id="OneHandedShieldWall"/>
+    <Perk id="ThrowingLastHit"/>
+  </Troop>
+  <Troop id="sturgian_hardened_brigand">
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowDeepQuivers"/>
+  </Troop>
+  <Troop id="sturgia_marine_t4">
+    <Perk id="PiratesProwess"/>
+    <Perk id="ShatteringBlow"/>
+  </Troop>
+  <Troop id="varyag_veteran">
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="lakepike_tier_3">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="ThrowingLastHit"/>
+    <Perk id="ThrowingWeakSpot"/>
+  </Troop>
+  <Troop id="druzhinnik">
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="TwoHandedThickHides"/>
+  </Troop>
+  <Troop id="sturgian_veteran_warrior">
+    <Perk id="OneHandedShieldWall"/>
+    <Perk id="ThrowingLastHit"/>
+    <Perk id="OneHandedDeadlyPurpose"/>
+  </Troop>
+  <Troop id="sturgian_horse_raider">
+    <Perk id="BowDeepQuivers"/>
+    <Perk id="BowRapidFire"/>
+    <Perk id="BowSkirmishPhaseMaster"/>
+  </Troop>
+  <Troop id="sturgia_marine_t5">
+    <Perk id="PiratesProwess"/>
+    <Perk id="ShatteringBlow"/>
+    <Perk id="WarriorsMight"/>
+  </Troop>
+  <Troop id="sturgian_shock_troop">
+    <Perk id="PolearmSwiftSwing"/>
+    <Perk id="PolearmGuards"/>
+    <Perk id="PolearmCounterweight"/>
+  </Troop>
+  <Troop id="sturgian_ulfhednar">
+    <Perk id="TwoHandedBerserker"/>
+    <Perk id="TwoHandedHeadBasher"/>
+    <Perk id="TwoHandedThickHides"/>
+  </Troop>
+  <Troop id="sturgian_veteran_bowman">
+    <Perk id="BowHunterClan"/>
+    <Perk id="TwoHandedBeastSlayer"/>
+    <Perk id="BowDeepQuivers"/>
+  </Troop>
+  <Troop id="druzhinnik_champion">
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="TwoHandedThickHides"/>
+    <Perk id="TwoHandedVandal"/>
+  </Troop>
+  <Troop id="forest_people_tier_1">
+    <Perk id="BowHunterClan"/>
+  </Troop>
+  <Troop id="forest_people_tier_2">
+    <Perk id="BowHunterClan"/>
+    <Perk id="TwoHandedBeastSlayer"/>
+  </Troop>
+  <Troop id="forest_people_tier_3">
+    <Perk id="BowHunterClan"/>
+    <Perk id="TwoHandedBeastSlayer"/>
+    <Perk id="BowQuickDraw"/>
+  </Troop>
+  <Troop id="vlandian_recruit">
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="brotherhood_of_woods_tier_1">
+    <Perk id="BowDeadAim"/>
+  </Troop>
+  <Troop id="vlandian_footman">
+    <Perk id="PolearmCleanThrust"/>
+  </Troop>
+  <Troop id="vlandian_levy_crossbowman">
+    <Perk id="CrossbowUnhorser"/>
+  </Troop>
+  <Troop id="vlandian_squire">
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="PolearmLancer"/>
+  </Troop>
+  <Troop id="company_of_the_boar_tier_1">
+    <Perk id="CrossbowWindWinder"/>
+    <Perk id="CrossbowPuncture"/>
+  </Troop>
+  <Troop id="brotherhood_of_woods_tier_2">
+    <Perk id="BowDeadAim"/>
+    <Perk id="BowBodkin"/>
+  </Troop>
+  <Troop id="vlandian_crossbowman">
+    <Perk id="CrossbowUnhorser"/>
+    <Perk id="CrossbowSheriff"/>
+  </Troop>
+  <Troop id="vlandian_gallant">
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="vlandian_infantry">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSteadKiller"/>
+  </Troop>
+  <Troop id="vlandian_spearman">
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="vlandian_militia_archer">
+    <Perk id="CrossbowPuncture"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="vlandian_militia_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="company_of_the_boar_tier_2">
+    <Perk id="CrossbowWindWinder"/>
+    <Perk id="CrossbowPuncture"/>
+  </Troop>
+  <Troop id="vlandian_billman">
+    <Perk id="TwoHandedHeadBasher"/>
+    <Perk id="TwoHandedBladeMaster"/>
+  </Troop>
+  <Troop id="vlandian_hardened_crossbowman">
+    <Perk id="CrossbowUnhorser"/>
+    <Perk id="CrossbowSheriff"/>
+  </Troop>
+  <Troop id="vlandian_knight">
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="vlandian_light_cavalry">
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingMountedWarrior"/>
+  </Troop>
+  <Troop id="vlandian_militia_veteran_archer">
+    <Perk id="CrossbowPuncture"/>
+    <Perk id="AthleticsFury"/>
+  </Troop>
+  <Troop id="vlandian_militia_veteran_spearman">
+    <Perk id="AthleticsPowerful"/>
+    <Perk id="ThrowingSkirmisher"/>
+  </Troop>
+  <Troop id="vlandian_marine_t4">
+    <Perk id="ShatteringVolley"/>
+    <Perk id="CrossbowPiercer"/>
+  </Troop>
+  <Troop id="vlandian_swordsman">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSteadKiller"/>
+  </Troop>
+  <Troop id="brotherhood_of_woods_tier_3">
+    <Perk id="BowDeadAim"/>
+    <Perk id="BowBodkin"/>
+    <Perk id="BowStrongBows"/>
+  </Troop>
+  <Troop id="vlandian_champion">
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="PolearmSkewer"/>
+  </Troop>
+  <Troop id="vlandian_cavalry">
+    <Perk id="RidingVeterinary"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="TwoHandedVandal"/>
+  </Troop>
+  <Troop id="vlandian_marine_t5">
+    <Perk id="ShatteringVolley"/>
+    <Perk id="CrossbowPiercer"/>
+    <Perk id="CrossbowWindWinder"/>
+  </Troop>
+  <Troop id="vlandian_pikeman">
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSureFooted"/>
+  </Troop>
+  <Troop id="vlandian_sergeant">
+    <Perk id="PolearmCleanThrust"/>
+    <Perk id="PolearmSteadKiller"/>
+    <Perk id="PolearmSharpenTheTip"/>
+  </Troop>
+  <Troop id="vlandian_sharpshooter">
+    <Perk id="CrossbowUnhorser"/>
+    <Perk id="CrossbowSheriff"/>
+    <Perk id="CrossbowDeftHands"/>
+  </Troop>
+  <Troop id="vlandian_vanguard">
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="OneHandedUnwaveringDefense"/>
+  </Troop>
+  <Troop id="vlandian_voulgier">
+    <Perk id="PolearmSwiftSwing"/>
+    <Perk id="PolearmGuards"/>
+    <Perk id="TwoHandedVandal"/>
+  </Troop>
+  <Troop id="company_of_the_boar_tier_3">
+    <Perk id="CrossbowWindWinder"/>
+    <Perk id="CrossbowPuncture"/>
+    <Perk id="CrossbowCounterFire"/>
+    <Perk id="CrossbowDeftHands"/>
+  </Troop>
+  <Troop id="vlandian_banner_knight">
+    <Perk id="RidingFullSpeed"/>
+    <Perk id="PolearmLancer"/>
+    <Perk id="RidingMountedWarrior"/>
+    <Perk id="PolearmSkewer"/>
+    <Perk id="OneHandedChinkInTheArmor"/>
+  </Troop>
+</TroopPerks>
