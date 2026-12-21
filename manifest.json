@@ -23,13 +23,13 @@
       "id": "Coop",
       "folder": "Coop",
       "name": "Bannerlord Co-op",
-      "version": "v0.1.8",
+      "version": "v0.1.9",
       "files": [
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "7F4EDAD0603B7D0EDFD2EB236207D715A7860C3884F88BB28964DF4FD083D89F",
-          "url": "7f4edad0_build.json"
+          "sha256": "71FB2E8769DA84D7E4F6FE8BC0C43EE437720B6AD513B4536B6BCA327F985E3D",
+          "url": "71fb2e87_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -52,8 +52,8 @@
         {
           "path": "aurelion/studio-project.json",
           "size": 2718457,
-          "sha256": "2869FF99F03207839957CF65F81C7434DA25985808396EC2DCBCBC0177CB5366",
-          "url": "2869ff99_studio-project.json"
+          "sha256": "172C6361D45D89A82482A22B354C5E0FAA740111C6249C828513E7BE48702A2B",
+          "url": "172c6361_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -64,344 +64,344 @@
         {
           "path": "bin/Win64_Shipping_Client/0Harmony.dll",
           "size": 2477344,
-          "sha256": "D8C0F8979941FC9F60109459B57B7CEA25C3577AA503D7E82E79EFBD1DA4A795",
-          "url": "d8c0f897_0Harmony.dll"
+          "sha256": "BDA2E716E1D0605B4681E1EB518AA160D7EFA5C51E7296A7F9CFBEAB0E9D9D97",
+          "url": "bda2e716_0Harmony.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
           "size": 1708032,
-          "sha256": "7452D9512C1612A5E31254110E2E41F475BF2E969AA16C1C51CD9FED4DCAA148",
-          "url": "7452d951_Aurelion.Core.dll"
+          "sha256": "35758DD0F7F0ADAF6E446EDCD60680468828E42F7526318268723B7D9A50D8F0",
+          "url": "35758dd0_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
           "size": 390432,
-          "sha256": "867C2F1724C49C78207441F469C5588488358016D3A3E0A224E02DA6235BB686",
-          "url": "867c2f17_Autofac.dll"
+          "sha256": "68E13D46A277146D23F9DF322EA9ED34CD76596CF01B6D684CF89E78A1DBA933",
+          "url": "68e13d46_Autofac.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Common.dll",
-          "size": 206112,
-          "sha256": "3DBDFCE8BBB916A82D9DD97C6360B041DCD47FBA57816AA4CDDF2BB6BDBD1F09",
-          "url": "3dbdfce8_Common.dll"
+          "size": 207136,
+          "sha256": "A7CAE5C16F25A22BA261369E8626A8388E3DCDDEAE5CDE25C919E0DB3B03F18A",
+          "url": "a7cae5c1_Common.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Concentus.dll",
           "size": 340768,
-          "sha256": "3493A152E0C6289B9D62FF81DAEF8607CF63235D238EDE5BF74CD3C3D24F5596",
-          "url": "3493a152_Concentus.dll"
+          "sha256": "4DFE6B971256ADEF1D5EA8D6ED902E9FE80B4055CC80C6E42F415DA68B3C4F06",
+          "url": "4dfe6b97_Concentus.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Coop.Core.dll",
-          "size": 676640,
-          "sha256": "ADC8595500EC90E3723EDB8E3DA5C1F28BBDB7C1E3CE57F66910DAA9548D2EB4",
-          "url": "adc85955_Coop.Core.dll"
+          "size": 700192,
+          "sha256": "BC5149BB51C3025AD76467A30C94F40175EE1AB105E637B27275C1126DDA1F59",
+          "url": "bc5149bb_Coop.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Coop.CrashReporter.exe",
           "size": 42272,
-          "sha256": "C9D17D07FA3DC730EAFBEB21AABA36AEE04ADE9F7AE0B7D278FB71BCA6C92F99",
-          "url": "c9d17d07_Coop.CrashReporter.exe"
+          "sha256": "390CC6A33DCD8B6A881CC9F8A30CDBA2FB4D9FC91AE76842FBF6EAD923DBB8C5",
+          "url": "390cc6a3_Coop.CrashReporter.exe"
         },
         {
           "path": "bin/Win64_Shipping_Client/Coop.dll",
-          "size": 58656,
-          "sha256": "A097B2C263BE7ECB6DAB778DE98D6812ADCA7A15B2F87A16C5AC218C9A56BF05",
-          "url": "a097b2c2_Coop.dll"
+          "size": 61728,
+          "sha256": "F90F43980626D5E7AF094CBF3635829126CDC7FA61AD4CAAAA36D090F923E77E",
+          "url": "f90f4398_Coop.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Coop.Naval.dll",
-          "size": 130336,
-          "sha256": "EF4E1A9B8658CC1008139214A6DA19AD4123600E336A530ED021D7942FEFE249",
-          "url": "ef4e1a9b_Coop.Naval.dll"
+          "size": 138528,
+          "sha256": "4945273A8E0E2772CAB473B1A09626AE3B3EB57EC5B6C7CCDEEA874BA0F4C542",
+          "url": "4945273a_Coop.Naval.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Coop.Steam.dll",
           "size": 89888,
-          "sha256": "64D3543AF283EB77B555939636D7451091B4DA1DDE40795081F157AD3712CE84",
-          "url": "64d3543a_Coop.Steam.dll"
+          "sha256": "1892432016485CD7FEE39C7A38DFA7FF07B5D8F0EEF08FC821E34FB4196062C4",
+          "url": "18924320_Coop.Steam.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/DiscordRPC.dll",
           "size": 108320,
-          "sha256": "6C15DA24F99D8DF2E232C6EC674F492870762B1F540597A37AFA9297FFF59F49",
-          "url": "6c15da24_DiscordRPC.dll"
+          "sha256": "81A54BA8531E0BB6F29A21A8EAA0AD75E58D1DCDDEA63721B6FD5E5FF9D59855",
+          "url": "81a54ba8_DiscordRPC.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Fmod5Sharp.dll",
           "size": 915744,
-          "sha256": "B3BBA06868DA1F4589AFBA029271740CE8DE437E20475BBC7AF70F3AFC4B0A64",
-          "url": "b3bba068_Fmod5Sharp.dll"
+          "sha256": "14A3072B8897809E44025D5FE62979CA10A2BB50E90F7AC1F0F0413A53A2027B",
+          "url": "14a3072b_Fmod5Sharp.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/GameInterface.dll",
-          "size": 6388512,
-          "sha256": "84D8F0D369851F01B374AC44AB6BEE6914FFCBB93A6F5D083D3584F7B9BED19B",
-          "url": "84d8f0d3_GameInterface.dll"
+          "size": 6735648,
+          "sha256": "88821CA57423C917E35D96AB38CFE690C0379EB19F53B8560A2B8645973DCF5C",
+          "url": "88821ca5_GameInterface.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/K4os.Compression.LZ4.dll",
           "size": 91936,
-          "sha256": "1BA6FF8702613A397137CAEBCE32FF772047E72120859BCC40F99288960356B7",
-          "url": "1ba6ff87_K4os.Compression.LZ4.dll"
+          "sha256": "54203C95733F3186F09B7F95B1B26F914AD24BB0DB5F8669B53DD6BF7DFE063B",
+          "url": "54203c95_K4os.Compression.LZ4.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/LiteNetLib.dll",
           "size": 126240,
-          "sha256": "2D392E75F8C89E05A87BD68689144FC14A63E0761F6DF44943022FA599E2F908",
-          "url": "2d392e75_LiteNetLib.dll"
+          "sha256": "A8E3C69D51363EB564F76A0EAE2A23D442AA7797E017A6B18B6EB2F7FD42296C",
+          "url": "a8e3c69d_LiteNetLib.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Microsoft.Bcl.AsyncInterfaces.dll",
           "size": 31520,
-          "sha256": "D0A13AB112F3B5303E0361BEE771618E774734FF00B411254E357C4161AEB625",
-          "url": "d0a13ab1_Microsoft.Bcl.AsyncInterfaces.dll"
+          "sha256": "ED05A3D6C5893E7CE3EE910BE4C61A40A182CEDE82643273865EE24AA058575B",
+          "url": "ed05a3d6_Microsoft.Bcl.AsyncInterfaces.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Microsoft.CodeAnalysis.CSharp.dll",
           "size": 7079200,
-          "sha256": "A4E01972396D012FC8F75A23AED756D0DDA9F9678B7AFC88DEB21EA93E8EDF2A",
-          "url": "a4e01972_Microsoft.CodeAnalysis.CSharp.dll"
+          "sha256": "447C39B5B42C79CCAA332DD55B44E50645D235D5296733DFE546610D762A07FB",
+          "url": "447c39b5_Microsoft.CodeAnalysis.CSharp.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Microsoft.CodeAnalysis.dll",
           "size": 5055776,
-          "sha256": "471B02CF071793791A941634BF888BCCAB7B365889523CB40496332C8557EA9F",
-          "url": "471b02cf_Microsoft.CodeAnalysis.dll"
+          "sha256": "6A808AFA876460A6E0167A7ECF02381CD28D39C29A45455C1B5EEC3C40185627",
+          "url": "6a808afa_Microsoft.CodeAnalysis.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Microsoft.Win32.Registry.dll",
           "size": 35616,
-          "sha256": "6D86F6FDDB972BCFBC79C3891C6BC36BEB543F3259DA30B1DD441709A9D95D53",
-          "url": "6d86f6fd_Microsoft.Win32.Registry.dll"
+          "sha256": "8AFB39B3073AAF6A232987CB9DD61260F198C3B6097B3DA1CD5EFE9380EA057C",
+          "url": "8afb39b3_Microsoft.Win32.Registry.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Missions.dll",
-          "size": 1480480,
-          "sha256": "5996B5BCE74359958D41439BF4EB6ECB2D81E40DB1187D9B5A755284E263BBD8",
-          "url": "5996b5bc_Missions.dll"
+          "size": 1532704,
+          "sha256": "3F69D2BB8E1E952C80A48512B567FFAD82146D5DC8EA7CD1923C773AE20E7AF4",
+          "url": "3f69d2bb_Missions.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Missions.Naval.dll",
           "size": 252704,
-          "sha256": "0A9AE29E20659A86F083110B57D21D78167316035494103924AA5103DF82E295",
-          "url": "0a9ae29e_Missions.Naval.dll"
+          "sha256": "517A3248769D225D27C906E79F144396A8CC354C1E453FBB9538F88ACC76960A",
+          "url": "517a3248_Missions.Naval.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Mono.Cecil.dll",
           "size": 378656,
-          "sha256": "1B179719C11DC46732CC5F1DD27C36A95997C16194C6E068AD86EE83A8CD6670",
-          "url": "1b179719_Mono.Cecil.dll"
+          "sha256": "BB388BA61245F694D9D96996E218BF5A00286CD044004769937D7DDB5CC00800",
+          "url": "bb388ba6_Mono.Cecil.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Mono.Cecil.Mdb.dll",
           "size": 59168,
-          "sha256": "8E9D41620A193E6B6F192FA609FF190D735BB127AF4844E1957AB2FF1F99A229",
-          "url": "8e9d4162_Mono.Cecil.Mdb.dll"
+          "sha256": "E735F457F2A45AFDE20696B867F286B3B77D554DFA0EC72B1AC1B6C5A877046A",
+          "url": "e735f457_Mono.Cecil.Mdb.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Mono.Cecil.Pdb.dll",
           "size": 105760,
-          "sha256": "5140546929790258DA2786656FA1E4F2C3939560D61A42D0CB81E6A7D0D0A98C",
-          "url": "51405469_Mono.Cecil.Pdb.dll"
+          "sha256": "6CAE33A6717B949999A1428BC0DBBF0F4E7AB2CCF41A807793FD03B84BDB15C4",
+          "url": "6cae33a6_Mono.Cecil.Pdb.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Mono.Cecil.Rocks.dll",
           "size": 45344,
-          "sha256": "23358DA9BED5E4488C0B693E1EB464FD04F434F5D2159490C35D6534AB783F9C",
-          "url": "23358da9_Mono.Cecil.Rocks.dll"
+          "sha256": "E9B974419F0FD2F677AF198D6C249743DEFF5202EB12945BB8222FBBC61875E3",
+          "url": "e9b97441_Mono.Cecil.Rocks.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/MonoMod.Backports.dll",
           "size": 133408,
-          "sha256": "6786F951C54C3F3A0EADAC3CF97A4F0B7CBC535987D1774AF714EFB9D72ABF67",
-          "url": "6786f951_MonoMod.Backports.dll"
+          "sha256": "B897E61BC811AAE3DA17C7F58D4DB6C1C4525E2DEAFB2A2D864057DB08614C81",
+          "url": "b897e61b_MonoMod.Backports.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/MonoMod.Core.dll",
           "size": 248096,
-          "sha256": "046DE5F80B2F6D381F34D87504FC41D1EF2787EE223D2F64AEC716F8F5177E75",
-          "url": "046de5f8_MonoMod.Core.dll"
+          "sha256": "8C49DDDBC16CB710AF75780C71FA57C06625B43CFBD33588E37AE3AB2F46F83E",
+          "url": "8c49dddb_MonoMod.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/MonoMod.Iced.dll",
           "size": 663840,
-          "sha256": "02F4CB69264308E992F86D95078F8F4CF5865ECDE781245A3A565E3FEC2F19FB",
-          "url": "02f4cb69_MonoMod.Iced.dll"
+          "sha256": "5200F4C398D1A3FBF8FD83FAB18C78E5CFDF6B008E069623AE9AD537CBB6887F",
+          "url": "5200f4c3_MonoMod.Iced.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/MonoMod.ILHelpers.dll",
           "size": 22304,
-          "sha256": "6DD8A4DF13D58BB730DD1725BA291A1B7F39BD0612D59F89127C571C2C905F61",
-          "url": "6dd8a4df_MonoMod.ILHelpers.dll"
+          "sha256": "DF7BF4A74841A5816C6CF71027A73D77451C1A8BCC9276FD81E13F319FDABC9E",
+          "url": "df7bf4a7_MonoMod.ILHelpers.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/MonoMod.RuntimeDetour.dll",
           "size": 90400,
-          "sha256": "E7130E085E98D83A5764C528DFBC2F6658EAA835F18BCE9C1A5C2EF1BDD08D22",
-          "url": "e7130e08_MonoMod.RuntimeDetour.dll"
+          "sha256": "1936EE97307014B57274C25CF088FF1CF6B00451855579BD1FCE3A550E94EF62",
+          "url": "1936ee97_MonoMod.RuntimeDetour.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/MonoMod.Utils.dll",
           "size": 357152,
-          "sha256": "62EF080CEA6653D83F37C17132ED0F06838DD10BA4A4B402519C3447AD6438E7",
-          "url": "62ef080c_MonoMod.Utils.dll"
+          "sha256": "30F8675BEB5E0FE1C2CD26D51E50619AE59761CD479913F1CA93C73B5785B0E2",
+          "url": "30f8675b_MonoMod.Utils.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/NAudio.Core.dll",
           "size": 203552,
-          "sha256": "A3B7C29C5D8A2F4145ADE97789F2C9DA34FB40D1B49BBF77D415A084C6032911",
-          "url": "a3b7c29c_NAudio.Core.dll"
+          "sha256": "61E2C7DCDD91B84CCE7D03FE29D984B1FA94FEA21F4779DA293B5443D5943D2C",
+          "url": "61e2c7dc_NAudio.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/NAudio.WinMM.dll",
           "size": 72992,
-          "sha256": "DE436FC1AC55B146C16D439511AAB742BC4B68609CD48FE0DA2D9337A7D4A7C2",
-          "url": "de436fc1_NAudio.WinMM.dll"
+          "sha256": "F6635CAEA1B2CEB29A5B70A586FF52DF99C555BE484944C0E8DA0F64960A7D78",
+          "url": "f6635cae_NAudio.WinMM.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Newtonsoft.Json.dll",
           "size": 708896,
-          "sha256": "D76055E156CEF5E60B50F9AF917E76F8A20E6CB6C63642C12DFE5EC4FCDF7637",
-          "url": "d76055e1_Newtonsoft.Json.dll"
+          "sha256": "C6010B54585010440633AB1E031DFA6B4446CF02F61B4743899155C7C162E3D3",
+          "url": "c6010b54_Newtonsoft.Json.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/OggVorbisEncoder.dll",
           "size": 911136,
-          "sha256": "9AD7DBD7948BC2242750A7FFD6537614074A638BFA46ECC72AA5235296254D44",
-          "url": "9ad7dbd7_OggVorbisEncoder.dll"
+          "sha256": "4F630B4EFAC49EE018FBF26A04681E6358BEC6C71513F56D1C0A48BD2DABE186",
+          "url": "4f630b4e_OggVorbisEncoder.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/protobuf-net.Core.dll",
           "size": 308512,
-          "sha256": "ABC75C4399F72BFF870935AC388C3D80661FF0F868842CDDB0D4301EB8144A12",
-          "url": "abc75c43_protobuf-net.Core.dll"
+          "sha256": "7397AAE50D948CADAC3E2F78982AB465E61D3C3EA3E6CBEA01368C5447D27D34",
+          "url": "7397aae5_protobuf-net.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/protobuf-net.dll",
           "size": 296224,
-          "sha256": "C82E9AFBE0C274CBC00852A83715EADE65EF24F676A6E258AEB6FB5DD3A0F0FA",
-          "url": "c82e9afb_protobuf-net.dll"
+          "sha256": "0BA56ABF3B99CCC2022194873CDED9CA16A2F880AECBF08F445A99A33C2F792F",
+          "url": "0ba56abf_protobuf-net.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Scriban.dll",
           "size": 579360,
-          "sha256": "DB18A88B6E404FE53ACD52F15629D585E531BB656E3883D7471FD72A0307F2AF",
-          "url": "db18a88b_Scriban.dll"
+          "sha256": "53EA319ECBBFF20F00C8B558488D40D3622F2F46AEA0DF325A01BA4F97E13658",
+          "url": "53ea319e_Scriban.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Serilog.dll",
           "size": 178976,
-          "sha256": "67367E6C53D89F492A5A7E9ACB2629A862507DF19DBEE9548B5C807E26D526F8",
-          "url": "67367e6c_Serilog.dll"
+          "sha256": "59D33CF7A7CE8DA3092DED76965E1E5B51754C811220814B4825D8EAA3263E1F",
+          "url": "59d33cf7_Serilog.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Serilog.Enrichers.Process.dll",
           "size": 22816,
-          "sha256": "72231AC07E34062B63B37FCCBEE58C780C48EB180A5770EE9DE0652127B4AA5B",
-          "url": "72231ac0_Serilog.Enrichers.Process.dll"
+          "sha256": "0E6018160A7CC3C7150E785AAE2978497CF1D98573241B18F662FBC8A238DBA9",
+          "url": "0e601816_Serilog.Enrichers.Process.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Serilog.Sinks.Debug.dll",
           "size": 22816,
-          "sha256": "5351FA1B799195A582799684A5FA9F4454144F567F26CC124CEE40B262D0B933",
-          "url": "5351fa1b_Serilog.Sinks.Debug.dll"
+          "sha256": "0997BA8A920BC7FB0FF63BF388B826ED9412D3C785BCC85BBD9F2C753F0BE08D",
+          "url": "0997ba8a_Serilog.Sinks.Debug.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Serilog.Sinks.File.dll",
           "size": 48416,
-          "sha256": "7E0BEF8E25B1565A146E4D72A5D7BEBD65724E185C0474D60A7595CA24C23672",
-          "url": "7e0bef8e_Serilog.Sinks.File.dll"
+          "sha256": "D106EE662960C5E990A6B2743C1F92459BB3D0E39C9C0474FC54C48D094827BF",
+          "url": "d106ee66_Serilog.Sinks.File.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Serilog.Sinks.Seq.dll",
           "size": 66848,
-          "sha256": "FD6EE8EA684E06919F8F15A0F752E84A3EE32244D41503D8CF893675206221AD",
-          "url": "fd6ee8ea_Serilog.Sinks.Seq.dll"
+          "sha256": "04314F518715D2232E04C66CB8C104665B73217772F0DC4AE4E0E497C2F9B815",
+          "url": "04314f51_Serilog.Sinks.Seq.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Buffers.dll",
           "size": 28960,
-          "sha256": "9534AC9C329CF25164E5D5A03B81F2C637D593A0BC2445E3A221E9A0D797D143",
-          "url": "9534ac9c_System.Buffers.dll"
+          "sha256": "F0A982CE8262F861D0BC99CF83D215C658C6E5472CF140266C46B0887843647D",
+          "url": "f0a982ce_System.Buffers.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Collections.Immutable.dll",
           "size": 264480,
-          "sha256": "7B43C0B63A9DE7EC44515E91D671EF36A445DBD6F2D22F7583AF6686C443C0B4",
-          "url": "7b43c0b6_System.Collections.Immutable.dll"
+          "sha256": "D9CD3B06FF179CA04EDB924BCB9110F1CFF2F28A544D0AC5AF48E1956498D775",
+          "url": "d9cd3b06_System.Collections.Immutable.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Diagnostics.DiagnosticSource.dll",
           "size": 205088,
-          "sha256": "33A83CECAAC495D35E79AF9CEC4103A23BA68DC2DBD94C5E97C77D2E2C3C243D",
-          "url": "33a83cec_System.Diagnostics.DiagnosticSource.dll"
+          "sha256": "5F7D4BA868DDEC2E4150E8F3CA55DCB556074CA5B261C17617345C9837831685",
+          "url": "5f7d4ba8_System.Diagnostics.DiagnosticSource.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.IO.Pipelines.dll",
           "size": 89888,
-          "sha256": "D106DB364111B425AF2048AE0952CC2DF4A7F6A1EA6CE3B7F60AFBAEBC83D2C8",
-          "url": "d106db36_System.IO.Pipelines.dll"
+          "sha256": "6F5B028F4045745E42002672CF0445D8BC5D9F9F4BF00DB9AD3DD6CE490750ED",
+          "url": "6f5b028f_System.IO.Pipelines.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Memory.dll",
           "size": 150304,
-          "sha256": "6C562D7A1A71AC2CD9B60D86A8DC2AE7A8CC367481B0259CD8F8050B4ED44344",
-          "url": "6c562d7a_System.Memory.dll"
+          "sha256": "9319C802F869D96654279DD1EA0B91DFAD8748BFA1801DD5D8810AFE8AE66C26",
+          "url": "9319c802_System.Memory.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Numerics.Vectors.dll",
           "size": 115488,
-          "sha256": "7C2D9CA87B65B04239705F963448BE66764AF903D35A376468827A07F494E7AC",
-          "url": "7c2d9ca8_System.Numerics.Vectors.dll"
+          "sha256": "3CDB14FACE0B2C6E6EA2C1F2AD5071C14151B45E6824DD539371BF7EC3E4D750",
+          "url": "3cdb14fa_System.Numerics.Vectors.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Reflection.Metadata.dll",
           "size": 492832,
-          "sha256": "85D42B3C148028A099931102C49A58593DD3BFED36DBD045AFC20E214DB0902E",
-          "url": "85d42b3c_System.Reflection.Metadata.dll"
+          "sha256": "53747388CE4F504B14D95E8A38A8D5EB03994007705882EE06A23557920CB874",
+          "url": "53747388_System.Reflection.Metadata.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Runtime.CompilerServices.Unsafe.dll",
           "size": 24352,
-          "sha256": "8A55F70B77162D6908045407684B9B44A7958AC34F7291E1AA98D7DF66C7002A",
-          "url": "8a55f70b_System.Runtime.CompilerServices.Unsafe.dll"
+          "sha256": "93B4AED9CA6F8A9468A76209389818FB185695DD6DC37C9B48330825D3F172EC",
+          "url": "93b4aed9_System.Runtime.CompilerServices.Unsafe.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Text.Encoding.CodePages.dll",
           "size": 766240,
-          "sha256": "6B4F75F6F548120A7ED6A9D55390EE9DB78699656368BD537847861272F43C8A",
-          "url": "6b4f75f6_System.Text.Encoding.CodePages.dll"
+          "sha256": "8AF2C2880CE64A9A869BC70773C08B16B2C3910616433221EA593C0DF94F3426",
+          "url": "8af2c288_System.Text.Encoding.CodePages.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Text.Encodings.Web.dll",
           "size": 84768,
-          "sha256": "F1298212C9C96D848642C06B809E58F011FDAC70669C37F1A9CE827F8030688D",
-          "url": "f1298212_System.Text.Encodings.Web.dll"
+          "sha256": "886B22BEF4F4C935D0ACF05A90B4C9284621B3CC67C1882D396D1CC1BDEAE335",
+          "url": "886b22be_System.Text.Encodings.Web.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Text.Json.dll",
           "size": 731424,
-          "sha256": "053CB80C59821D962C77DC8E9E5C6FD5450FB7DEA9E5BFD706027FAEA9CC9CFB",
-          "url": "053cb80c_System.Text.Json.dll"
+          "sha256": "1B02FFBE5A3533C2B14C03995C934FD4B16D3B65891CD33C53E4A1DCC5AD1519",
+          "url": "1b02ffbe_System.Text.Json.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Threading.Channels.dll",
           "size": 83744,
-          "sha256": "A88870478C139B933146CA49B28D7DBE11F56C6F81A4207AA8EE81DA6ACB9F4C",
-          "url": "a8887047_System.Threading.Channels.dll"
+          "sha256": "CA738B2A95238F09BFB9F435CC4F70F9494EB908F47F9FACAA3F5935CC1B1573",
+          "url": "ca738b2a_System.Threading.Channels.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.Threading.Tasks.Extensions.dll",
           "size": 33056,
-          "sha256": "F43407DE668E522A5E2CB8AB4825E9A83FFE2E81D327E85C6D297DF89AFE5658",
-          "url": "f43407de_System.Threading.Tasks.Extensions.dll"
+          "sha256": "1B6C2449DD3D792931F8FB52BA89379C218BE27C97587DDDAE0B435BB4EEB4A0",
+          "url": "1b6c2449_System.Threading.Tasks.Extensions.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/System.ValueTuple.dll",
           "size": 24864,
-          "sha256": "20C87686F9CA9B62A4A866F701255BA850ACE38D3CA24A5854BF9EA3BE504AB5",
-          "url": "20c87686_System.ValueTuple.dll"
+          "sha256": "6BB37F196A1ACCF4706655659F869B8B0E5129D93F40200A07EF6605E11BA023",
+          "url": "6bb37f19_System.ValueTuple.dll"
         },
         {
           "path": "GUI/AurelionFont/Aurelion-Bold.fnt",
@@ -596,6 +596,12 @@
           "url": "CoopButtons.xml"
         },
         {
+          "path": "GUI/Brushes/CoopMainMenuNotices.xml",
+          "size": 2148,
+          "sha256": "88EA94E1BF67EE4AB0AE5DF58AE30419A84072E9B288F1BDE59BBD1E68F92E53",
+          "url": "88ea94e1_CoopMainMenuNotices.xml"
+        },
+        {
           "path": "GUI/Brushes/CoopPlayerList.xml",
           "size": 957,
           "sha256": "46E4AABDE60036ED82F9D3026D442AB0C0A2229972299D0D884FE77E0FBC8A38",
@@ -660,6 +666,12 @@
           "size": 1890,
           "sha256": "C1D5F0563C307E88F0200766F6E1D74841BF6CB814B82D32C749D02E0396B674",
           "url": "CoopLocationPlayerInteractionWaitingOverlay.xml"
+        },
+        {
+          "path": "GUI/Prefabs/CoopMainMenuNotices.xml",
+          "size": 10165,
+          "sha256": "44523CAC7E2925114C37124B1686458D3185DF4B14620C5F7297B75DDBB7235A",
+          "url": "44523cac_CoopMainMenuNotices.xml"
         },
         {
           "path": "GUI/Prefabs/CoopOptionsUIMovie.xml",
@@ -812,16 +824,22 @@
           "url": "0a5cdc50_AurelionSpriteData.xml"
         },
         {
+          "path": "managed-config-catalog.json",
+          "size": 5658,
+          "sha256": "35E97D58B4B55D61F21F53C0D4A3FD59F5C53E619EA2B04AD624B5E9B821FEF6",
+          "url": "35e97d58_managed-config-catalog.json"
+        },
+        {
           "path": "mod-config.default.json",
-          "size": 16693,
-          "sha256": "8D5CC7BCB6F062B996BEC8A5C99D56449595A7D396F23A46F4C82738FC51599E",
-          "url": "8d5cc7bc_mod-config.default.json"
+          "size": 17031,
+          "sha256": "B42C2B83DF37D4FBDB677122958C0EB20A59509268A0567ECD8C162850454DD7",
+          "url": "b42c2b83_mod-config.default.json"
         },
         {
           "path": "ModuleData/coop_fixed_town_npcs.xml",
-          "size": 49070,
-          "sha256": "EDD806219618AC80E32575011B9F80C93B477CD4BB78C1F949B04E370438F45B",
-          "url": "edd80621_coop_fixed_town_npcs.xml"
+          "size": 58870,
+          "sha256": "3E3BDBAE5A87E22B390702CCA07F5D1D0E2B7CE1C99896F201D89EFAE4CC38DD",
+          "url": "3e3bdbae_coop_fixed_town_npcs.xml"
         },
         {
           "path": "ModuleData/coop_minor_factions.xml",
@@ -837,9 +855,9 @@
         },
         {
           "path": "ModuleData/coop_wanderers.xml",
-          "size": 17588,
-          "sha256": "ED37F75CB8E0AD3384A7193CBFBF0BE9EF1F913CED5AFABDD8B480B4F2D90932",
-          "url": "ed37f75c_coop_wanderers.xml"
+          "size": 17589,
+          "sha256": "37B11818B2E9338C4E7C8BB5D2C5FE2E845A5F2DE81221840AA39472FEBC6D5A",
+          "url": "37b11818_coop_wanderers.xml"
         },
         {
           "path": "ModuleData/coop_wanderer_strings.xml",
@@ -849,9 +867,9 @@
         },
         {
           "path": "ModuleData/global_strings.xml",
-          "size": 21701,
-          "sha256": "EAC1DC4F36670EEB2EC5AC181C5A11C20A08076211972922D450F94C6483F878",
-          "url": "eac1dc4f_global_strings.xml"
+          "size": 23409,
+          "sha256": "522564644BD0C6F4C7F327AE16A49794F7632BDD81633969390E078F2E08FDF2",
+          "url": "52256464_global_strings.xml"
         },
         {
           "path": "ModuleData/tournament_spectator_throwables.xml",
@@ -861,15 +879,15 @@
         },
         {
           "path": "Server Instructions.md",
-          "size": 5926,
-          "sha256": "42A80563856BEF43D274D5A36C5A704B397E9BF96CEF8F47FCB399950E3B9CAA",
-          "url": "Server%20Instructions.md"
+          "size": 6076,
+          "sha256": "2273163A97982D0A403FFBB4A80D566522D564913819DD2A44F0369A09B0E06A",
+          "url": "2273163a_Server_Instructions.md"
         },
         {
           "path": "SubModule.xml",
           "size": 3245,
-          "sha256": "0603C06D92175584FE6F85598EDBD13D907614A3F2E1D4090EC4CA6B18691DC3",
-          "url": "0603c06d_SubModule.xml"
+          "sha256": "9394CA37083EE64A546A199D28A819F7B34749B80C08F0275B2DB32E5C1128D7",
+          "url": "9394ca37_SubModule.xml"
         },
         {
           "path": "ThirdPartyNotices/Concentus-LICENSE.txt",
