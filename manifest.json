@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "6A809E5DEFCEB23475957FEEF32E033107FFF1FA2D64B48C3995694ABFACDA9F",
-          "url": "6a809e5d_build.json"
+          "sha256": "A6575A07D19718544BA6DEF2B5659478C62608C4F71338E9962D4B7161FE5168",
+          "url": "a6575a07_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 3005231,
-          "sha256": "C6E3BEA4005EB4100D08E6F47F6AAE8AD95934C280D81DEB1A58E9CA4C669A04",
-          "url": "c6e3bea4_studio-project.json"
+          "size": 2989858,
+          "sha256": "3D4FDB95B924F7D5B6FE865F2F8A743910FFF858A9C4F1A5163F1629E0229DAA",
+          "url": "3d4fdb95_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 1866240,
-          "sha256": "C33F43058C83BF2F5FB72101C5FF2F874D2548B68192C7C0C68F51B3F7CD0347",
-          "url": "c33f4305_Aurelion.Core.dll"
+          "size": 1857024,
+          "sha256": "42E58CDC40F22238760E9B9173E37541C2200357956BA11106E2D4DDF230F8EF",
+          "url": "42e58cdc_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -2053,62 +2053,6 @@
           "size": 9490,
           "sha256": "3529D6410AA738F1642B30FE3BC236CC563C36C923FDB08D85AC1043581368E4",
           "url": "3529d641_SubModule.xml"
-        }
-      ]
-    },
-    {
-      "id": "AdvancedBattleFormations",
-      "folder": "AdvancedBattleFormations",
-      "name": "Advanced Battle Formations - Battalion Command v1.0.5",
-      "version": "v1.0.28",
-      "files": [
-        {
-          "path": "bin/Win64_Shipping_Client/AdvancedBattleFormations.dll",
-          "size": 1059840,
-          "sha256": "011F67747A2052A337139844DB32C9F02A2F46BABE9AD8C157B7D26A9DD8878A",
-          "url": "011f6774_AdvancedBattleFormations.dll"
-        },
-        {
-          "path": "GUI/Prefabs/ABF_BattalionMarkers.xml",
-          "size": 161837,
-          "sha256": "B832BEEEBAED9227097F99CCB9AE500F8F7BABE54FA41D3F2A272200EA2FB9E7",
-          "url": "b832beee_ABF_BattalionMarkers.xml"
-        },
-        {
-          "path": "ModuleData/Languages/FR/language_data.xml",
-          "size": 144,
-          "sha256": "7D9B5267C40CECC055F3EADBE38B31C24E7C279927129141D63284D31F057E91",
-          "url": "7d9b5267_language_data.xml"
-        },
-        {
-          "path": "ModuleData/Languages/FR/std_module_strings_xml.xml",
-          "size": 15257,
-          "sha256": "99E295F3521798EAB5B0ECC4DCC14F6FC375653ABE7FED1D4217EBA2240AD1F5",
-          "url": "99e295f3_std_module_strings_xml.xml"
-        },
-        {
-          "path": "ModuleData/Languages/std_module_strings_xml.xml",
-          "size": 13784,
-          "sha256": "49FFB20A447E11F73FB38DE3F39A853CC9991CE917A020D8F06BF8CC92FEEC92",
-          "url": "49ffb20a_std_module_strings_xml.xml"
-        },
-        {
-          "path": "README_EN.txt",
-          "size": 8928,
-          "sha256": "B1530D70EE13A2758B1F806A296A95B009F59FD47C87A6280EFB011099FEF0C0",
-          "url": "b1530d70_README_EN.txt"
-        },
-        {
-          "path": "README_FR.txt",
-          "size": 9780,
-          "sha256": "B8B271BBC3D5446C3403CFD4F82381AD0AEA6A6CF48DCD4806592DE2988745DC",
-          "url": "b8b271bb_README_FR.txt"
-        },
-        {
-          "path": "SubModule.xml",
-          "size": 907,
-          "sha256": "FE7BC9D5F91F45F47972B88A2E103937C9ED04BEE08217BB405151D840D77FB8",
-          "url": "fe7bc9d5_SubModule.xml"
         }
       ]
     },
