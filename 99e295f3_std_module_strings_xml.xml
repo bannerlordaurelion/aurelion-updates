@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <tags>
+    <tag language="Français" />
+  </tags>
+  <strings>
+    <string id="abf02d4b1366a" text="Poids relatif de cette doctrine classique éligible en défense, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 4." />
+    <string id="abf04178beccd" text="Effectif restant d’un bataillon engagé, par rapport à son effectif de référence. 65 % signifie qu’un renfort devient possible après 35 % de pertes, si une réserve est disponible." />
+    <string id="abf080e950afb" text="Intègre les formations montées au dispositif initial jusqu’à leur libération. Désactivé, leur comportement natif commence immédiatement." />
+    <string id="abf0bcc9c2168" text="Active les préréglages avec les touches et le modificateur choisis. Le joueur conserve le contrôle manuel ; désactiver d’abord la délégation à l’IA." />
+    <string id="abf13f165cde3" text="Positionne les bataillons extérieurs en avant du centre. Désactiver pour l’exclure de la sélection et de l’adaptation de l’IA." />
+    <string id="abf198dce4d70" text="Probabilité d’autoriser un flanquage (%)" />
+    <string id="abf1bc7856ff8" text="Front renforcé" />
+    <string id="abf1c11b07305" text="Poids relatif de cette doctrine classique éligible en attaque, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 4." />
+    <string id="abf1ce1bcb09a" text="Poids relatif de cette doctrine classique éligible en attaque, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 10." />
+    <string id="abf20fcd160d8" text="Tirage indépendant pour chaque flanc afin d’envisager les archers ennemis à pied exposés. Un trajet viable est nécessaire ; sinon l’infanterie peut être ciblée. Défaut : 40 %." />
+    <string id="abf23d78b26d0" text="Poids relatif de cette doctrine classique éligible en défense, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 13." />
+    <string id="abf26394fb7ad" text="Double ligne" />
+    <string id="abf2673838b68" text="Délai de stagnation près de l’ennemi (s)" />
+    <string id="abf27376b091d" text="Distance entre les points d’ancrage des armées à laquelle la cavalerie intégrée retrouve ses comportements montés natifs. Une libération anticipée reste possible. Défaut : 100 m." />
+    <string id="abf2cb7ed2de5" text="Ailes avancées" />
+    <string id="abf2dd26d34b3" text="Tirage par bataille pour autoriser le flanquage. Ne garantit pas un départ : réserves disponibles, engagement du front, terrain et cibles valides restent nécessaires. Défaut : 50 %." />
+    <string id="abf2efcbfde28" text="03 - Sélection des doctrines - Défense" />
+    <string id="abf34bf80b1a9" text="Temps sans progression réelle du front avant d’envisager la navigation native, auquel s’ajoutent 8 s de tolérance de cohésion. Le regroupement dispose d’un délai distinct de 20 s. Défaut : 7 s." />
+    <string id="abf38f8c412e7" text="Délai avant le début de l’avance coordonnée de l’attaquant, une fois son déploiement prêt. Défaut : 8 s." />
+    <string id="abf3f44942ab5" text="Quinconce (poids)" />
+    <string id="abf426925d724" text="Ailes avancées (poids)" />
+    <string id="abf4359514608" text="Probabilité d’un second flanquage (%)" />
+    <string id="abf4422cbc3f2" text="Activer les journaux de bataille" />
+    <string id="abf44e3de86f3" text="04 - Postures défensives" />
+    <string id="abf459c571856" text="Distance de sécurité vis-à-vis des troupes ennemies à pied déclenchant le repli à travers l’infanterie alliée. Défaut : 55 m." />
+    <string id="abf4a0e89204b" text="Autorise l’armée attaquante à changer de doctrine selon le front adverse observé avant l’engagement." />
+    <string id="abf4d49ab9576" text="Poids relatif de cette doctrine classique éligible en attaque, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 23." />
+    <string id="abf4e77a2ca2f" text="06 - Réserves et flanquages" />
+    <string id="abf5076c1b088" text="Poids relatif de cette doctrine classique éligible en attaque, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 28." />
+    <string id="abf541fe9a4cb" text="Attente après le déploiement (s)" />
+    <string id="abf54c869ab15" text="02 - Sélection des doctrines - Attaque" />
+    <string id="abf550a389d3c" text="Effectif restant déclenchant le soutien (%)" />
+    <string id="abf55391263d5" text="Intégrer la cavalerie au déploiement" />
+    <string id="abf55da4bcf3e" text="Ailes avancées (poids)" />
+    <string id="abf617e12244c" text="Préférence pour les archers ennemis (%)" />
+    <string id="abf6561410172" text="Défense agressive" />
+    <string id="abf6578f958cc" text="Double ligne (poids)" />
+    <string id="abf6f64953e85" text="Les bataillons de première ligne compatibles forment un mur de boucliers à l’approche ennemie. Poids de sélection par défaut : 25, relatif aux autres postures éligibles." />
+    <string id="abf6fa89f6b6b" text="05 - Rideau d’archers" />
+    <string id="abf6fd765dbce" text="Front renforcé (poids)" />
+    <string id="abf713d5d90fb" text="Autoriser les flanquages de réserve" />
+    <string id="abf71daca3525" text="Probabilité conditionnelle d’autoriser une seconde réserve sur l’aile opposée, si le flanquage est déjà autorisé. Nécessite une autre réserve disponible. Défaut : 30 %." />
+    <string id="abf74cc607596" text="Double ligne (poids)" />
+    <string id="abf74db91e4f5" text="Autorise des contre-charges locales contre l’infanterie ennemie proche. Poids de sélection par défaut : 30, relatif aux autres postures éligibles." />
+    <string id="abf7540e0f8cd" text="Ligne étendue (poids)" />
+    <string id="abf754d66cf0b" text="Probabilité du rideau d’archers (%)" />
+    <string id="abf7acb7f75ae" text="Quinconce (poids)" />
+    <string id="abf7bb6196bde" text="Une première ligne soutenue par une seconde ligne de bataillons de réserve. Désactiver pour l’exclure de la sélection et de l’adaptation de l’IA." />
+    <string id="abf7d8769f48b" text="Autorise d’autres changements de doctrine pendant l’avance, selon les conditions de confirmation, de cohésion et de délai. Nécessite l’adaptation au déploiement adverse." />
+    <string id="abf7e213e895e" text="Poids relatif de cette doctrine classique éligible en défense, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 18." />
+    <string id="abf81f6423467" text="01 - Doctrines de déploiement" />
+    <string id="abf821237e32a" text="Adapter la formation pendant l’avance" />
+    <string id="abf8358a65d1a" text="Probabilité initiale indépendante en attaque, si le rideau est activé et éligible. 0 = jamais ; 100 = toujours si éligible. Il faut au moins deux bataillons d’infanterie et une formation d’archers à pied. Défaut : 5 %." />
+    <string id="abf84400cbe98" text="Défense compacte (mur de boucliers)" />
+    <string id="abf8a19c35e2f" text="Centre avancé (poids)" />
+    <string id="abf8b5a96f66d" text="Poids relatif de cette doctrine classique éligible en attaque, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 12." />
+    <string id="abf8cd605c087" text="Quinconce" />
+    <string id="abf9144e8d25d" text="Ligne étendue" />
+    <string id="abf949a63e1b0" text="Centre avancé" />
+    <string id="abf94b8b57291" text="Activer les raccourcis de formation du joueur" />
+    <string id="abf9ba5815eab" text="Écrit les diagnostics dans le dossier Logs du module (ou l’emplacement de secours existant). Utile pour signaler des bugs." />
+    <string id="abf9c4c003b02" text="07 - Adaptation tactique et temporisation" />
+    <string id="abfa723938ad9" text="Poids relatif de cette doctrine classique éligible en défense, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 16." />
+    <string id="abfa7afed5840" text="Durée maximale de tir après stabilisation du rideau offensif. Il peut se replier plus tôt s’il subit des dégâts, est menacé ou ne peut pas tirer efficacement. Défaut : 60 s." />
+    <string id="abfa8d24769b3" text="Défense statique" />
+    <string id="abfaff2b586e7" text="Touche de modification (0-2)" />
+    <string id="abfb8aa04dbd3" text="Permet aux IA des deux camps d’envoyer des réserves disponibles en flanquage. Désactivé, elles conservent leur rôle de soutien." />
+    <string id="abfbaf8f8d362" text="Ligne étendue (poids)" />
+    <string id="abfc2cd415dfb" text="Distance de repli (m)" />
+    <string id="abfc6cd204146" text="Un tirage commun à la bataille autorise l’étude d’attaques à revers contre l’infanterie ou les archers à pied. Chaque réserve évalue son propre trajet. Défaut : 20 %." />
+    <string id="abfc71022cbcc" text="0 = Ctrl (défaut) ; 1 = Ctrl+Maj ; 2 = Maj. S’applique aux sept touches." />
+    <string id="abfc76915666d" text="Préférence pour les attaques à revers (%)" />
+    <string id="abfca27fcd688" text="Positionne les bataillons centraux en avant des ailes. Désactiver pour l’exclure de la sélection et de l’adaptation de l’IA." />
+    <string id="abfcc0ef3be45" text="Rideau d’archers" />
+    <string id="abfcd038f9ef6" text="Déploie les archers devant l’infanterie, puis les replie derrière l’armée. Désactiver pour l’exclure de la sélection et de l’adaptation de l’IA." />
+    <string id="abfd42839b0a9" text="Poids relatif de cette doctrine classique éligible en défense, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 39." />
+    <string id="abfd5d67936a3" text="Dispose les bataillons d’infanterie en quinconce. Désactiver pour l’exclure de la sélection et de l’adaptation de l’IA." />
+    <string id="abfd7c95c9adb" text="Durée maximale du harcèlement offensif (s)" />
+    <string id="abfd96981ce69" text="10 - Diagnostic des batailles" />
+    <string id="abfd9e8d544c9" text="Poids relatif de cette doctrine classique éligible en défense, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 10." />
+    <string id="abfda8242364c" text="Front renforcé (poids)" />
+    <string id="abfdd4b95c6ed" text="Maintient la position jusqu’au contact local. Poids de sélection par défaut : 45, relatif aux autres postures éligibles." />
+    <string id="abfe0163cda4d" text="Centre avancé (poids)" />
+    <string id="abfe44144d34d" text="Probabilité du rideau d’archers (%)" />
+    <string id="abfe5d383aab5" text="Adapter le déploiement à l’ennemi" />
+    <string id="abfe6caf3cb6c" text="08 - Cavalerie" />
+    <string id="abfe91d430e9b" text="Affecte davantage de bataillons à la première ligne et réduit les réserves. Désactiver pour l’exclure de la sélection et de l’adaptation de l’IA." />
+    <string id="abfec3fbfdf8f" text="Distance d’autonomie de la cavalerie (m)" />
+    <string id="abfed2030b3b1" text="Probabilité initiale indépendante en défense, si le rideau est activé et éligible. 0 = jamais ; 100 = toujours si éligible. Il faut au moins deux bataillons d’infanterie et une formation d’archers à pied. Défaut : 45 %." />
+    <string id="abff9ec148c1d" text="Déploie les bataillons d’infanterie sur un front plus large. Désactiver pour l’exclure de la sélection et de l’adaptation de l’IA." />
+    <string id="abffed6dde7af" text="Poids relatif de cette doctrine classique éligible en attaque, après le tirage du rideau. Plus il est élevé, plus la sélection est probable. 0 l’exclut du tirage initial, pas de l’adaptation. Défaut : 23." />
+    <string id="abffed7112cac" text="09 - Commandes du joueur" />
+    <string id="abfbc53group" text="11 - Commandement de bataillon et marche" />
+    <string id="abfbc53enabled" text="Activer le commandement de bataillon" />
+    <string id="abfbc53enabledhint" text="Permet à ABF de vous attribuer un bataillon lorsque vous servez sous les ordres d’un commandant IA. S’applique à la prochaine bataille." />
+    <string id="abfbc53march" text="Activer marche manuelle (N)" />
+    <string id="abfbc53marchhint" text="Version test : N alterne marche et course pour vos fantassins. Les formations IA utilisent la coordination ABF sans plafond de vitesse ajouté." />
+    <string id="abfbc54bcgroup" text="11 - Commandement de bataillon" />
+    <string id="abfbc54marchgroup" text="12 - Marche" />
+    <string id="abfbc54march" text="Activer marche manuelle (N)" />
+    <string id="abfbc54marchhint" text="Version test : N alterne marche et course pour vos fantassins. Les formations IA utilisent la coordination ABF sans plafond de vitesse ajouté." />
+    <string id="abfbc54distance" text="Autoriser la course à proximité des ennemis" />
+    <string id="abfbc54distancehint" text="Inactif pour les formations IA dans cette version test." />
+    <string id="abfbc54meters" text="Distance de passage à la course (m)" />
+    <string id="abfbc54metershint" text="Utilisée uniquement si le mode distance est activé. Distance entre le centre de la formation et l’ennemi connu le plus proche." />
+    <string id="abfbc54mount" text="Synchroniser la cavalerie pendant l’avancée" />
+    <string id="abfbc54mounthint" text="Limite la vitesse des montures uniquement pendant les déplacements tactiques coordonnés par ABF. Le combat monté natif reste libre." />
+    <string id="abfminsize" text="Effectif minimum pour activer ABF" />
+    <string id="abfminsizehint" text="Nombre minimum de soldats déployés par équipe au début de la bataille. En dessous, l’IA native est conservée. 0 désactive le seuil. Défaut : 60." />
+    <string id="abfminsizegroup" text="00 - Paramètres généraux" />
+    <string id="abf104ddhelp" text="Choisir une touche dans la liste. Maintenir le modificateur choisi (Ctrl par défaut). Invalid désactive ce raccourci. Éviter les doublons." />
+    <string id="abf104dd0" text="Touche : Double ligne" />
+    <string id="abf104dd1" text="Touche : Ligne étendue" />
+    <string id="abf104dd2" text="Touche : Front renforcé" />
+    <string id="abf104dd3" text="Touche : Centre avancé" />
+    <string id="abf104dd4" text="Touche : Ailes avancées" />
+    <string id="abf104dd5" text="Touche : Quinconce" />
+    <string id="abf104dd6" text="Touche : Rideau d’archers" />
+  </strings>
+</base>

@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <tags>
+    <tag language="English" />
+  </tags>
+  <strings>
+    <string id="abf02d4b1366a" text="Relative chance of selecting this eligible classic doctrine when defending, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 4." />
+    <string id="abf04178beccd" text="Remaining strength of an engaged frontline battalion, relative to its starting strength. 65% means support becomes eligible after 35% losses, if a reserve is available." />
+    <string id="abf080e950afb" text="Keeps mounted formations in the initial tactical deployment until released. When disabled, native mounted behaviour starts immediately." />
+    <string id="abf0bcc9c2168" text="Enables one-shot deployment presets using the selected keys and modifier. The player retains manual command; disable AI delegation first." />
+    <string id="abf13f165cde3" text="Places the outer battalions ahead of the centre. Disable to exclude it from AI selection and adaptation." />
+    <string id="abf198dce4d70" text="Flanking authorization chance (%)" />
+    <string id="abf1bc7856ff8" text="Reinforced front" />
+    <string id="abf1c11b07305" text="Relative chance of selecting this eligible classic doctrine when attacking, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 4." />
+    <string id="abf1ce1bcb09a" text="Relative chance of selecting this eligible classic doctrine when attacking, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 10." />
+    <string id="abf20fcd160d8" text="Independent roll for each flank to consider exposed enemy foot archers. A viable route is required; otherwise infantry may be targeted. Default: 40%." />
+    <string id="abf23d78b26d0" text="Relative chance of selecting this eligible classic doctrine when defending, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 13." />
+    <string id="abf26394fb7ad" text="Double line" />
+    <string id="abf2673838b68" text="Near-enemy movement stall timeout (s)" />
+    <string id="abf27376b091d" text="Distance between army anchors at which integrated cavalry is released to native mounted behaviours. Earlier release remains possible. Default: 100 m." />
+    <string id="abf2cb7ed2de5" text="Advanced wings" />
+    <string id="abf2dd26d34b3" text="One roll per battle to authorize flanking. It does not guarantee a departure: available reserves, frontline engagement, terrain and valid targets are still required. Default: 50%." />
+    <string id="abf2efcbfde28" text="03 - Doctrine selection - Defence" />
+    <string id="abf34bf80b1a9" text="Time without actual frontline progress before native navigation is considered, plus 8 s of cohesion grace. Regrouping has a separate 20 s grace period. Default: 7 s." />
+    <string id="abf38f8c412e7" text="Delay before the attacking army begins its coordinated advance, once deployment is ready. Default: 8 s." />
+    <string id="abf3f44942ab5" text="Checkerboard (weight)" />
+    <string id="abf426925d724" text="Advanced wings (weight)" />
+    <string id="abf4359514608" text="Second flanking battalion chance (%)" />
+    <string id="abf4422cbc3f2" text="Enable battle logs" />
+    <string id="abf44e3de86f3" text="04 - Defensive postures" />
+    <string id="abf459c571856" text="Safety distance from hostile foot troops that triggers withdrawal through friendly infantry. Default: 55 m." />
+    <string id="abf4a0e89204b" text="Allows an attacking army to change its doctrine in response to the observed enemy frontage before engagement." />
+    <string id="abf4d49ab9576" text="Relative chance of selecting this eligible classic doctrine when attacking, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 23." />
+    <string id="abf4e77a2ca2f" text="06 - Reserves and flanking" />
+    <string id="abf5076c1b088" text="Relative chance of selecting this eligible classic doctrine when attacking, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 28." />
+    <string id="abf541fe9a4cb" text="Wait after deployment (s)" />
+    <string id="abf54c869ab15" text="02 - Doctrine selection - Attack" />
+    <string id="abf550a389d3c" text="Frontline strength triggering support (%)" />
+    <string id="abf55391263d5" text="Include cavalry in deployment" />
+    <string id="abf55da4bcf3e" text="Advanced wings (weight)" />
+    <string id="abf617e12244c" text="Archer target preference (%)" />
+    <string id="abf6561410172" text="Aggressive defence" />
+    <string id="abf6578f958cc" text="Double line (weight)" />
+    <string id="abf6f64953e85" text="Eligible shield-capable frontline battalions form shield walls as the enemy approaches. Default selection weight: 25, relative to other eligible postures." />
+    <string id="abf6fa89f6b6b" text="05 - Archer screen" />
+    <string id="abf6fd765dbce" text="Reinforced front (weight)" />
+    <string id="abf713d5d90fb" text="Enable reserve infantry flanking" />
+    <string id="abf71daca3525" text="Conditional chance of authorizing a second reserve on the opposite flank, after flanking is allowed. Requires another available reserve. Default: 30%." />
+    <string id="abf74cc607596" text="Double line (weight)" />
+    <string id="abf74db91e4f5" text="Allows local countercharges against nearby enemy infantry. Default selection weight: 30, relative to other eligible postures." />
+    <string id="abf7540e0f8cd" text="Extended line (weight)" />
+    <string id="abf754d66cf0b" text="Archer screen chance (%)" />
+    <string id="abf7acb7f75ae" text="Checkerboard (weight)" />
+    <string id="abf7bb6196bde" text="A frontline supported by a second line of reserve battalions. Disable to exclude it from AI selection and adaptation." />
+    <string id="abf7d8769f48b" text="Allows further doctrine changes while advancing, within confirmation, cohesion and cooldown limits. Requires enemy-deployment adaptation to be enabled." />
+    <string id="abf7e213e895e" text="Relative chance of selecting this eligible classic doctrine when defending, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 18." />
+    <string id="abf81f6423467" text="01 - Deployment doctrines" />
+    <string id="abf821237e32a" text="Adapt during the advance" />
+    <string id="abf8358a65d1a" text="Independent initial chance when attacking, if enabled and eligible. 0 = never; 100 = always when eligible. At least two infantry battalions and one foot archer formation are required. Default: 5%." />
+    <string id="abf84400cbe98" text="Compact defence (shield wall)" />
+    <string id="abf8a19c35e2f" text="Advanced centre (weight)" />
+    <string id="abf8b5a96f66d" text="Relative chance of selecting this eligible classic doctrine when attacking, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 12." />
+    <string id="abf8cd605c087" text="Checkerboard" />
+    <string id="abf9144e8d25d" text="Extended line" />
+    <string id="abf949a63e1b0" text="Advanced centre" />
+    <string id="abf94b8b57291" text="Enable player formation shortcuts" />
+    <string id="abf9ba5815eab" text="Writes battle diagnostics to the module Logs folder (or the existing fallback location). Useful when reporting bugs." />
+    <string id="abf9c4c003b02" text="07 - Tactical adaptation and timing" />
+    <string id="abfa723938ad9" text="Relative chance of selecting this eligible classic doctrine when defending, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 16." />
+    <string id="abfa7afed5840" text="Maximum firing time once the attacking archer screen is settled. It can withdraw sooner if hit, threatened or unable to fire effectively. Default: 60 s." />
+    <string id="abfa8d24769b3" text="Static defence" />
+    <string id="abfaff2b586e7" text="Shortcut modifier (0-2)" />
+    <string id="abfb8aa04dbd3" text="Allows AI on both sides to assign available infantry reserves to flank missions. When disabled, reserves retain their normal support role." />
+    <string id="abfbaf8f8d362" text="Extended line (weight)" />
+    <string id="abfc2cd415dfb" text="Withdrawal distance (m)" />
+    <string id="abfc6cd204146" text="One shared battle roll authorizes consideration of rear attacks against infantry or foot archers. Each reserve evaluates its own route. Default: 20%." />
+    <string id="abfc71022cbcc" text="0=Ctrl (default); 1=Ctrl+Shift; 2=Shift. Applies to all seven keys." />
+    <string id="abfc76915666d" text="Rear attack preference (%)" />
+    <string id="abfca27fcd688" text="Places the central battalions ahead of the wings. Disable to exclude it from AI selection and adaptation." />
+    <string id="abfcc0ef3be45" text="Archer screen" />
+    <string id="abfcd038f9ef6" text="Deploys archers ahead of infantry, then withdraws them behind the army. Disable to exclude it from AI selection and adaptation." />
+    <string id="abfd42839b0a9" text="Relative chance of selecting this eligible classic doctrine when defending, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 39." />
+    <string id="abfd5d67936a3" text="Uses staggered infantry battalions across the lines. Disable to exclude it from AI selection and adaptation." />
+    <string id="abfd7c95c9adb" text="Maximum offensive harassment (s)" />
+    <string id="abfd96981ce69" text="10 - Battle diagnostics" />
+    <string id="abfd9e8d544c9" text="Relative chance of selecting this eligible classic doctrine when defending, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 10." />
+    <string id="abfda8242364c" text="Reinforced front (weight)" />
+    <string id="abfdd4b95c6ed" text="Holds ground until local enemy contact. Default selection weight: 45, relative to other eligible postures." />
+    <string id="abfe0163cda4d" text="Advanced centre (weight)" />
+    <string id="abfe44144d34d" text="Archer screen chance (%)" />
+    <string id="abfe5d383aab5" text="Adapt to enemy deployment" />
+    <string id="abfe6caf3cb6c" text="08 - Cavalry" />
+    <string id="abfe91d430e9b" text="Commits more infantry battalions to the frontline and keeps fewer in reserve. Disable to exclude it from AI selection and adaptation." />
+    <string id="abfec3fbfdf8f" text="Cavalry autonomy distance (m)" />
+    <string id="abfed2030b3b1" text="Independent initial chance when defending, if enabled and eligible. 0 = never; 100 = always when eligible. At least two infantry battalions and one foot archer formation are required. Default: 45%." />
+    <string id="abff9ec148c1d" text="Deploys infantry across a wider frontage. Disable to exclude it from AI selection and adaptation." />
+    <string id="abffed6dde7af" text="Relative chance of selecting this eligible classic doctrine when attacking, after the archer-screen roll. Higher = more likely. 0 excludes it from initial selection, not adaptation. Default: 23." />
+    <string id="abffed7112cac" text="09 - Player commands" />
+    <string id="abfbc53group" text="11 - Battalion Command and marching" />
+    <string id="abfbc53enabled" text="Enable Battalion Command" />
+    <string id="abfbc53enabledhint" text="Allow ABF to assign you a battalion when serving under an AI army commander. Applies to the next battle." />
+    <string id="abfbc53march" text="Enable manual marching (N)" />
+    <string id="abfbc53marchhint" text="Test version: N switches your own infantry between walking and running. AI uses ABF coordination without the added speed cap." />
+    <string id="abfbc54bcgroup" text="11 - Battalion Command" />
+    <string id="abfbc54marchgroup" text="12 - Marching" />
+    <string id="abfbc54march" text="Enable manual marching (N)" />
+    <string id="abfbc54marchhint" text="Test version: N switches your own infantry between walking and running. AI uses ABF coordination without the added speed cap." />
+    <string id="abfbc54distance" text="Allow running near enemies" />
+    <string id="abfbc54distancehint" text="Inactive for AI formations in this test version." />
+    <string id="abfbc54meters" text="Running distance (m)" />
+    <string id="abfbc54metershint" text="Only used when distance mode is enabled. Distance from formation center to nearest known enemy agent." />
+    <string id="abfbc54mount" text="Synchronize cavalry during advance" />
+    <string id="abfbc54mounthint" text="Limit mounted speed only during coordinated ABF tactical movement. Native mounted combat remains unrestricted." />
+    <string id="abfminsize" text="Minimum army size for ABF" />
+    <string id="abfminsizehint" text="Minimum deployed troops per team at battle start. Smaller teams retain native AI. 0 disables the minimum. Default: 60." />
+    <string id="abfminsizegroup" text="00 - General settings" />
+    <string id="abf104ddhelp" text="Choose a key from the list. Hold the configured modifier (Ctrl by default). Invalid disables this shortcut. Avoid duplicate keys." />
+    <string id="abf104dd0" text="Double Line key" />
+    <string id="abf104dd1" text="Extended Line key" />
+    <string id="abf104dd2" text="Reinforced Front key" />
+    <string id="abf104dd3" text="Advanced Center key" />
+    <string id="abf104dd4" text="Advanced Wings key" />
+    <string id="abf104dd5" text="Checkerboard key" />
+    <string id="abf104dd6" text="Archer Screen key" />
+  </strings>
+</base>

@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "0F0C6C0B14C6764ED285FDEDC4B472D73559E90B71E60AF77C767FFEB25EC8EC",
-          "url": "0f0c6c0b_build.json"
+          "sha256": "B5CDB2D943D157B60500C44103A33391B5ADCDE872A3F3D8D352C2982A102B98",
+          "url": "b5cdb2d9_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 2948291,
-          "sha256": "76A86A97DA32AF8FD430C0C5196C15D62AF3C6701836A318ED8BC020B8E16955",
-          "url": "76a86a97_studio-project.json"
+          "size": 3005231,
+          "sha256": "40D16C18B20864A50F251ED426596AC2EAF835CE9FD7AC3E484351CEB0C715E9",
+          "url": "40d16c18_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 1836032,
-          "sha256": "ADECB270D88EABD0FB20B78AE515DC2826E1C78FE573519E5C72149691201699",
-          "url": "adecb270_Aurelion.Core.dll"
+          "size": 1866240,
+          "sha256": "3780E1DCA043CADA0E3DEC8E19681373A33EC61EC9D338840EDDDB3DB80B4A52",
+          "url": "3780e1dc_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -2053,6 +2053,2910 @@
           "size": 9490,
           "sha256": "3529D6410AA738F1642B30FE3BC236CC563C36C923FDB08D85AC1043581368E4",
           "url": "3529d641_SubModule.xml"
+        }
+      ]
+    },
+    {
+      "id": "AdvancedBattleFormations",
+      "folder": "AdvancedBattleFormations",
+      "name": "Advanced Battle Formations - Battalion Command v1.0.5",
+      "version": "v1.0.28",
+      "files": [
+        {
+          "path": "bin/Win64_Shipping_Client/AdvancedBattleFormations.dll",
+          "size": 1059840,
+          "sha256": "011F67747A2052A337139844DB32C9F02A2F46BABE9AD8C157B7D26A9DD8878A",
+          "url": "011f6774_AdvancedBattleFormations.dll"
+        },
+        {
+          "path": "GUI/Prefabs/ABF_BattalionMarkers.xml",
+          "size": 161837,
+          "sha256": "B832BEEEBAED9227097F99CCB9AE500F8F7BABE54FA41D3F2A272200EA2FB9E7",
+          "url": "b832beee_ABF_BattalionMarkers.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/language_data.xml",
+          "size": 144,
+          "sha256": "7D9B5267C40CECC055F3EADBE38B31C24E7C279927129141D63284D31F057E91",
+          "url": "7d9b5267_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/std_module_strings_xml.xml",
+          "size": 15257,
+          "sha256": "99E295F3521798EAB5B0ECC4DCC14F6FC375653ABE7FED1D4217EBA2240AD1F5",
+          "url": "99e295f3_std_module_strings_xml.xml"
+        },
+        {
+          "path": "ModuleData/Languages/std_module_strings_xml.xml",
+          "size": 13784,
+          "sha256": "49FFB20A447E11F73FB38DE3F39A853CC9991CE917A020D8F06BF8CC92FEEC92",
+          "url": "49ffb20a_std_module_strings_xml.xml"
+        },
+        {
+          "path": "README_EN.txt",
+          "size": 8928,
+          "sha256": "B1530D70EE13A2758B1F806A296A95B009F59FD47C87A6280EFB011099FEF0C0",
+          "url": "b1530d70_README_EN.txt"
+        },
+        {
+          "path": "README_FR.txt",
+          "size": 9780,
+          "sha256": "B8B271BBC3D5446C3403CFD4F82381AD0AEA6A6CF48DCD4806592DE2988745DC",
+          "url": "b8b271bb_README_FR.txt"
+        },
+        {
+          "path": "SubModule.xml",
+          "size": 907,
+          "sha256": "FE7BC9D5F91F45F47972B88A2E103937C9ED04BEE08217BB405151D840D77FB8",
+          "url": "fe7bc9d5_SubModule.xml"
+        }
+      ]
+    },
+    {
+      "id": "Bannerlord.ButterLib",
+      "folder": "Bannerlord.ButterLib",
+      "name": "ButterLib",
+      "version": "v2.12.0",
+      "files": [
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.dll",
+          "size": 386560,
+          "sha256": "25B41D20A3FB3F319DB01B0D463DD421A27F6C338CFDF1E436E2BB87B32A8EB0",
+          "url": "25b41d20_Bannerlord.ButterLib.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.0.dll",
+          "size": 94208,
+          "sha256": "ADCF060887938F3EABD1803545192F5CF9BDF2DC443815A99C5A7241DF8B949A",
+          "url": "adcf0608_Bannerlord.ButterLib.Implementation.1.0.0.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.0.pdb",
+          "size": 37652,
+          "sha256": "7C313E8EC28366FC1AB70082FE5802A9197016209EF4810E5ABC9E9E4DC96ADA",
+          "url": "7c313e8e_Bannerlord.ButterLib.Implementation.1.0.0.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.1.dll",
+          "size": 94208,
+          "sha256": "5D3A7BC870EDBA30C800C8E3FA5450EAFBA9F26E78AE18B04D6C7524C109A805",
+          "url": "5d3a7bc8_Bannerlord.ButterLib.Implementation.1.0.1.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.1.pdb",
+          "size": 37656,
+          "sha256": "F473165C3189200FCC191B6DE1491D1F5C89C12A01CA055876A74B4DCD50F732",
+          "url": "f473165c_Bannerlord.ButterLib.Implementation.1.0.1.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.2.dll",
+          "size": 94208,
+          "sha256": "D873C7BCF08D6DFBE9344182D3571257493A5B35D795DC1B7CBDC077225905B1",
+          "url": "d873c7bc_Bannerlord.ButterLib.Implementation.1.0.2.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.2.pdb",
+          "size": 37580,
+          "sha256": "E833D8B59C84FDC227A3B28C0A5EAE0D14A8E0A25B156A7CC2CAA29AB3A9B910",
+          "url": "e833d8b5_Bannerlord.ButterLib.Implementation.1.0.2.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.3.dll",
+          "size": 94208,
+          "sha256": "31F1186DF48F96EDDA4CC42CAECF17DD18AD717F624D72DCF0CA69143FCDC651",
+          "url": "31f1186d_Bannerlord.ButterLib.Implementation.1.0.3.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.3.pdb",
+          "size": 37580,
+          "sha256": "D555C14D7E85BE5512B0A54893395E2A2E87140ED3DC7180745AD1A6955E756C",
+          "url": "d555c14d_Bannerlord.ButterLib.Implementation.1.0.3.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.0.dll",
+          "size": 93696,
+          "sha256": "56A51D44B57AE39DE49A653DAC3B5EB3FA6520AABA0D7D9BCFDE6B9C277AB611",
+          "url": "56a51d44_Bannerlord.ButterLib.Implementation.1.1.0.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.0.pdb",
+          "size": 37556,
+          "sha256": "ACFDD1286F86E37894E59E51E87472CF3B87349CD2D24B4BEECB0848F29C7B7B",
+          "url": "acfdd128_Bannerlord.ButterLib.Implementation.1.1.0.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.1.dll",
+          "size": 93696,
+          "sha256": "DF4ECF6D1834B0B47DECE8789FA6DC6EF5876FC5CEC09B37E95B1C3DC6D1223F",
+          "url": "df4ecf6d_Bannerlord.ButterLib.Implementation.1.1.1.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.1.pdb",
+          "size": 37564,
+          "sha256": "34446E2410224CE52D13612C92A1A35B0CEBA0174648EF643FA22CF823FC1096",
+          "url": "34446e24_Bannerlord.ButterLib.Implementation.1.1.1.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.2.dll",
+          "size": 93696,
+          "sha256": "58E2ECF6F9AFB064DA19572E19C900196621F79DFDA0719E717299E5D9C877CB",
+          "url": "58e2ecf6_Bannerlord.ButterLib.Implementation.1.1.2.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.2.pdb",
+          "size": 37500,
+          "sha256": "ECA781367760C725B0CADA6DCCE177D21F02F7CC3169EEC438908FA164CC4CD1",
+          "url": "eca78136_Bannerlord.ButterLib.Implementation.1.1.2.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.3.dll",
+          "size": 93696,
+          "sha256": "818C599E0749B79B1DA9E9971077391D84AD29178A877CCBCF130201A8EAE92E",
+          "url": "818c599e_Bannerlord.ButterLib.Implementation.1.1.3.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.3.pdb",
+          "size": 37500,
+          "sha256": "DDCEE91169B8829E3BB5F884F67D8B4A6CEC92B679845FFF2DE0BD7497206A94",
+          "url": "ddcee911_Bannerlord.ButterLib.Implementation.1.1.3.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.4.dll",
+          "size": 93696,
+          "sha256": "DB5BFF4968CE7100892454570B53228F0DF04C83691F96BC3BAFAA47F31BCF26",
+          "url": "db5bff49_Bannerlord.ButterLib.Implementation.1.1.4.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.4.pdb",
+          "size": 37500,
+          "sha256": "CE9142108B86D7F3F63A9071B31C94B362D4AF4CAE5DCD2FB9070B823A870164",
+          "url": "ce914210_Bannerlord.ButterLib.Implementation.1.1.4.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.5.dll",
+          "size": 93696,
+          "sha256": "64C8DFF6B99080DB33FE1AEE7F87F70E89344B6B9A7DB2F23CB60DF9F25E38FB",
+          "url": "64c8dff6_Bannerlord.ButterLib.Implementation.1.1.5.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.5.pdb",
+          "size": 37500,
+          "sha256": "E19769D9A828A86FEA920D2685D8C76C281504B02BB230D09278F5ACA285DBAA",
+          "url": "e19769d9_Bannerlord.ButterLib.Implementation.1.1.5.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.6.dll",
+          "size": 93696,
+          "sha256": "AA9E91C1FAA670B17CFD132CDD25ECB36D9CFB178B7A2B13D729A58F34904A49",
+          "url": "aa9e91c1_Bannerlord.ButterLib.Implementation.1.1.6.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.6.pdb",
+          "size": 37500,
+          "sha256": "9B5DB9121D9D1D335C3E2210E230A1589CF7C6BD2EA59480E600AB64192024FF",
+          "url": "9b5db912_Bannerlord.ButterLib.Implementation.1.1.6.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.10.dll",
+          "size": 93696,
+          "sha256": "74B76106C18EBCC04ACBDC27AD99F0D7DE960127A9A0E0A8805D156C4B3E29CD",
+          "url": "74b76106_Bannerlord.ButterLib.Implementation.1.2.10.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.10.pdb",
+          "size": 37576,
+          "sha256": "FE001A4E2A21FFD44B6E8D23B30A7A7267CC0E08220668BBE31EB85DF939AAC8",
+          "url": "fe001a4e_Bannerlord.ButterLib.Implementation.1.2.10.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.11.dll",
+          "size": 93696,
+          "sha256": "AC2F33B5F43D5D03AAD2AD1C7FE30C9EA72AA5DDA68AEA42F3C8BE4F6693230F",
+          "url": "ac2f33b5_Bannerlord.ButterLib.Implementation.1.2.11.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.11.pdb",
+          "size": 37576,
+          "sha256": "521E71A9BDF0A540B8250AC438D6488EAADA921BE4E2E6F057A20E379B1BBBA8",
+          "url": "521e71a9_Bannerlord.ButterLib.Implementation.1.2.11.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.12.dll",
+          "size": 93696,
+          "sha256": "D8E31B90B71F4A195E2DCFB0A73829322A15ECBA94BE40F0C86078A3F9D138B7",
+          "url": "d8e31b90_Bannerlord.ButterLib.Implementation.1.2.12.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.12.pdb",
+          "size": 37504,
+          "sha256": "6489510B7505362A767B40B4F046B07023AB21D5E296735356CCB63CBB591080",
+          "url": "6489510b_Bannerlord.ButterLib.Implementation.1.2.12.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.4.dll",
+          "size": 93696,
+          "sha256": "32A27F576138CA930248C4DD7744C459F5FABA66C9A9C7F1EA74A1B609702931",
+          "url": "32a27f57_Bannerlord.ButterLib.Implementation.1.2.4.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.4.pdb",
+          "size": 37640,
+          "sha256": "CAE55D765AAAA5221C64AD6509EF0F904226D416016F342064F63E4C8A71E715",
+          "url": "cae55d76_Bannerlord.ButterLib.Implementation.1.2.4.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.5.dll",
+          "size": 93696,
+          "sha256": "FCAE3D0B4E4BC44E4ADF5E940E52B33004E1B61DC6ABEB921A339B314D627553",
+          "url": "fcae3d0b_Bannerlord.ButterLib.Implementation.1.2.5.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.5.pdb",
+          "size": 37640,
+          "sha256": "25B7A2E000CBC77BFFF23548B45BEE16D093283E420B97D262A4B949AC7CB133",
+          "url": "25b7a2e0_Bannerlord.ButterLib.Implementation.1.2.5.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.6.dll",
+          "size": 93696,
+          "sha256": "A61C50A8D9F8AC69090F705C225A45AD24F2AAE9BDFCD6A16F012841803F1F3A",
+          "url": "a61c50a8_Bannerlord.ButterLib.Implementation.1.2.6.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.6.pdb",
+          "size": 37572,
+          "sha256": "B4B39BE4545774D5FDB977B9BD6000C91B1DE082CC79EF7CE40B713ACA9BDC70",
+          "url": "b4b39be4_Bannerlord.ButterLib.Implementation.1.2.6.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.7.dll",
+          "size": 93696,
+          "sha256": "75555786CD50B13CC5A27F56A688C061B710169DC167EA6BA9C0F7197FE08EEF",
+          "url": "75555786_Bannerlord.ButterLib.Implementation.1.2.7.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.7.pdb",
+          "size": 37572,
+          "sha256": "EF805B9244542317AFB25382A0C0E4FB5B61010F5C93E306F29BDD28BE11A4A3",
+          "url": "ef805b92_Bannerlord.ButterLib.Implementation.1.2.7.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.8.dll",
+          "size": 93696,
+          "sha256": "3D1C2FE48708E749B3AC7FBE00E9ACB7204CDECA122F119E95BBC9AE975D1D5E",
+          "url": "3d1c2fe4_Bannerlord.ButterLib.Implementation.1.2.8.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.8.pdb",
+          "size": 37572,
+          "sha256": "26FDBC28676FB788252BA9F00133323574632614CE31298F05F16E69497754C1",
+          "url": "26fdbc28_Bannerlord.ButterLib.Implementation.1.2.8.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.9.dll",
+          "size": 93696,
+          "sha256": "9752188C0067DD04BBAB1C6F586954A0E5AE193CA2C85269AA4A6C9DA6D3F421",
+          "url": "9752188c_Bannerlord.ButterLib.Implementation.1.2.9.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.9.pdb",
+          "size": 37572,
+          "sha256": "0D7E9485E0C0641BF981EC7D513A53DB9DDAF6ED2BC66C794FF236776007641F",
+          "url": "0d7e9485_Bannerlord.ButterLib.Implementation.1.2.9.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.10.dll",
+          "size": 94208,
+          "sha256": "BF29A5D343B8618AD0860C7537623A41FA206821EB629A331D77D71D9CA807B6",
+          "url": "bf29a5d3_Bannerlord.ButterLib.Implementation.1.3.10.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.10.pdb",
+          "size": 37420,
+          "sha256": "33980EAE6E6524FAA842017C699B67F5E97A973B655030133ADD218164E5F65E",
+          "url": "33980eae_Bannerlord.ButterLib.Implementation.1.3.10.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.11.dll",
+          "size": 94208,
+          "sha256": "26A8E8DD420C2B80C786E015FF23464607324F730FBC26E45B4E44DFA75FB561",
+          "url": "26a8e8dd_Bannerlord.ButterLib.Implementation.1.3.11.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.11.pdb",
+          "size": 37420,
+          "sha256": "AAADA3EA68F35E5039F6C5F838C67DBE5DE79C9B263E6560164DE2AA0AEBD941",
+          "url": "aaada3ea_Bannerlord.ButterLib.Implementation.1.3.11.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.12.dll",
+          "size": 94208,
+          "sha256": "0C41385DFEAC1C5F09370D96AA6E603A657A049EBF254377C9918010A656A4A2",
+          "url": "0c41385d_Bannerlord.ButterLib.Implementation.1.3.12.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.12.pdb",
+          "size": 37420,
+          "sha256": "7A8D9CD414CB228E863F0D34FDCA3973DE94F1BE5AC18F9FD29AE3978B66851F",
+          "url": "7a8d9cd4_Bannerlord.ButterLib.Implementation.1.3.12.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.13.dll",
+          "size": 94208,
+          "sha256": "91A0F076EDF89E2751383A9BADD169BA907CC7024909C14EC5E88752010E4C0A",
+          "url": "91a0f076_Bannerlord.ButterLib.Implementation.1.3.13.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.13.pdb",
+          "size": 37420,
+          "sha256": "C3C7A610003A18CD2BD29282E6B094233C477B71FCCF99809D6CDC329513B088",
+          "url": "c3c7a610_Bannerlord.ButterLib.Implementation.1.3.13.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.14.dll",
+          "size": 94208,
+          "sha256": "A19EA9EF7A22A540495B1F421352DF6B84DAB0096C4D6AAC0E9D1DDA0D41E763",
+          "url": "a19ea9ef_Bannerlord.ButterLib.Implementation.1.3.14.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.14.pdb",
+          "size": 37420,
+          "sha256": "27B6718215B77B3C8579433AB972013F364B31C7259935E6F175F4E8A9F7F77C",
+          "url": "27b67182_Bannerlord.ButterLib.Implementation.1.3.14.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.15.dll",
+          "size": 94208,
+          "sha256": "A0699B5F46C7B1C65A1C531CEC6B9DFBBFC996E57E8DEEE47A16CB9180AE05C2",
+          "url": "a0699b5f_Bannerlord.ButterLib.Implementation.1.3.15.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.15.pdb",
+          "size": 37420,
+          "sha256": "85B3E01D80EF0C88833F7DAC2FE02FA012DC98075ED0A47D5CE339A9F9B62239",
+          "url": "85b3e01d_Bannerlord.ButterLib.Implementation.1.3.15.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.4.dll",
+          "size": 94208,
+          "sha256": "334A12C1A25E779060AA62625961ACCBF44F114E3633ADF9F4EECB272A9AD94E",
+          "url": "334a12c1_Bannerlord.ButterLib.Implementation.1.3.4.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.4.pdb",
+          "size": 37416,
+          "sha256": "ED358CDDFC42A44212B9C8BD6BA4101EA0DEC83960A464FDD902BDC117FA2C8D",
+          "url": "ed358cdd_Bannerlord.ButterLib.Implementation.1.3.4.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.5.dll",
+          "size": 94208,
+          "sha256": "226260EE2D9E9E692C9F8C1FA40299C89C951CD1D9AA4D8D07286A93FA0B6700",
+          "url": "226260ee_Bannerlord.ButterLib.Implementation.1.3.5.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.5.pdb",
+          "size": 37416,
+          "sha256": "8D55DFF86770DE38017B18869A474C428AF2EB42B04238BB2E83007E8D96C7B4",
+          "url": "8d55dff8_Bannerlord.ButterLib.Implementation.1.3.5.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.6.dll",
+          "size": 94208,
+          "sha256": "FC33492C611BB0214230184AE40D692A12A8457A428604E3805DA1A37D5EFF85",
+          "url": "fc33492c_Bannerlord.ButterLib.Implementation.1.3.6.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.6.pdb",
+          "size": 37416,
+          "sha256": "0D79127EB19EF8007C6BE0457B7DC00496A93E55732ED5E2818EDFCCB0B1ABE7",
+          "url": "0d79127e_Bannerlord.ButterLib.Implementation.1.3.6.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.7.dll",
+          "size": 94208,
+          "sha256": "8AFE556BE219A5291FF4D2BF22BD1F8F2ADE70184513E5112C4BAB4E458D90DC",
+          "url": "8afe556b_Bannerlord.ButterLib.Implementation.1.3.7.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.7.pdb",
+          "size": 37416,
+          "sha256": "F1C157B48BB4C16861122840488229E37D72813B8043959FEEE3DE95F337438C",
+          "url": "f1c157b4_Bannerlord.ButterLib.Implementation.1.3.7.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.8.dll",
+          "size": 94208,
+          "sha256": "29521748B026BA09201C42DCD61C1662B032BF6E088B8C0C541DC3063280B878",
+          "url": "29521748_Bannerlord.ButterLib.Implementation.1.3.8.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.8.pdb",
+          "size": 37416,
+          "sha256": "1601ED325C4E7A1C7E0E7155AE79DC45AA33099CB3F6F8AA142C3DFFA9F0B90C",
+          "url": "1601ed32_Bannerlord.ButterLib.Implementation.1.3.8.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.9.dll",
+          "size": 94208,
+          "sha256": "518586A9515CDD4C005E2101F711EA51C6938FAB8FEC49A598B143997B334091",
+          "url": "518586a9_Bannerlord.ButterLib.Implementation.1.3.9.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.9.pdb",
+          "size": 37416,
+          "sha256": "4F7804C455CBCB81EB48C49390F06847E9D09CAE74564B6B08FBA271F051DAB7",
+          "url": "4f7804c4_Bannerlord.ButterLib.Implementation.1.3.9.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.0.dll",
+          "size": 94208,
+          "sha256": "B1C1AE4EB1AA39B0877957140DEDF898F39DDD694466DE53C806D375AC4D2E30",
+          "url": "b1c1ae4e_Bannerlord.ButterLib.Implementation.1.4.0.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.0.pdb",
+          "size": 37416,
+          "sha256": "F4359610BAC7FE6A6C56EE392200199F087E2FDEEEC79E5D8D97D0CDF9743FE9",
+          "url": "f4359610_Bannerlord.ButterLib.Implementation.1.4.0.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.1.dll",
+          "size": 94208,
+          "sha256": "0A1BB8E7FDF266F5C1E8542444778D880006BF4584D3BC824727919AC92CB35E",
+          "url": "0a1bb8e7_Bannerlord.ButterLib.Implementation.1.4.1.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.1.pdb",
+          "size": 37416,
+          "sha256": "0B9E5D82B5B10790F0DB84003F296201EA931886B4941BF2BC40397B2147B153",
+          "url": "0b9e5d82_Bannerlord.ButterLib.Implementation.1.4.1.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.2.dll",
+          "size": 94208,
+          "sha256": "C2CB6CF0B6E0901DBFF449F2EE03FAFBBB6229CF4CE4CB0051BC28D014B34267",
+          "url": "c2cb6cf0_Bannerlord.ButterLib.Implementation.1.4.2.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.2.pdb",
+          "size": 37416,
+          "sha256": "BD0D29F6AC7459ED8D6481129AD7FD0C797D52DD8695859D3866CE7BD6BC5F5C",
+          "url": "bd0d29f6_Bannerlord.ButterLib.Implementation.1.4.2.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.3.dll",
+          "size": 94208,
+          "sha256": "248AF416912BBF686698EE852E8608266713B92B8D9832DE1C6FB63500D0D64F",
+          "url": "248af416_Bannerlord.ButterLib.Implementation.1.4.3.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.3.pdb",
+          "size": 37416,
+          "sha256": "1EB18A02FA44495FA74BF3081E80F1E4F660AA82CCFED5A8F0814699CC5F2787",
+          "url": "1eb18a02_Bannerlord.ButterLib.Implementation.1.4.3.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.4.dll",
+          "size": 94208,
+          "sha256": "9AACB62509651EED4B6A9E8EA20BCE26201BCD6C93FFCA3E69D1875B643FC903",
+          "url": "9aacb625_Bannerlord.ButterLib.Implementation.1.4.4.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.4.pdb",
+          "size": 37416,
+          "sha256": "BB4D267632B26DC199C9A7CEC93C26A1CEF42E211B337A9DE379EFEF595AC0E4",
+          "url": "bb4d2676_Bannerlord.ButterLib.Implementation.1.4.4.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.5.dll",
+          "size": 94208,
+          "sha256": "3BF84F99B6396A282F2817BB0DB3EB8306BCA41D52C16D3C4017D3D3268AAAD0",
+          "url": "3bf84f99_Bannerlord.ButterLib.Implementation.1.4.5.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.5.pdb",
+          "size": 37416,
+          "sha256": "E4E1BD629BFDCE1B4FBEB0EF9F62960471FA9BFCD3B56313479FB529A6D3EADC",
+          "url": "e4e1bd62_Bannerlord.ButterLib.Implementation.1.4.5.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.6.dll",
+          "size": 94208,
+          "sha256": "23DBA15A7A703CAC6E20B5F276F5B9C76321D0CE0762B8D552CA0240845B5BD4",
+          "url": "23dba15a_Bannerlord.ButterLib.Implementation.1.4.6.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.6.pdb",
+          "size": 37416,
+          "sha256": "F353F9313092BF61442482654799746ECAA71CDB0AEC6A14E9EE751601C2EABB",
+          "url": "f353f931_Bannerlord.ButterLib.Implementation.1.4.6.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.7.dll",
+          "size": 94208,
+          "sha256": "0D4AC378574D5AA7A606912706F1414B8E7959C131F4B666B6EC72465E7520F6",
+          "url": "0d4ac378_Bannerlord.ButterLib.Implementation.1.4.7.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.7.pdb",
+          "size": 37416,
+          "sha256": "A2629A8FA9F4829C5C98424EC0836D97047967F40ADCF6C4750BB54739054B2D",
+          "url": "a2629a8f_Bannerlord.ButterLib.Implementation.1.4.7.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.8.dll",
+          "size": 94208,
+          "sha256": "BB721E56113FC3ED118C1F13AB419A7C1257E9115869478378A2B10E1EE84F9D",
+          "url": "bb721e56_Bannerlord.ButterLib.Implementation.1.4.8.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.8.pdb",
+          "size": 37416,
+          "sha256": "81C62D088C332C0C56CC41E3D803BA5C5B52CB45114A2BCDB6B1894647DDDC41",
+          "url": "81c62d08_Bannerlord.ButterLib.Implementation.1.4.8.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.5.1.dll",
+          "size": 94208,
+          "sha256": "1AAB3B9E08FF72954BE109EB81A3B9A13224A899C48074D0F83DFDFD69F127EC",
+          "url": "1aab3b9e_Bannerlord.ButterLib.Implementation.1.5.1.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.5.1.pdb",
+          "size": 37416,
+          "sha256": "EB80001308F8996F87AB04D7A7EAC86EAB887AADDA5F3213F3119F02E27EB564",
+          "url": "eb800013_Bannerlord.ButterLib.Implementation.1.5.1.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.ButterLib.pdb",
+          "size": 255408,
+          "sha256": "2F2F11F6BB79A0D61E2D3D1CB82EE363D97B3A94ADC54F2548A7C5AC9239A73F",
+          "url": "2f2f11f6_Bannerlord.ButterLib.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/BUTR.CrashReport.dll",
+          "size": 6498304,
+          "sha256": "2934404B80FA2506191ABE21A822D2992B614E5EC24440BB5A0D40752F6C2B48",
+          "url": "2934404b_BUTR.CrashReport.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/BUTR.CrashReport.Models.dll",
+          "size": 64512,
+          "sha256": "676BDFC238C2FF57246676C014D9579D95BF1389D81C0BFBDC206FD7CD06D281",
+          "url": "676bdfc2_BUTR.CrashReport.Models.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/BUTR.CrashReport.Renderer.Html.dll",
+          "size": 68096,
+          "sha256": "BC84649B7FBBD3BDC0C2FFD25F2922CA8C6A4AEE5C2D091685847D5BF57BB560",
+          "url": "bc84649b_BUTR.CrashReport.Renderer.Html.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/BUTR.CrashReport.Renderer.ImGui.dll",
+          "size": 6175744,
+          "sha256": "373EF489CD824A695F683E0768E41291B3DC30CF69718C65E3439DCC3312D956",
+          "url": "373ef489_BUTR.CrashReport.Renderer.ImGui.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/BUTR.CrashReport.Renderer.WinForms.dll",
+          "size": 17408,
+          "sha256": "17FD80E54901C22B635F07E0DF2DE8B2948D56CCED1A00DF92D85A4577BFE568",
+          "url": "17fd80e5_BUTR.CrashReport.Renderer.WinForms.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/BUTR.CrashReport.Renderer.Zip.dll",
+          "size": 8704,
+          "sha256": "727182366896315A2AD9A84882CBF6E546ADFBB0CAFFA6926D71668CD3D04766",
+          "url": "72718236_BUTR.CrashReport.Renderer.Zip.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/cimgui.dll",
+          "size": 1274368,
+          "sha256": "C165CB0A08E71D2BAD0D9C11E7EDD9C670BE622191A4F85785FF12E6E341BD22",
+          "url": "c165cb0a_cimgui.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/glfw3.dll",
+          "size": 232960,
+          "sha256": "A107A8E8378527897D5E99F3A53D01A7289EF5FDA564952FBEC2769386ECCD58",
+          "url": "a107a8e8_glfw3.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Microsoft.Bcl.HashCode.dll",
+          "size": 14208,
+          "sha256": "4E15EA3B7BE1ECA481A3AE7599DA818538DC68895D711588A05A21AFFA0AE835",
+          "url": "4e15ea3b_Microsoft.Bcl.HashCode.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "size": 36360,
+          "sha256": "E51F1960C60E65C1E28869F5A296896803F24346580D49BDCADFE63BA46499AE",
+          "url": "e51f1960_Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Microsoft.Extensions.DependencyInjection.dll",
+          "size": 44552,
+          "sha256": "AFFF3A4D7DA699563786C8D0B0085B5A51B09E074D4E099ECC838FCA37FAF8B9",
+          "url": "afff3a4d_Microsoft.Extensions.DependencyInjection.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Microsoft.Extensions.Logging.Abstractions.dll",
+          "size": 46600,
+          "sha256": "B863F1B8FD50BE74C9504765F3E744E72C463372282B48B979D644BB232B3DD0",
+          "url": "b863f1b8_Microsoft.Extensions.Logging.Abstractions.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Microsoft.Extensions.Logging.dll",
+          "size": 30728,
+          "sha256": "FD4FEE1BB2E7B92F48959BA57EABE1B4C2F1BD4411404637FB43E214F27C2809",
+          "url": "fd4fee1b_Microsoft.Extensions.Logging.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Microsoft.Extensions.Options.dll",
+          "size": 26120,
+          "sha256": "DC29C10F3DECDD8A11A9B849BCC0FF60F4097A23E33420CCD7583451F7321D33",
+          "url": "dc29c10f_Microsoft.Extensions.Options.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Microsoft.Extensions.Primitives.dll",
+          "size": 33288,
+          "sha256": "E0E19377694A527C7BF905CF574E96FB6FD1F5676771D5F7F9FE2D8510EBFD60",
+          "url": "e0e19377_Microsoft.Extensions.Primitives.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Newtonsoft.Json.dll",
+          "size": 695336,
+          "sha256": "72CF291D4BAB0EDD08A9B07C6173E1E7AD1ABB7AB727FD7044BF6305D7515661",
+          "url": "72cf291d_Newtonsoft.Json.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Serilog.dll",
+          "size": 140288,
+          "sha256": "8BCAC27D15D19491895F89C5F5207F2594CE80FB994EEABD9D5566592AB71BD4",
+          "url": "8bcac27d_Serilog.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Serilog.Extensions.Logging.dll",
+          "size": 17408,
+          "sha256": "71770E0BE96A94F3C36A7F68B4F629CBA2A498AD66E8B55508596B9F250FCFFF",
+          "url": "71770e0b_Serilog.Extensions.Logging.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Serilog.Sinks.File.dll",
+          "size": 31232,
+          "sha256": "192A97F6A2E408C36D9EC8A0EEE6BBA33A516DDEDF3662C031D88E744629F991",
+          "url": "192a97f6_Serilog.Sinks.File.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.dll",
+          "size": 385024,
+          "sha256": "CDFEACE71D2FA58F4A13748E98540524ACF8CB42B829D98692B2331AC35EDE3A",
+          "url": "cdfeace7_Bannerlord.ButterLib.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.0.dll",
+          "size": 93184,
+          "sha256": "83C305F90D6AC00BB61314715121B87A8FE689468F30DA8AEF0599F24551A0D8",
+          "url": "83c305f9_Bannerlord.ButterLib.Implementation.1.0.0.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.0.pdb",
+          "size": 29676,
+          "sha256": "D44B5AC211F71543D8073AA135A1574F4DD3CE1A9933FEDFCFC745A9BDC68C28",
+          "url": "d44b5ac2_Bannerlord.ButterLib.Implementation.1.0.0.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.1.dll",
+          "size": 93184,
+          "sha256": "CBC9D7C2A0B8A390D04E04A60315211C955A0EA69AFF2FA948F2BDB3CE19ED5E",
+          "url": "cbc9d7c2_Bannerlord.ButterLib.Implementation.1.0.1.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.1.pdb",
+          "size": 29676,
+          "sha256": "F1F2996DB8F3E10DBAE2F359064FE2FE13017A1B7C0EBEDD8F0C2C23964A289B",
+          "url": "f1f2996d_Bannerlord.ButterLib.Implementation.1.0.1.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.2.dll",
+          "size": 93184,
+          "sha256": "B45A5C973A446F25004B4B2D80ACBDF0A82370AD623860CF3C7F77874B4A48AB",
+          "url": "b45a5c97_Bannerlord.ButterLib.Implementation.1.0.2.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.2.pdb",
+          "size": 29596,
+          "sha256": "9442AEE944D5FD374AEC1714F047EABF23B26C886C2E81AB50528FBA50209BC8",
+          "url": "9442aee9_Bannerlord.ButterLib.Implementation.1.0.2.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.3.dll",
+          "size": 93184,
+          "sha256": "D947E8FA7B332636A0610BAC491377AB97BCE26A9286CD45A46F2C4D02AE30DF",
+          "url": "d947e8fa_Bannerlord.ButterLib.Implementation.1.0.3.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.0.3.pdb",
+          "size": 29596,
+          "sha256": "37D2DD0C65993B5078226548F8CFFCB23A9C57B0A522516607049925F7B4E8F3",
+          "url": "37d2dd0c_Bannerlord.ButterLib.Implementation.1.0.3.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.0.dll",
+          "size": 92672,
+          "sha256": "A500AFFD0CB8DBB72866C2423179B802EE2DA3286D03B5807CB5E1E5B9077C62",
+          "url": "a500affd_Bannerlord.ButterLib.Implementation.1.1.0.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.0.pdb",
+          "size": 29644,
+          "sha256": "82B930C0BFD7800B1362F7B8EB4D5E00E708CE24D1E83F25A06CB65DB129B76B",
+          "url": "82b930c0_Bannerlord.ButterLib.Implementation.1.1.0.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.1.dll",
+          "size": 92672,
+          "sha256": "2E5BC3AA8E11C5C1B38879E28473432EE1D869EE012711E38C4DBDF5E34565BA",
+          "url": "2e5bc3aa_Bannerlord.ButterLib.Implementation.1.1.1.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.1.pdb",
+          "size": 29580,
+          "sha256": "543DA5465F9A654DEB883ED95683421CF341D2D8475AE48235AC11BB3E5604BB",
+          "url": "543da546_Bannerlord.ButterLib.Implementation.1.1.1.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.2.dll",
+          "size": 92672,
+          "sha256": "29D4ECB6DE310F2CDF604B9C6C578B17386EB81141B6AA5375E8759E29F99274",
+          "url": "29d4ecb6_Bannerlord.ButterLib.Implementation.1.1.2.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.2.pdb",
+          "size": 29580,
+          "sha256": "0065E76C80A92E4734DCB36887A834BE64ED0B7122EE1B71E93331A112F4F471",
+          "url": "0065e76c_Bannerlord.ButterLib.Implementation.1.1.2.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.3.dll",
+          "size": 92672,
+          "sha256": "2DDBB71F1AF877CA59814055F84151BD2B2ABE3E4396A73BC329F9D23F23F524",
+          "url": "2ddbb71f_Bannerlord.ButterLib.Implementation.1.1.3.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.3.pdb",
+          "size": 29580,
+          "sha256": "6EDF38CBBB7BB48B9202CDF4C19F1E4DDED5E55A6FA05A5E039F6417938D2C43",
+          "url": "6edf38cb_Bannerlord.ButterLib.Implementation.1.1.3.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.4.dll",
+          "size": 92672,
+          "sha256": "1634ECF1F064B1CDA5E4372689152C3E385008242A31DA581C74E09F9A03E974",
+          "url": "1634ecf1_Bannerlord.ButterLib.Implementation.1.1.4.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.4.pdb",
+          "size": 29584,
+          "sha256": "D1CF6023D457FB1F8D8E3DBBA210840DBFFDD0E77BCBC6E0413723B89B7B05B8",
+          "url": "d1cf6023_Bannerlord.ButterLib.Implementation.1.1.4.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.5.dll",
+          "size": 92672,
+          "sha256": "65A9867EDD529FD2D567320A87181FC25F27FB09CF4F112F354CC594E9D4D107",
+          "url": "65a9867e_Bannerlord.ButterLib.Implementation.1.1.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.5.pdb",
+          "size": 29580,
+          "sha256": "894020A19449876A47613740380B127A9FDB04BD306BF3E9A75EFE711159F2D7",
+          "url": "894020a1_Bannerlord.ButterLib.Implementation.1.1.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.6.dll",
+          "size": 92672,
+          "sha256": "F156553A4DA1BFBD22A8DA7D9BE9C99EE05892EDCF399C4BF3145761240A6014",
+          "url": "f156553a_Bannerlord.ButterLib.Implementation.1.1.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.1.6.pdb",
+          "size": 29580,
+          "sha256": "CB98DFB6651FE075672D58C04011723383AD60264C4BD5F8E7E757E2B93805E9",
+          "url": "cb98dfb6_Bannerlord.ButterLib.Implementation.1.1.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.10.dll",
+          "size": 92672,
+          "sha256": "50A20D53FDA3F76FDC39CB4398639E7B1F9AF0151387CF20C7F1554E4C8A1AD9",
+          "url": "50a20d53_Bannerlord.ButterLib.Implementation.1.2.10.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.10.pdb",
+          "size": 29664,
+          "sha256": "0C265CF985468969A77DDED63364A1A1729389A5AAF152CE5223E42C0C6F38C5",
+          "url": "0c265cf9_Bannerlord.ButterLib.Implementation.1.2.10.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.11.dll",
+          "size": 92672,
+          "sha256": "6CDCEF74F4DADCEF281A7F8299FC0165CF3597AA86C6AFDDB5B97F0AF7087CDD",
+          "url": "6cdcef74_Bannerlord.ButterLib.Implementation.1.2.11.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.11.pdb",
+          "size": 29660,
+          "sha256": "CFDF4E14CDC893799E17441C04F6DDD6337F71900786AE0282223A81DE6245D4",
+          "url": "cfdf4e14_Bannerlord.ButterLib.Implementation.1.2.11.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.12.dll",
+          "size": 92672,
+          "sha256": "9457D8678EEFA10DB95A9BBF3DEEBB38ADD9BC3D7BB36045A5AC3E716909DC9A",
+          "url": "9457d867_Bannerlord.ButterLib.Implementation.1.2.12.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.12.pdb",
+          "size": 29592,
+          "sha256": "F9D1E76DD328CC597182EB915FE8E7B3F7F826952BB354B9BEB1155A3B36790E",
+          "url": "f9d1e76d_Bannerlord.ButterLib.Implementation.1.2.12.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.4.dll",
+          "size": 92672,
+          "sha256": "A139E887D6B0F119B4338DCDA09559122203E7D9A56FABD5DBE829C1F140581F",
+          "url": "a139e887_Bannerlord.ButterLib.Implementation.1.2.4.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.4.pdb",
+          "size": 29660,
+          "sha256": "17F34B8F0E83258E725F954710664391AD54482899212DA79D98651844B416C4",
+          "url": "17f34b8f_Bannerlord.ButterLib.Implementation.1.2.4.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.5.dll",
+          "size": 92672,
+          "sha256": "B96C5FC2DF34E3768A46A561F153B8F5E8DF3B0E5DC6C978FF298BADDE4D1008",
+          "url": "b96c5fc2_Bannerlord.ButterLib.Implementation.1.2.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.5.pdb",
+          "size": 29660,
+          "sha256": "55EC5E3CFA63AABAAD9CDBE4DF3CB7B5AE5D3316408E24A8FB13A25577B5EF2F",
+          "url": "55ec5e3c_Bannerlord.ButterLib.Implementation.1.2.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.6.dll",
+          "size": 92672,
+          "sha256": "641BA96410F8DB2C341281DFDA9D851465DFF8BF718206DEF148478BB939E453",
+          "url": "641ba964_Bannerlord.ButterLib.Implementation.1.2.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.6.pdb",
+          "size": 29660,
+          "sha256": "90E5D5C8839C43BB375BB7D849CE13FCD307C12F478274FF610F38C2695170D3",
+          "url": "90e5d5c8_Bannerlord.ButterLib.Implementation.1.2.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.7.dll",
+          "size": 92672,
+          "sha256": "C7AC65BC694A13176369CB9B849151C02BAF8046A11EF45D4D20066273CFED10",
+          "url": "c7ac65bc_Bannerlord.ButterLib.Implementation.1.2.7.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.7.pdb",
+          "size": 29660,
+          "sha256": "B376A07B9ACAE1ACC916C090C4BDCC51EE62326E1D1A2F772CD674B2AB2CAAA5",
+          "url": "b376a07b_Bannerlord.ButterLib.Implementation.1.2.7.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.8.dll",
+          "size": 92672,
+          "sha256": "85697E9B6F1DDAAF6C31C7A9B094E3508B1012C2E4FBB0B0579DB7DAD9E1DFF8",
+          "url": "85697e9b_Bannerlord.ButterLib.Implementation.1.2.8.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.8.pdb",
+          "size": 29660,
+          "sha256": "5B8817DDD8CBA64CE054969187D746CA39CB228219B21029E7ECE9A479AF5184",
+          "url": "5b8817dd_Bannerlord.ButterLib.Implementation.1.2.8.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.9.dll",
+          "size": 92672,
+          "sha256": "4AC1691E321A3A6D5D9DD5CB7020E49B0AD92D78928BAE8DC75624FC3934C374",
+          "url": "4ac1691e_Bannerlord.ButterLib.Implementation.1.2.9.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.2.9.pdb",
+          "size": 29660,
+          "sha256": "39F72028AA8DE4531F0C597196AFAD1A0CB78D0BA76C97F88D070E4FB108ACF4",
+          "url": "39f72028_Bannerlord.ButterLib.Implementation.1.2.9.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.10.dll",
+          "size": 93184,
+          "sha256": "F5B1961267894440F5F3BCEDA6EE29AB8C92000051420F2FA58674359044A8E2",
+          "url": "f5b19612_Bannerlord.ButterLib.Implementation.1.3.10.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.10.pdb",
+          "size": 29344,
+          "sha256": "BF5E6C21597B5CC7E41CEEDB773016E910F7B143EA8FDF608293E8AF5412AF5A",
+          "url": "bf5e6c21_Bannerlord.ButterLib.Implementation.1.3.10.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.11.dll",
+          "size": 93184,
+          "sha256": "A33A126ECA782B3F084DE90102908DA39645B7D3581A5140E4D2472D1F9FDF63",
+          "url": "a33a126e_Bannerlord.ButterLib.Implementation.1.3.11.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.11.pdb",
+          "size": 29344,
+          "sha256": "085B0036C1745E8CDD2B55BB4917369EB6BC021F022791FF22C84B5B29B21F35",
+          "url": "085b0036_Bannerlord.ButterLib.Implementation.1.3.11.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.12.dll",
+          "size": 93184,
+          "sha256": "D5323D0D8442501B90153BFAB85DEAB8D2E41810DFA4647372A26D727220DDD2",
+          "url": "d5323d0d_Bannerlord.ButterLib.Implementation.1.3.12.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.12.pdb",
+          "size": 29344,
+          "sha256": "1719880C25BE8BCE7DF251E685A32BDB68FF1C8EEFCFB84FE41E55DCA642CE44",
+          "url": "1719880c_Bannerlord.ButterLib.Implementation.1.3.12.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.13.dll",
+          "size": 93184,
+          "sha256": "0B74A0B2F926860B02B68FA54A44E7CCF275034336390087D6038639A50E36A8",
+          "url": "0b74a0b2_Bannerlord.ButterLib.Implementation.1.3.13.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.13.pdb",
+          "size": 29344,
+          "sha256": "EE7736F1763A72B8A8CAC885029619913914CAF2291B48B63E66CDBD74BC98C6",
+          "url": "ee7736f1_Bannerlord.ButterLib.Implementation.1.3.13.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.14.dll",
+          "size": 93184,
+          "sha256": "35481FEA81045D533F92A6FE03A3D9AE0CC87A02122CC64D8983EC3355B81D8B",
+          "url": "35481fea_Bannerlord.ButterLib.Implementation.1.3.14.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.14.pdb",
+          "size": 29344,
+          "sha256": "4BB878A1009639A2D4F178AD070B8BC7709A7AFBE832307670BF32B27B206C1D",
+          "url": "4bb878a1_Bannerlord.ButterLib.Implementation.1.3.14.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.15.dll",
+          "size": 93184,
+          "sha256": "6AB66A29F84AFE7C96F165DB404B885184DF318B78BCA937812141E10FE75A3B",
+          "url": "6ab66a29_Bannerlord.ButterLib.Implementation.1.3.15.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.15.pdb",
+          "size": 29344,
+          "sha256": "6BEAB0F18AFC22FF02A0B1E227D8196DAC2B899D134BA77C607637DC3CFF6D25",
+          "url": "6beab0f1_Bannerlord.ButterLib.Implementation.1.3.15.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.4.dll",
+          "size": 93184,
+          "sha256": "FEBF7C08FF1EA5F1EDC8502931573022C7A106820C472FD18E0A0B920FEF5143",
+          "url": "febf7c08_Bannerlord.ButterLib.Implementation.1.3.4.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.4.pdb",
+          "size": 29340,
+          "sha256": "4B52F626505687699894043FDDDCA98CEA1CFA0A6BE09BAD0F4DB21552F15A86",
+          "url": "4b52f626_Bannerlord.ButterLib.Implementation.1.3.4.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.5.dll",
+          "size": 93184,
+          "sha256": "20D7BDA6764868EC5EC1D45B4211C50B3D47375D5550EEB8976FDB7B3A4FF2E6",
+          "url": "20d7bda6_Bannerlord.ButterLib.Implementation.1.3.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.5.pdb",
+          "size": 29340,
+          "sha256": "3D827C81143E27F9B78BA58B9DAEF6D5D6E39908F86C8678B9B13D26F373D1AF",
+          "url": "3d827c81_Bannerlord.ButterLib.Implementation.1.3.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.6.dll",
+          "size": 93184,
+          "sha256": "507A601ABB73A3D586EC2081B894D1D90A322ED4C5DFDAB550D3C672BE2EDDEA",
+          "url": "507a601a_Bannerlord.ButterLib.Implementation.1.3.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.6.pdb",
+          "size": 29340,
+          "sha256": "9ADFA0050769058CF68D25217E76B8F2ED01AFDE7088FBD374426A7C17C88C34",
+          "url": "9adfa005_Bannerlord.ButterLib.Implementation.1.3.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.7.dll",
+          "size": 93184,
+          "sha256": "0FCDC6B9905F6194823E171A1113BA94F987397A960612565B1330DE89B378B1",
+          "url": "0fcdc6b9_Bannerlord.ButterLib.Implementation.1.3.7.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.7.pdb",
+          "size": 29340,
+          "sha256": "9DB65EE3F8C573CEA27CE59EF2E585A8415EB6B54D8ADCF04969C8FA267F77CA",
+          "url": "9db65ee3_Bannerlord.ButterLib.Implementation.1.3.7.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.8.dll",
+          "size": 93184,
+          "sha256": "25F3122241B84F0E702841FF368DBC7E94CDD2ACB98FE4DF6E74FC1FFD469D4A",
+          "url": "25f31222_Bannerlord.ButterLib.Implementation.1.3.8.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.8.pdb",
+          "size": 29340,
+          "sha256": "7A28178EB9B1189336CE0F25177F2D5564AEF88386CE49D39C8BD5005CD6475B",
+          "url": "7a28178e_Bannerlord.ButterLib.Implementation.1.3.8.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.9.dll",
+          "size": 93184,
+          "sha256": "E4782559730080D1D6D0E9EF4834E1872E6DAB63F00EEFA4A2D1FECA178C2B73",
+          "url": "e4782559_Bannerlord.ButterLib.Implementation.1.3.9.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.3.9.pdb",
+          "size": 29340,
+          "sha256": "2E2B2F0AFD3E42D185868B316E57EA9257834459E22A8697461AF3B52B0BB031",
+          "url": "2e2b2f0a_Bannerlord.ButterLib.Implementation.1.3.9.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.0.dll",
+          "size": 93184,
+          "sha256": "F8E9D49ABC20F62ED674868A12B0C38119DB6D4FD262B830841EE58B8FACA447",
+          "url": "f8e9d49a_Bannerlord.ButterLib.Implementation.1.4.0.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.0.pdb",
+          "size": 29344,
+          "sha256": "75987E97FC8C298556EA3CE869F760A26C7CE0A077D4CC2110AEA353B3594316",
+          "url": "75987e97_Bannerlord.ButterLib.Implementation.1.4.0.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.1.dll",
+          "size": 93184,
+          "sha256": "3B7F5FB164C546FD579E38BEB5E14DCBA506E024BBD364EBEE17391FD453C8F9",
+          "url": "3b7f5fb1_Bannerlord.ButterLib.Implementation.1.4.1.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.1.pdb",
+          "size": 29344,
+          "sha256": "1E124631DE422231CD2D539E8B78E99A98FB4D1E223F4CA38DAD5A34FDD13B1F",
+          "url": "1e124631_Bannerlord.ButterLib.Implementation.1.4.1.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.2.dll",
+          "size": 93184,
+          "sha256": "C4DADCE997E1A72D8EAEDA0D76751975726E68A2657DD24DAE51B7FFABEC9D99",
+          "url": "c4dadce9_Bannerlord.ButterLib.Implementation.1.4.2.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.2.pdb",
+          "size": 29340,
+          "sha256": "4B4A204F89C57A895BEAA12F0DE9AD1E87EA179880B957C9CA9B9218B74840F9",
+          "url": "4b4a204f_Bannerlord.ButterLib.Implementation.1.4.2.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.3.dll",
+          "size": 93184,
+          "sha256": "52F6E40BB5EB55C2689E9A12B559F474F23B95136408E2CEA60CD59372C56250",
+          "url": "52f6e40b_Bannerlord.ButterLib.Implementation.1.4.3.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.3.pdb",
+          "size": 29340,
+          "sha256": "79A913F915AECE75FD0CE8D28DF268CE9D7A3B59ADE10F90CEBE26FE0E83CF3B",
+          "url": "79a913f9_Bannerlord.ButterLib.Implementation.1.4.3.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.4.dll",
+          "size": 93184,
+          "sha256": "3C99A269F9C811EF4CDE53677AF95B453EF7A5BED90ACE37C7E47BD497612EF1",
+          "url": "3c99a269_Bannerlord.ButterLib.Implementation.1.4.4.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.4.pdb",
+          "size": 29340,
+          "sha256": "1A1E0568BF3D50D0940C15F48029D322C9FD77E1FD5E177AAD45727C232BBA20",
+          "url": "1a1e0568_Bannerlord.ButterLib.Implementation.1.4.4.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.5.dll",
+          "size": 93184,
+          "sha256": "F1546C3A29F92CFEAAD3A934FB00B2EBC8E1109B22E345DAAACB809F18440F8B",
+          "url": "f1546c3a_Bannerlord.ButterLib.Implementation.1.4.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.5.pdb",
+          "size": 29340,
+          "sha256": "98BD66136A3F20DBB7C79F6A56ACF6B94CF0F3835839FB8B152D81D7A4D3EA25",
+          "url": "98bd6613_Bannerlord.ButterLib.Implementation.1.4.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.6.dll",
+          "size": 93184,
+          "sha256": "0422FB6BA5CF6A0E1E5060873CFDEBCC887212B092F6F13300482E46B65C9F8F",
+          "url": "0422fb6b_Bannerlord.ButterLib.Implementation.1.4.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.6.pdb",
+          "size": 29340,
+          "sha256": "BB279A004EF5B017C2BDB5B069B5D153E16AA3E08E709AC8230C25190B27D3A8",
+          "url": "bb279a00_Bannerlord.ButterLib.Implementation.1.4.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.7.dll",
+          "size": 93184,
+          "sha256": "CFF8CA3D52AB146F45A19E9B95D6A36D6B64C5B49D1FF41641AD10CEFCFE78A8",
+          "url": "cff8ca3d_Bannerlord.ButterLib.Implementation.1.4.7.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.7.pdb",
+          "size": 29340,
+          "sha256": "E3391CB8471B27EB28E888AFEEAD391D9274298B639A64DE2441020E0F4AB9C8",
+          "url": "e3391cb8_Bannerlord.ButterLib.Implementation.1.4.7.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.8.dll",
+          "size": 93184,
+          "sha256": "C6B29B7B1C611CF1E0646AB5669C92AD6AA6A145382B2A78B8BB1EB27EC9F744",
+          "url": "c6b29b7b_Bannerlord.ButterLib.Implementation.1.4.8.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.4.8.pdb",
+          "size": 29340,
+          "sha256": "7583BA02046A3BCF710424600A144CD59192C04C90A537E1DCC5F526C62A583D",
+          "url": "7583ba02_Bannerlord.ButterLib.Implementation.1.4.8.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.5.1.dll",
+          "size": 93184,
+          "sha256": "F41D2CB1892B38388189EC528177894C4090CF7ACA1022CCB3D87121978472CE",
+          "url": "f41d2cb1_Bannerlord.ButterLib.Implementation.1.5.1.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.Implementation.1.5.1.pdb",
+          "size": 29340,
+          "sha256": "BFAB9327C73F8B048F02FE72B4CD1934DC5532DD4CA7ECB6943E9431C8C6846B",
+          "url": "bfab9327_Bannerlord.ButterLib.Implementation.1.5.1.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ButterLib.pdb",
+          "size": 264252,
+          "sha256": "BF841F43B87523213CE92FAA87ABA201DD6D78C0005A4A5CCB5E986373B30A46",
+          "url": "bf841f43_Bannerlord.ButterLib.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/BUTR.CrashReport.dll",
+          "size": 6498304,
+          "sha256": "2934404B80FA2506191ABE21A822D2992B614E5EC24440BB5A0D40752F6C2B48",
+          "url": "2934404b_BUTR.CrashReport.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/BUTR.CrashReport.Models.dll",
+          "size": 64512,
+          "sha256": "C3FCC03AC70E62CDFCB569E5F8EF7D308F2D79A8C7EEC0681794341DC28DFA74",
+          "url": "c3fcc03a_BUTR.CrashReport.Models.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/BUTR.CrashReport.Renderer.Html.dll",
+          "size": 68096,
+          "sha256": "9FBF6EE1B4B911687BF9C64B75DCE3D9008A5181DD5700719C78FD153AAC75A9",
+          "url": "9fbf6ee1_BUTR.CrashReport.Renderer.Html.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/BUTR.CrashReport.Renderer.ImGui.dll",
+          "size": 6175744,
+          "sha256": "373EF489CD824A695F683E0768E41291B3DC30CF69718C65E3439DCC3312D956",
+          "url": "373ef489_BUTR.CrashReport.Renderer.ImGui.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/BUTR.CrashReport.Renderer.WinForms.dll",
+          "size": 17408,
+          "sha256": "0BF244457729A08C848ADFA2AD3CB221122E16A9FD24A3C22EA5FA0129C5DD03",
+          "url": "0bf24445_BUTR.CrashReport.Renderer.WinForms.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/BUTR.CrashReport.Renderer.Zip.dll",
+          "size": 8704,
+          "sha256": "EA533DFC4C09CF36D9143E53654AEAFFCE6E9F834800ADB971D516B0C4BECB29",
+          "url": "ea533dfc_BUTR.CrashReport.Renderer.Zip.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/cimgui.dll",
+          "size": 1274368,
+          "sha256": "C165CB0A08E71D2BAD0D9C11E7EDD9C670BE622191A4F85785FF12E6E341BD22",
+          "url": "c165cb0a_cimgui.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/glfw3.dll",
+          "size": 232960,
+          "sha256": "A107A8E8378527897D5E99F3A53D01A7289EF5FDA564952FBEC2769386ECCD58",
+          "url": "a107a8e8_glfw3.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Microsoft.Bcl.HashCode.dll",
+          "size": 23424,
+          "sha256": "76B1260CE747A317E9B514433B89A81B038411FCABDDC6F9C7DBABB0742D8B81",
+          "url": "76b1260c_Microsoft.Bcl.HashCode.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "size": 36360,
+          "sha256": "E51F1960C60E65C1E28869F5A296896803F24346580D49BDCADFE63BA46499AE",
+          "url": "e51f1960_Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Microsoft.Extensions.DependencyInjection.dll",
+          "size": 44552,
+          "sha256": "AFFF3A4D7DA699563786C8D0B0085B5A51B09E074D4E099ECC838FCA37FAF8B9",
+          "url": "afff3a4d_Microsoft.Extensions.DependencyInjection.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Microsoft.Extensions.Logging.Abstractions.dll",
+          "size": 46600,
+          "sha256": "B863F1B8FD50BE74C9504765F3E744E72C463372282B48B979D644BB232B3DD0",
+          "url": "b863f1b8_Microsoft.Extensions.Logging.Abstractions.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Microsoft.Extensions.Logging.dll",
+          "size": 30728,
+          "sha256": "FD4FEE1BB2E7B92F48959BA57EABE1B4C2F1BD4411404637FB43E214F27C2809",
+          "url": "fd4fee1b_Microsoft.Extensions.Logging.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Microsoft.Extensions.Options.dll",
+          "size": 26120,
+          "sha256": "DC29C10F3DECDD8A11A9B849BCC0FF60F4097A23E33420CCD7583451F7321D33",
+          "url": "dc29c10f_Microsoft.Extensions.Options.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Microsoft.Extensions.Primitives.dll",
+          "size": 33288,
+          "sha256": "E0E19377694A527C7BF905CF574E96FB6FD1F5676771D5F7F9FE2D8510EBFD60",
+          "url": "e0e19377_Microsoft.Extensions.Primitives.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Serilog.dll",
+          "size": 140800,
+          "sha256": "37FA210BBDCB8F0B1BD2935B241E0C92859C7D8CD3C017A603CF2F7E958BE72E",
+          "url": "37fa210b_Serilog.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Serilog.Extensions.Logging.dll",
+          "size": 17408,
+          "sha256": "71770E0BE96A94F3C36A7F68B4F629CBA2A498AD66E8B55508596B9F250FCFFF",
+          "url": "71770e0b_Serilog.Extensions.Logging.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Serilog.Sinks.File.dll",
+          "size": 33280,
+          "sha256": "5B70DC2EECEB1963F9C3690C1CC8FFA793B280E903FA9A31780E6A7BB0BDFCF9",
+          "url": "5b70dc2e_Serilog.Sinks.File.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/System.Buffers.dll",
+          "size": 20856,
+          "sha256": "ACCCCFBE45D9F08FFEED9916E37B33E98C65BE012CFFF6E7FA7B67210CE1FEFB",
+          "url": "accccfbe_System.Buffers.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/System.Collections.Immutable.dll",
+          "size": 180096,
+          "sha256": "67730917B4E856E37A9D78245527584087FAC6B20A7377677B2F444CD15DB918",
+          "url": "67730917_System.Collections.Immutable.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/System.Memory.dll",
+          "size": 141184,
+          "sha256": "8E76318E8B06692ABF7DAB1169D27D15557F7F0A34D36AF6463EFF0FE21213C7",
+          "url": "8e76318e_System.Memory.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/System.Numerics.Vectors.dll",
+          "size": 115856,
+          "sha256": "1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183",
+          "url": "1d3ef869_System.Numerics.Vectors.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/System.Reflection.Metadata.dll",
+          "size": 460664,
+          "sha256": "9312707C3EA1DA61C875FAF13BF8250892AE52C07CC750BC8569438D97184ED1",
+          "url": "9312707c_System.Reflection.Metadata.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/System.Runtime.CompilerServices.Unsafe.dll",
+          "size": 16768,
+          "sha256": "66409F670315AFE8610F17A4D3A1EE52D72B6A46C544CEC97544E8385F90AD74",
+          "url": "66409f67_System.Runtime.CompilerServices.Unsafe.dll"
+        },
+        {
+          "path": "ModuleData/Languages/BR/language_data.xml",
+          "size": 423,
+          "sha256": "AB96347B01097FE2FEDB75978954FCFC1102EAC75B2D5CC487E903BDC91BEA72",
+          "url": "ab96347b_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/language_data.xml",
+          "size": 428,
+          "sha256": "D69566F2A313D014F3F253B7ADF774ECFA2C7A9C90D9D07E19F33D682498AB57",
+          "url": "d69566f2_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/sta_strings.xml",
+          "size": 1803,
+          "sha256": "676EA32A38CDF6C8C0B07A24E44FB92FB0FCD1F3E698A7F75019B479D3AAD55F",
+          "url": "676ea32a_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYl/language_data.xml",
+          "size": 404,
+          "sha256": "56F3262E8C9CC5D3B390FACE0CE33BAF316EC91A849A82DF2BE131EEAC902FE1",
+          "url": "56f3262e_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/language_data.xml",
+          "size": 435,
+          "sha256": "77CCE9B4A5BEC0F392703112B85EFC62226B007B187DE5F26E236A5DA6ED63DC",
+          "url": "77cce9b4_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/sta_strings.xml",
+          "size": 3474,
+          "sha256": "949C0605DE36C60A1DB8FB179D5A04F46948EC5218E700D08D8DF24B2860C2A1",
+          "url": "949c0605_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNt/language_data.xml",
+          "size": 424,
+          "sha256": "04D2FF445FF1E840BC7CD5A0DBE8D720107B6A7C472B233D31F66934FC3A2923",
+          "url": "04d2ff44_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/language_data.xml",
+          "size": 443,
+          "sha256": "60D5B01C8DFC50AD7023382F3281FB3794A5F860B74F3963916BFCA99B3DF853",
+          "url": "60d5b01c_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/sta_strings.xml",
+          "size": 3777,
+          "sha256": "83C26AE12B361252C3712A3D3E7B7B2C16B503F96B96E2D712EE32ECD660BDE9",
+          "url": "83c26ae1_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/language_data.xml",
+          "size": 570,
+          "sha256": "55FE13819E451F5454666C3B3DFD55CB29304CC0CEEF6F2B618DC9BC1F918510",
+          "url": "55fe1381_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/sta_strings.xml",
+          "size": 3706,
+          "sha256": "3E2EDE9668AFD562BD76E9BDDC545F625EA79B276B37DE62C8C898992D076CDD",
+          "url": "3e2ede96_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/language_data.xml",
+          "size": 423,
+          "sha256": "89A3BB884E2D4A1FE9139F9E146AFF1ABECBB949C29DE4F2D3C59A51ADD6BEC3",
+          "url": "89a3bb88_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/IT/language_data.xml",
+          "size": 409,
+          "sha256": "70C5F48AD12810F7DDC74EA3C6BCD0BF53CD22D1B471BAE3D4E87356F5EC6616",
+          "url": "70c5f48a_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/language_data.xml",
+          "size": 417,
+          "sha256": "D76F010D2C0FBEC84943F6AAA7413A0DAB4463A184CB8132C34EB5540EB6F822",
+          "url": "d76f010d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/sta_strings.xml",
+          "size": 4637,
+          "sha256": "6A5B465BF7E14F7C92901CC9C5353504D99F0365010C4B33F8925EBC961829EE",
+          "url": "6a5b465b_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/KO/language_data.xml",
+          "size": 411,
+          "sha256": "5D6F86F069F649E45EF0A21F8702796876886057B9B2498C1A30EAF2F44BC2D7",
+          "url": "5d6f86f0_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/PL/language_data.xml",
+          "size": 399,
+          "sha256": "702D129CADC9B406F805FD896A7729446C300071E736AEDA43556DB1C06468CF",
+          "url": "702d129c_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/language_data.xml",
+          "size": 399,
+          "sha256": "6C4E0C8D723E4177D7F64587CB5EBB9EBB697546E06A4BEF6B886E84ECCFA43E",
+          "url": "6c4e0c8d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/sta_strings.xml",
+          "size": 1463,
+          "sha256": "FDA597CB5C8A3FF847684C3536DCB5E0A936CF63EDC46CF9719833E321A99FE4",
+          "url": "fda597cb_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/language_data.xml",
+          "size": 421,
+          "sha256": "A3AF83EDA4D8533ADF8AB2AC4EADF3D35B0083D6FC2509A2CF7C86EA4164ACF9",
+          "url": "a3af83ed_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/sta_strings.xml",
+          "size": 1678,
+          "sha256": "663E1CE9B0AE9EFBCF27C00F4268C511642B871FFE287078963EDE8F92A61135",
+          "url": "663e1ce9_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/language_data.xml",
+          "size": 521,
+          "sha256": "400C353976EA359BEA99F6874582EB45AB0AAE4BFD4A7FCF7A7993F96F58C984",
+          "url": "400c3539_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/sta_strings.xml",
+          "size": 1503,
+          "sha256": "6DDC3EBD9447D1ACEB0A04B3805BFDB2288664FECD8DE01FC587E5B45A7C1267",
+          "url": "6ddc3ebd_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/TR/language_data.xml",
+          "size": 406,
+          "sha256": "0B5FF1277680AE904BB98E1BF9657A63A15AB3C901210586083F7AEAA9B8D602",
+          "url": "0b5ff127_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/language_data.xml",
+          "size": 427,
+          "sha256": "93844B9F72A538587122E886B5A8A3DDDF1C6F04C24E8A10D5CA88363CA4B732",
+          "url": "93844b9f_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/sta_strings.xml",
+          "size": 5351,
+          "sha256": "67FF6F689CAE67F8610AA3C4347432236744321BD58F9851EF9CAAB4A6B4B785",
+          "url": "67ff6f68_sta_strings.xml"
+        },
+        {
+          "path": "SubModule.xml",
+          "size": 2747,
+          "sha256": "9DE196B1F674A43704948B831FB9615C00CDC45D8B0A879D083EC792E2F7D670",
+          "url": "9de196b1_SubModule.xml"
+        }
+      ],
+      "sources": [
+        {
+          "type": "steam",
+          "workshopId": "2859232415",
+          "verified": true,
+          "timeUpdated": 1787517267
+        }
+      ]
+    },
+    {
+      "id": "Bannerlord.Harmony",
+      "folder": "Bannerlord.Harmony",
+      "name": "Harmony",
+      "version": "v2.4.3.251",
+      "files": [
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/0Harmony.dll",
+          "size": 295424,
+          "sha256": "A22CDF2A4D73AF0D0AB0EA25FD53423FF5DE7A4B28C35A7A82F331308D70EA69",
+          "url": "a22cdf2a_0Harmony.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.Harmony.dll",
+          "size": 259072,
+          "sha256": "E29CFF28DA2DB3CAB69FE9A03EAA8AA5DF5BEF240315FE69AD2BEAB0AB458A05",
+          "url": "e29cff28_Bannerlord.Harmony.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.Harmony.pdb",
+          "size": 206632,
+          "sha256": "B25DE0B9C6F78101B9701640EA0298A24AD7C524DB28D152A410C6F3F54ACC80",
+          "url": "b25de0b9_Bannerlord.Harmony.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Mono.Cecil.dll",
+          "size": 361472,
+          "sha256": "831DCA77470D85CB6FFBEA3072DAA7A3DF5B7C9FCFD9C3F43674A9BE99D4BFCF",
+          "url": "831dca77_Mono.Cecil.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Mono.Cecil.Mdb.dll",
+          "size": 39936,
+          "sha256": "28CB367972BDC1CD43E4006306AF2FD96D37F4ED4B239EE90E1DC7237A93AF7F",
+          "url": "28cb3679_Mono.Cecil.Mdb.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Mono.Cecil.Pdb.dll",
+          "size": 90112,
+          "sha256": "A332332633FBCB20E8D50E49B4DB7BD1557721417122CF0C5F4C42F2332391D0",
+          "url": "a3323326_Mono.Cecil.Pdb.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Mono.Cecil.Rocks.dll",
+          "size": 27136,
+          "sha256": "BF992F3DCE364EBCC3200FA7832EF07E20B4E2DBC3A8A6213CE44E3D239DB984",
+          "url": "bf992f3d_Mono.Cecil.Rocks.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/MonoMod.Backports.dll",
+          "size": 29184,
+          "sha256": "CDD6E9F7BCDB98D2C002F63BFBE85AE80EA36261190A741E64283D769A6C6502",
+          "url": "cdd6e9f7_MonoMod.Backports.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/MonoMod.Core.dll",
+          "size": 450560,
+          "sha256": "0DEC3B654AC027EA14054A284B3A43746AA5B6545BE4A38E7AA2C3AD342D5DF0",
+          "url": "0dec3b65_MonoMod.Core.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/MonoMod.Iced.dll",
+          "size": 646144,
+          "sha256": "444FED35719E1CA28E86B2A89275A135A89DD4F533D71D5EB0D47AC7392EA349",
+          "url": "444fed35_MonoMod.Iced.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/MonoMod.ILHelpers.dll",
+          "size": 4096,
+          "sha256": "0081403BDCEF3340F78C7CCDED0BE6AE0507B397EE8B9980B44F01BF9F93AED1",
+          "url": "0081403b_MonoMod.ILHelpers.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/MonoMod.Utils.dll",
+          "size": 343552,
+          "sha256": "CF3EEF6FC75B5A136A30BCCB9415E3EE85D6892492EB8F5E889BA3D3484A37AE",
+          "url": "cf3eef6f_MonoMod.Utils.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/0Harmony.dll",
+          "size": 295936,
+          "sha256": "C2A8340BB738EE91125763C208D84995EE291DC22465B90A70E20D83DED71E15",
+          "url": "c2a8340b_0Harmony.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.Harmony.dll",
+          "size": 257536,
+          "sha256": "5BC76D564DF7D2B6B19D03BC85F5E0D39947E88B070B44D9DFDCDAFE243EB245",
+          "url": "5bc76d56_Bannerlord.Harmony.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.Harmony.pdb",
+          "size": 196148,
+          "sha256": "C2A96A112AD8183EDC2CAA1B376B98B069477028DD3AA1F6375AF28D003710AD",
+          "url": "c2a96a11_Bannerlord.Harmony.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Mono.Cecil.dll",
+          "size": 363008,
+          "sha256": "C41BDB9FFD3C5F6E17D2382C1012D73703E035E3F1100245FDD4E08C8DC6EB5B",
+          "url": "c41bdb9f_Mono.Cecil.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Mono.Cecil.Mdb.dll",
+          "size": 43520,
+          "sha256": "570A437DEA0271D1D5C8B7D6A408B0B2635BDB0E8B8D5051878F3E7FCA087F89",
+          "url": "570a437d_Mono.Cecil.Mdb.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Mono.Cecil.Pdb.dll",
+          "size": 90112,
+          "sha256": "50A1A1A79DC86FCFB8B51249B5325A10DD93D193C52999CF6775D25030A4E606",
+          "url": "50a1a1a7_Mono.Cecil.Pdb.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Mono.Cecil.Rocks.dll",
+          "size": 29696,
+          "sha256": "842E09959084EDA733AAB1A5354D7AF79E29594F4D8B91C8792103E5C755ED9B",
+          "url": "842e0995_Mono.Cecil.Rocks.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MonoMod.Backports.dll",
+          "size": 117760,
+          "sha256": "6DB3486EB3BFC458C770D61A1391569000CD871DCC7160FB3DA2CBFE8D98601A",
+          "url": "6db3486e_MonoMod.Backports.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MonoMod.Core.dll",
+          "size": 452096,
+          "sha256": "CAA449EA3559AF3D630250560585295B9272690BF2E0AFB0AADBA1A4E64A64E8",
+          "url": "caa449ea_MonoMod.Core.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MonoMod.Iced.dll",
+          "size": 646656,
+          "sha256": "91D2ADF46B736CF01E9BC2ABB7E58F252331B93E49663B6B349E8117F33E5514",
+          "url": "91d2adf4_MonoMod.Iced.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MonoMod.ILHelpers.dll",
+          "size": 6656,
+          "sha256": "20DF341949B81662E09787E42B66AC3FEA601D4CF4B717294F2D72A80860E4EC",
+          "url": "20df3419_MonoMod.ILHelpers.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MonoMod.Utils.dll",
+          "size": 348160,
+          "sha256": "2549F37DC7FF24E7CBD3689F3FF0001C6EBBA83761D5C02E1763D8F32F273D95",
+          "url": "2549f37d_MonoMod.Utils.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/System.ValueTuple.dll",
+          "size": 25232,
+          "sha256": "E905D102585B22C6DF04F219AF5CBDBFA7BC165979E9788B62DF6DCC165E10F4",
+          "url": "e905d102_System.ValueTuple.dll"
+        },
+        {
+          "path": "ModuleData/Languages/BR/language_data.xml",
+          "size": 423,
+          "sha256": "AB96347B01097FE2FEDB75978954FCFC1102EAC75B2D5CC487E903BDC91BEA72",
+          "url": "ab96347b_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BR/sta_strings.xml",
+          "size": 436,
+          "sha256": "F0D2C83697C46BF3E76C9DA8F98F437F4F2449C034DF1A944644C2B39EBF518E",
+          "url": "f0d2c836_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/language_data.xml",
+          "size": 428,
+          "sha256": "D69566F2A313D014F3F253B7ADF774ECFA2C7A9C90D9D07E19F33D682498AB57",
+          "url": "d69566f2_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/sta_strings.xml",
+          "size": 441,
+          "sha256": "84E536C229A01464B2946E0428E318A9193F4E96F3FF62A7BF240226B8AD535E",
+          "url": "84e536c2_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYl/language_data.xml",
+          "size": 409,
+          "sha256": "53D6C639BDAFC1B95C04D73C0E718510E36E7EB6D9D5E432EF020776631C024F",
+          "url": "53d6c639_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYl/sta_strings.xml",
+          "size": 434,
+          "sha256": "4C974AC77A434855367D175B3C91AD061C33AE3D137A3B91E974D0BD75C87671",
+          "url": "4c974ac7_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/language_data.xml",
+          "size": 435,
+          "sha256": "77CCE9B4A5BEC0F392703112B85EFC62226B007B187DE5F26E236A5DA6ED63DC",
+          "url": "77cce9b4_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/sta_strings.xml",
+          "size": 1506,
+          "sha256": "5D4E9604CA9FD907A28C5C445A8D4DE91837F9CF18CFAB00F730B12F86AD7937",
+          "url": "5d4e9604_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNt/language_data.xml",
+          "size": 424,
+          "sha256": "04D2FF445FF1E840BC7CD5A0DBE8D720107B6A7C472B233D31F66934FC3A2923",
+          "url": "04d2ff44_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNt/sta_strings.xml",
+          "size": 433,
+          "sha256": "DCF4F182B0DBC804CF8AE3FAB4919180190211C46DBCF0A1F14422C693C1B3B1",
+          "url": "dcf4f182_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/language_data.xml",
+          "size": 429,
+          "sha256": "6230B55E99D81CEFAB7813EED815EFC73CB2939CC349BF5B892F91CB640C2465",
+          "url": "6230b55e_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/sta_strings.xml",
+          "size": 1371,
+          "sha256": "8894DF5824E2B1BBCE0F008D02CE5B92CC245D53392D46F8B40AFB30E5166E19",
+          "url": "8894df58_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/language_data.xml",
+          "size": 570,
+          "sha256": "55FE13819E451F5454666C3B3DFD55CB29304CC0CEEF6F2B618DC9BC1F918510",
+          "url": "55fe1381_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/sta_strings.xml",
+          "size": 1472,
+          "sha256": "B721401511AE23394791FA4490A1C101E61E218CD439E2A7821A578A923A0700",
+          "url": "b7214015_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/language_data.xml",
+          "size": 423,
+          "sha256": "89A3BB884E2D4A1FE9139F9E146AFF1ABECBB949C29DE4F2D3C59A51ADD6BEC3",
+          "url": "89a3bb88_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/sta_strings.xml",
+          "size": 430,
+          "sha256": "42F2009A3CC2CFD897D590644AEBE1ABDEA0E2D04FEF102976A5CAEA07418026",
+          "url": "42f2009a_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/IT/language_data.xml",
+          "size": 409,
+          "sha256": "70C5F48AD12810F7DDC74EA3C6BCD0BF53CD22D1B471BAE3D4E87356F5EC6616",
+          "url": "70c5f48a_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/IT/sta_strings.xml",
+          "size": 429,
+          "sha256": "C162B91A1B18B60A685D4E271C5FFA95CAE40FF7756159A1D88C47CE53489985",
+          "url": "c162b91a_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/language_data.xml",
+          "size": 417,
+          "sha256": "D76F010D2C0FBEC84943F6AAA7413A0DAB4463A184CB8132C34EB5540EB6F822",
+          "url": "d76f010d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/sta_strings.xml",
+          "size": 1649,
+          "sha256": "5CD15DB3C4E538F2E99A2DD7B36718834422EA4F0147C4BF2422289200690CD8",
+          "url": "5cd15db3_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/KO/language_data.xml",
+          "size": 411,
+          "sha256": "5D6F86F069F649E45EF0A21F8702796876886057B9B2498C1A30EAF2F44BC2D7",
+          "url": "5d6f86f0_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/KO/sta_strings.xml",
+          "size": 430,
+          "sha256": "92343F9C61143BE27E5139BFDF7B89F4225FF0AB7BD224EB3D60E17464A124F0",
+          "url": "92343f9c_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/PL/language_data.xml",
+          "size": 399,
+          "sha256": "702D129CADC9B406F805FD896A7729446C300071E736AEDA43556DB1C06468CF",
+          "url": "702d129c_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/PL/sta_strings.xml",
+          "size": 427,
+          "sha256": "91CF3F85AAF45B67C7205A6C1044B3AE590FC0D1A38B16D5C58B8E6C2C5A3F50",
+          "url": "91cf3f85_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/language_data.xml",
+          "size": 399,
+          "sha256": "6C4E0C8D723E4177D7F64587CB5EBB9EBB697546E06A4BEF6B886E84ECCFA43E",
+          "url": "6c4e0c8d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/sta_strings.xml",
+          "size": 1491,
+          "sha256": "21B132D2452A2101979DC1B6986FC7DAAAAEB94A62F00FA06DBAEBE6E016E2A0",
+          "url": "21b132d2_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/language_data.xml",
+          "size": 421,
+          "sha256": "A3AF83EDA4D8533ADF8AB2AC4EADF3D35B0083D6FC2509A2CF7C86EA4164ACF9",
+          "url": "a3af83ed_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/sta_strings.xml",
+          "size": 1848,
+          "sha256": "CF61C708163EF967549285C8DF8876B046658291731595756CF26C3BD7E163EB",
+          "url": "cf61c708_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/language_data.xml",
+          "size": 521,
+          "sha256": "400C353976EA359BEA99F6874582EB45AB0AAE4BFD4A7FCF7A7993F96F58C984",
+          "url": "400c3539_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/sta_strings.xml",
+          "size": 1463,
+          "sha256": "AD33620EDDAC20CEEBA25600FEEAE7D747D05639EA78BCB4CBA08E4A71B53082",
+          "url": "ad33620e_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/TR/language_data.xml",
+          "size": 406,
+          "sha256": "0B5FF1277680AE904BB98E1BF9657A63A15AB3C901210586083F7AEAA9B8D602",
+          "url": "0b5ff127_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/TR/sta_strings.xml",
+          "size": 1463,
+          "sha256": "5A749E1091AFDE353183F1370DCBA006B238A69655DAF6F931520282477D3023",
+          "url": "5a749e10_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/language_data.xml",
+          "size": 427,
+          "sha256": "93844B9F72A538587122E886B5A8A3DDDF1C6F04C24E8A10D5CA88363CA4B732",
+          "url": "93844b9f_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/sta_strings.xml",
+          "size": 441,
+          "sha256": "72CAFF8EA37B8DCB04B10EA954E70E8D89FF323B5B4E3DB6BE66A6A2D2EC8442",
+          "url": "72caff8e_sta_strings.xml"
+        },
+        {
+          "path": "SubModule.xml",
+          "size": 2259,
+          "sha256": "EFE212A6F034434E18F1D3326E9CBCE50FBA128DC75C36DD9EC79CB3428DF5A2",
+          "url": "efe212a6_SubModule.xml"
+        }
+      ],
+      "sources": [
+        {
+          "type": "steam",
+          "workshopId": "2859188632",
+          "verified": true,
+          "timeUpdated": 1796885414
+        }
+      ]
+    },
+    {
+      "id": "Bannerlord.MBOptionScreen",
+      "folder": "Bannerlord.MBOptionScreen",
+      "name": "Mod Configuration Menu v5",
+      "version": "v5.13.1",
+      "files": [
+        {
+          "path": "AssetPackages/pack0.tpac",
+          "size": 58215,
+          "sha256": "CE79C2A2E27AADCE48F2A2B232D2111742276BE110276044336DF9382100E713",
+          "url": "ce79c2a2_pack0.tpac"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.0.dll",
+          "size": 324328,
+          "sha256": "7CCC9BC7AC8709C7F15B87E2E154932B168A6FD18273378576513136DBC9E0FD",
+          "url": "7ccc9bc7_Bannerlord.MBOptionScreen.v1.0.0.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.0.pdb",
+          "size": 237900,
+          "sha256": "A662F2EB7207D22911A8969646D8DABD8A3F56B769A6393D1B98BEC50B9A7E8E",
+          "url": "a662f2eb_Bannerlord.MBOptionScreen.v1.0.0.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.1.dll",
+          "size": 324328,
+          "sha256": "88B2E284D5D4FA6664ECF30AF1251004A5238F08CEAE0E78B99ACBFAC4D23ED3",
+          "url": "88b2e284_Bannerlord.MBOptionScreen.v1.0.1.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.1.pdb",
+          "size": 237900,
+          "sha256": "926C172E21B527CE3079D645D7C8AA8A495D61EB3737050CEA9828CAF2AA7F88",
+          "url": "926c172e_Bannerlord.MBOptionScreen.v1.0.1.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.2.dll",
+          "size": 324328,
+          "sha256": "0D733502044FF85FD0E23403CEC5C774CB7ED9D92850B67B7115119184F04F92",
+          "url": "0d733502_Bannerlord.MBOptionScreen.v1.0.2.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.2.pdb",
+          "size": 237828,
+          "sha256": "29A63B6E19298E9421DFA25D13158D83E4316A624D0FAFFA35873F0DE0CD3314",
+          "url": "29a63b6e_Bannerlord.MBOptionScreen.v1.0.2.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.3.dll",
+          "size": 324328,
+          "sha256": "67062FBB334CBEFACF910F6ABB112D87C69F872A77702E7ACB9C965697D2F18F",
+          "url": "67062fbb_Bannerlord.MBOptionScreen.v1.0.3.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.0.3.pdb",
+          "size": 237828,
+          "sha256": "25DD04ACA023F67C0B74037BB11F5002213A5B1EE0294A3AD245017DAF0F887D",
+          "url": "25dd04ac_Bannerlord.MBOptionScreen.v1.0.3.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.0.dll",
+          "size": 324328,
+          "sha256": "F351F1241C03A0DA25BD713A7E77288ADA24EFE344B6262223074BE48D8270FB",
+          "url": "f351f124_Bannerlord.MBOptionScreen.v1.1.0.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.0.pdb",
+          "size": 237908,
+          "sha256": "D6031A8992B914092A659D309EEB39D275E0560F295C61AFAAFEAE5A8DD272DC",
+          "url": "d6031a89_Bannerlord.MBOptionScreen.v1.1.0.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.1.dll",
+          "size": 324328,
+          "sha256": "3DC207210565F377EF6EACAABBC0886DA5457243C27BA8E3FC89784FB001D103",
+          "url": "3dc20721_Bannerlord.MBOptionScreen.v1.1.1.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.1.pdb",
+          "size": 237920,
+          "sha256": "24A65DE6102849812EAC6449C939E91125D98D073102536A644F78C75855BD1F",
+          "url": "24a65de6_Bannerlord.MBOptionScreen.v1.1.1.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.2.dll",
+          "size": 324328,
+          "sha256": "B0AAAFAD0BE7A9296AEC755A543014A47E5B8F2690ADC18D6442FBE3356B939D",
+          "url": "b0aaafad_Bannerlord.MBOptionScreen.v1.1.2.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.2.pdb",
+          "size": 237856,
+          "sha256": "C9065979903B0766369F74AC5412A994635C0164C26F30E044F66046E4FBE092",
+          "url": "c9065979_Bannerlord.MBOptionScreen.v1.1.2.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.3.dll",
+          "size": 324328,
+          "sha256": "F1C1D5703F541ADB27AA153EA9592E7053B7DFF8522FAC501EDC74D94CBA2236",
+          "url": "f1c1d570_Bannerlord.MBOptionScreen.v1.1.3.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.3.pdb",
+          "size": 237856,
+          "sha256": "2E0B45AAE0AE7785C0C2B601AB661B93B2DC9A86A555AF5778CF4B7E1497BAA9",
+          "url": "2e0b45aa_Bannerlord.MBOptionScreen.v1.1.3.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.4.dll",
+          "size": 324328,
+          "sha256": "1270A895E05D44F8F3F4EC6F220E77740304F9F312967A73EE42060F5C773C15",
+          "url": "1270a895_Bannerlord.MBOptionScreen.v1.1.4.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.4.pdb",
+          "size": 237856,
+          "sha256": "AAE2E74FB90F7A8F45397F99182F66E70A7A429B1E084159CFEC0DBCC05336D6",
+          "url": "aae2e74f_Bannerlord.MBOptionScreen.v1.1.4.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.5.dll",
+          "size": 324328,
+          "sha256": "AB6E53A7632F6BB99533AF70A4924609370618F806E9B2A96287DB83C0DB5E32",
+          "url": "ab6e53a7_Bannerlord.MBOptionScreen.v1.1.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.5.pdb",
+          "size": 237852,
+          "sha256": "9401005516712F41C03536EF6D69E57B6EF9D02463CBC2E1C49CF555AE65065A",
+          "url": "94010055_Bannerlord.MBOptionScreen.v1.1.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.6.dll",
+          "size": 324328,
+          "sha256": "B72F87ADD29C9F622EBE864CF524D36772A01E5A6A52DAA25859DA9A5AE1852D",
+          "url": "b72f87ad_Bannerlord.MBOptionScreen.v1.1.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.1.6.pdb",
+          "size": 237856,
+          "sha256": "F26C37ABE345920E07E3841627BD2B47B9CF37D87E3F0FFB3FE86CB62CC630EE",
+          "url": "f26c37ab_Bannerlord.MBOptionScreen.v1.1.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.10.dll",
+          "size": 324328,
+          "sha256": "FB1AAFE6FF53FF1FD77255E969693C3F4F10EF23F4735FD803DCF046963E8AA4",
+          "url": "fb1aafe6_Bannerlord.MBOptionScreen.v1.2.10.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.10.pdb",
+          "size": 237928,
+          "sha256": "EA3E5F13F2514FD23C6F3C36BAF9D831E90FD18BEA8716848C7FAE33EC66B9A3",
+          "url": "ea3e5f13_Bannerlord.MBOptionScreen.v1.2.10.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.11.dll",
+          "size": 324328,
+          "sha256": "1CFFE874E83D60E512119DCE4FDC0DAE11899E3317326E1E3D8B2147A90590E5",
+          "url": "1cffe874_Bannerlord.MBOptionScreen.v1.2.11.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.11.pdb",
+          "size": 237928,
+          "sha256": "3786C9761E628DC63AD6B58F4EE5B890A390B597E8384D9ADCC01AE89B8DEC77",
+          "url": "3786c976_Bannerlord.MBOptionScreen.v1.2.11.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.12.dll",
+          "size": 324328,
+          "sha256": "DE7731080291FD30662F7BC1DD7685746726EDA77DD7C0D51C6638B9BC823CA4",
+          "url": "de773108_Bannerlord.MBOptionScreen.v1.2.12.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.12.pdb",
+          "size": 237860,
+          "sha256": "00AED459185723DD7567457AADF0D4839C2A2406991502E5511625CA881057C6",
+          "url": "00aed459_Bannerlord.MBOptionScreen.v1.2.12.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.6.dll",
+          "size": 324328,
+          "sha256": "73249682177200D920118CF9B2B8A22738673671343395659B1404EC5B97F159",
+          "url": "73249682_Bannerlord.MBOptionScreen.v1.2.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.6.pdb",
+          "size": 237928,
+          "sha256": "4E136C1AFB022A827F1C8BC45FA392F074F23E7CF9F7B659AD40205C3AE56D4C",
+          "url": "4e136c1a_Bannerlord.MBOptionScreen.v1.2.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.7.dll",
+          "size": 324328,
+          "sha256": "D3762BFFC7699016CFF46B5DBA7C9CED21A92944BC7750BB3AE2F9CB2FDDD26B",
+          "url": "d3762bff_Bannerlord.MBOptionScreen.v1.2.7.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.7.pdb",
+          "size": 237928,
+          "sha256": "4AB175C33BB076081D40970E191652E2F092C6AD553C58135A834FCC860D7B4C",
+          "url": "4ab175c3_Bannerlord.MBOptionScreen.v1.2.7.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.8.dll",
+          "size": 324328,
+          "sha256": "854BA3116083D326B990CA7A2423271E2D7C9A3A7212C6B78B9043ED54EA2E9A",
+          "url": "854ba311_Bannerlord.MBOptionScreen.v1.2.8.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.8.pdb",
+          "size": 237928,
+          "sha256": "50C202652DD1E11E38C70EA3A5EDE61C2FA6972792B7BACAB60B583FA99ABF3B",
+          "url": "50c20265_Bannerlord.MBOptionScreen.v1.2.8.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.9.dll",
+          "size": 324328,
+          "sha256": "930EEC8B3E72E3206522D3A1A6F6811A1B5888A6FDCCA0CDE0249A804C43CC5C",
+          "url": "930eec8b_Bannerlord.MBOptionScreen.v1.2.9.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.2.9.pdb",
+          "size": 237928,
+          "sha256": "50EE415D4D956EC0ADC141C045AA15F7B033ABA4782E692C0356C6E6A3923A34",
+          "url": "50ee415d_Bannerlord.MBOptionScreen.v1.2.9.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.10.dll",
+          "size": 324328,
+          "sha256": "890145DDABE358AD8A8B3BEBEF7CE0748AF8A43281DB485240955A75030C7090",
+          "url": "890145dd_Bannerlord.MBOptionScreen.v1.3.10.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.10.pdb",
+          "size": 237720,
+          "sha256": "6D194942A55B834A4C98F196DC09A89930F2763B6BFFF95091D6C3F596F16AC2",
+          "url": "6d194942_Bannerlord.MBOptionScreen.v1.3.10.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.11.dll",
+          "size": 324328,
+          "sha256": "517A5F3017D7FDC872DE74199D08C3DA0929AF75795F9A5B660BBD48D0EF7654",
+          "url": "517a5f30_Bannerlord.MBOptionScreen.v1.3.11.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.11.pdb",
+          "size": 237720,
+          "sha256": "F0A3F801C7AA7AB7A8C9C6768515E9F45DA293FCF765FEC1E4BD26A09E280AA1",
+          "url": "f0a3f801_Bannerlord.MBOptionScreen.v1.3.11.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.12.dll",
+          "size": 324328,
+          "sha256": "AAFAB8BA5BFCA44BEBC3986A46D42EFD6A2A88F9C0298F97A874BCBC4EB84FA4",
+          "url": "aafab8ba_Bannerlord.MBOptionScreen.v1.3.12.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.12.pdb",
+          "size": 237720,
+          "sha256": "4C2F35851018DF0CDDD70E37009C80C24164739EEC1EC4D086A9832257851E10",
+          "url": "4c2f3585_Bannerlord.MBOptionScreen.v1.3.12.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.13.dll",
+          "size": 324328,
+          "sha256": "8685965745AC62BAE122623124EFA13D2BEE50F69428EB960093496DF49404D2",
+          "url": "86859657_Bannerlord.MBOptionScreen.v1.3.13.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.13.pdb",
+          "size": 237720,
+          "sha256": "A50D60F2BCF908CCCBFB9305070E075F0AA58939BE3D15B83B492231FA630F87",
+          "url": "a50d60f2_Bannerlord.MBOptionScreen.v1.3.13.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.14.dll",
+          "size": 324328,
+          "sha256": "20BB1D67AA38DF0746B5DE0A297F8DE40CCD03C1C01E3233405E070E84FFDD37",
+          "url": "20bb1d67_Bannerlord.MBOptionScreen.v1.3.14.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.14.pdb",
+          "size": 237720,
+          "sha256": "F3A0F022D2C835CF87477C5B565E5130080F26EC4B9D439BDCA5F36576941F3B",
+          "url": "f3a0f022_Bannerlord.MBOptionScreen.v1.3.14.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.15.dll",
+          "size": 324328,
+          "sha256": "CF1B78AEAA6ECE6D2111708C62CCDF407171EA16694E573CD3BF7209CB766CCF",
+          "url": "cf1b78ae_Bannerlord.MBOptionScreen.v1.3.15.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.15.pdb",
+          "size": 237720,
+          "sha256": "9913A73EDDF47D2A81DCD87F371E69942044B63AA2D9DADC1FC8EFA2C3DF4E30",
+          "url": "9913a73e_Bannerlord.MBOptionScreen.v1.3.15.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.4.dll",
+          "size": 324328,
+          "sha256": "F3517041CDE885213A0FBCCCA76174960E00ED9513B0B1339C6C79B13BC5556F",
+          "url": "f3517041_Bannerlord.MBOptionScreen.v1.3.4.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.4.pdb",
+          "size": 237720,
+          "sha256": "CB5F000B3AD0B62EF62A592D9A71B589CD2FE03020A48C86552A97FDFE7CDD92",
+          "url": "cb5f000b_Bannerlord.MBOptionScreen.v1.3.4.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.5.dll",
+          "size": 324328,
+          "sha256": "421BC741C495610FBC041C76572012745B54C64588DA95CC87D32A4BFB29B205",
+          "url": "421bc741_Bannerlord.MBOptionScreen.v1.3.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.5.pdb",
+          "size": 237720,
+          "sha256": "4E5AEED4DA00C36143C1B0B0D9E61FECA0DB36EA8A825F9B6D815848E58A5A1B",
+          "url": "4e5aeed4_Bannerlord.MBOptionScreen.v1.3.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.6.dll",
+          "size": 324328,
+          "sha256": "1DE19DEB590C6BC8E9FD728AA79C395031B2931991DFF84E5D6FE4C5ED241AF7",
+          "url": "1de19deb_Bannerlord.MBOptionScreen.v1.3.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.6.pdb",
+          "size": 237720,
+          "sha256": "0BECC4E27A2246AA4E10EC6FA1B112B79D9FE14C265EFFAC39BCFB8932889D3C",
+          "url": "0becc4e2_Bannerlord.MBOptionScreen.v1.3.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.7.dll",
+          "size": 324328,
+          "sha256": "AE850472733E0139F8CCAEFAD83288CEC1543709DB9F9989A74EB05C963BB28D",
+          "url": "ae850472_Bannerlord.MBOptionScreen.v1.3.7.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.7.pdb",
+          "size": 237720,
+          "sha256": "79C3AB1351C16EA7420230A7C4E4F1454D038A3A8DDE5DC90A4BEDC5F4B9137E",
+          "url": "79c3ab13_Bannerlord.MBOptionScreen.v1.3.7.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.8.dll",
+          "size": 324328,
+          "sha256": "8C1BFE806EBBE571B01B2E13114B822F3AA4B16D904D880592E4FA700708FCCD",
+          "url": "8c1bfe80_Bannerlord.MBOptionScreen.v1.3.8.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.8.pdb",
+          "size": 237720,
+          "sha256": "C495C5E12040B93096402115415036117EC8593F3B62F4448623589194C26798",
+          "url": "c495c5e1_Bannerlord.MBOptionScreen.v1.3.8.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.9.dll",
+          "size": 324328,
+          "sha256": "D54C7BE7BDD6100E48119861C9B85B40A3E53B5BD24D3CDCA955A5E9CEA4917F",
+          "url": "d54c7be7_Bannerlord.MBOptionScreen.v1.3.9.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.3.9.pdb",
+          "size": 237720,
+          "sha256": "A8454F31CB645604B0B7D0A85FFD7E726D755B39C2FF2EA1553B2546A097EE84",
+          "url": "a8454f31_Bannerlord.MBOptionScreen.v1.3.9.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.5.dll",
+          "size": 324328,
+          "sha256": "24FAEC00694090734A65EDBEC2AA33CE615C0D2782FF11D28436098D8A6BA8AE",
+          "url": "24faec00_Bannerlord.MBOptionScreen.v1.4.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.5.pdb",
+          "size": 237720,
+          "sha256": "43A279871DA3D41BBB6E4C13FBD11985FCA1F07F7AE06DB51CFA0B248960C105",
+          "url": "43a27987_Bannerlord.MBOptionScreen.v1.4.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.6.dll",
+          "size": 324328,
+          "sha256": "321E4C4093B521ACE86980274B6B22D925125351A300D047BDEB449FD154847F",
+          "url": "321e4c40_Bannerlord.MBOptionScreen.v1.4.6.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.6.pdb",
+          "size": 237720,
+          "sha256": "3D8BC574DEC480BA1673300F72C5A3B8EC8D2FD383CEBA39E2BFFB8B596031BF",
+          "url": "3d8bc574_Bannerlord.MBOptionScreen.v1.4.6.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.7.dll",
+          "size": 324328,
+          "sha256": "1C2DF9C32D235B1D80B90732FAC6DC930E328949D497264B2BD06B171EC798D7",
+          "url": "1c2df9c3_Bannerlord.MBOptionScreen.v1.4.7.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.7.pdb",
+          "size": 237720,
+          "sha256": "DCE2D67AF5F910B8123CFCEC1907AC1C3017AFA6A244266855AE6C8F5C1AB61F",
+          "url": "dce2d67a_Bannerlord.MBOptionScreen.v1.4.7.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.8.dll",
+          "size": 324328,
+          "sha256": "E4FF85B0A1595C742C9A2A525B9C4668693D0C32770ED896652F5E1667ABB8CA",
+          "url": "e4ff85b0_Bannerlord.MBOptionScreen.v1.4.8.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.4.8.pdb",
+          "size": 237720,
+          "sha256": "8F86B0E3D2CC34685FEAA639A497403E19D019388AC35FC654ED362A1270B0EF",
+          "url": "8f86b0e3_Bannerlord.MBOptionScreen.v1.4.8.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.5.3.dll",
+          "size": 324328,
+          "sha256": "74E5BEC64495F3E19F053CE3F87E632F5B2370D99B8069D2CFD5E5C606DA6C48",
+          "url": "74e5bec6_Bannerlord.MBOptionScreen.v1.5.3.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.5.3.pdb",
+          "size": 237720,
+          "sha256": "C724DE5DCC50799DE8EE0D3206A6C8F96A76355BA05250C6C7D1871577319BFE",
+          "url": "c724de5d_Bannerlord.MBOptionScreen.v1.5.3.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.5.4.dll",
+          "size": 324328,
+          "sha256": "35127425AF14C52687B0C68CF4C2B70F6A8313AB829BBB4088BF8E8D54188BD0",
+          "url": "35127425_Bannerlord.MBOptionScreen.v1.5.4.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.5.4.pdb",
+          "size": 237720,
+          "sha256": "DB54D5762F647A419F463A852667B9BC7CB4DAB60CE6B53721C020AB90B2093A",
+          "url": "db54d576_Bannerlord.MBOptionScreen.v1.5.4.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.5.5.dll",
+          "size": 324328,
+          "sha256": "FE4F5B9DF8F3E9530919F0F307646C4B9085D7B2E69A38152BC5A8E7BDBC37A3",
+          "url": "fe4f5b9d_Bannerlord.MBOptionScreen.v1.5.5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.MBOptionScreen.v1.5.5.pdb",
+          "size": 237720,
+          "sha256": "3E4E29D424904C529B020B9E0E6F8A6BFEE8FA9BC6AD6E1D9BC4ECB4B9B4029B",
+          "url": "3e4e29d4_Bannerlord.MBOptionScreen.v1.5.5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ModuleLoader.Bannerlord.MBOptionScreen.dll",
+          "size": 1265664,
+          "sha256": "A8FEC162853602402B34A942C690E5890716A6A080493A0DAAE174B4A185884F",
+          "url": "a8fec162_Bannerlord.ModuleLoader.Bannerlord.MBOptionScreen.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.ModuleLoader.Bannerlord.MBOptionScreen.pdb",
+          "size": 198708,
+          "sha256": "D169430B474FBEDB7FA6F66844420A93BC3086285FAF5B727C70AE539986D5AE",
+          "url": "d169430b_Bannerlord.ModuleLoader.Bannerlord.MBOptionScreen.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MCM.UI.Adapter.MCMv5.dll",
+          "size": 91880,
+          "sha256": "4D5E3DADEA7C0EC3AE85738F6A6B6B35D0A5ACB864DAAE1AE2DF08B1F873E923",
+          "url": "4d5e3dad_MCM.UI.Adapter.MCMv5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MCM.UI.Adapter.MCMv5.pdb",
+          "size": 110880,
+          "sha256": "20C83509073C384414625ACFE7BF35909F72FD8B6ABB8AAEF0346E78D0EF746A",
+          "url": "20c83509_MCM.UI.Adapter.MCMv5.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MCMv5.dll",
+          "size": 563432,
+          "sha256": "DE377B02F589D96C073D6C3592535A4823269499CF16BE09BB1BDC74BFD0009D",
+          "url": "de377b02_MCMv5.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/MCMv5.pdb",
+          "size": 421912,
+          "sha256": "905976BA2616C81E2CCD91A9552295C105276B97BD86213ACB0D8BF25D46C038",
+          "url": "905976ba_MCMv5.pdb"
+        },
+        {
+          "path": "EmAssetPackages/GauntletUI/GauntletUI.tpac",
+          "size": 58215,
+          "sha256": "CE79C2A2E27AADCE48F2A2B232D2111742276BE110276044336DF9382100E713",
+          "url": "ce79c2a2_GauntletUI.tpac"
+        },
+        {
+          "path": "GUI/Bannerlord.MBOptionScreenSpriteData.xml",
+          "size": 1502,
+          "sha256": "5EA211430241A47AFB28CBD5DF63DF219CB4BF7CEEBA963FDCE71CD2CCA7D575",
+          "url": "5ea21143_Bannerlord.MBOptionScreenSpriteData.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BR/language_data.xml",
+          "size": 428,
+          "sha256": "9D96603553B9BFA9CE5710C0D9B418804CBE9ED11D692EE7AAD593D01258ABE1",
+          "url": "9d966035_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/language_data.xml",
+          "size": 433,
+          "sha256": "CFADE40BDCC3E67BD3C8A9D66248273767384B6BF0DFAC47F865B0197DE8B7E6",
+          "url": "cfade40b_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/sta_strings.xml",
+          "size": 3764,
+          "sha256": "DE996C0476099E60F630B3962C6AD4EE46AD0493F07CD4CA7215F18C120E06E9",
+          "url": "de996c04_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYl/language_data.xml",
+          "size": 409,
+          "sha256": "7D58C374C65DA549367EDEE39924F598B304B4E475CF01CB3697E0B8BDF4C093",
+          "url": "7d58c374_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/language_data.xml",
+          "size": 440,
+          "sha256": "3AA860A1CAEA8ADA3A188133BD31C8E50F3030B458BC03305BEF6D8A95DB6B85",
+          "url": "3aa860a1_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/sta_strings.xml",
+          "size": 3941,
+          "sha256": "6CE211BD2F5EB5A65949AA2936BE69E54265EE36280A210185FFB913D5F4AC5B",
+          "url": "6ce211bd_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNt/language_data.xml",
+          "size": 429,
+          "sha256": "CF2BFE09A0E483A3A8EEB1396F98E9597CD98A91255596AEA843B1AF60415C7B",
+          "url": "cf2bfe09_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/language_data.xml",
+          "size": 434,
+          "sha256": "4A9D652BF600E70A292D33B5E4E165270F3EB4FA6D3B03E6D68C2EEFFBD89C67",
+          "url": "4a9d652b_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/sta_strings.xml",
+          "size": 4380,
+          "sha256": "68BA3E0ACC4A01AFFC78B342A9951A7444F1488713BDEEF8629202594B444F59",
+          "url": "68ba3e0a_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/language_data.xml",
+          "size": 580,
+          "sha256": "CE0221A07AA2E9E98031F04949B47E2D2AF392055D126779C640E6828985D491",
+          "url": "ce0221a0_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/sta_strings.xml",
+          "size": 4242,
+          "sha256": "C0AE561AC88FDC59802C6832B43B8C96724B6D60776CF703269B3C9EEBA7A8DB",
+          "url": "c0ae561a_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/language_data.xml",
+          "size": 428,
+          "sha256": "E4E9EF357298AF48EB18BC8E15FDE03DC3C2B9F6E813954D0ED1F052793ED776",
+          "url": "e4e9ef35_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/IT/language_data.xml",
+          "size": 414,
+          "sha256": "B3FF24B1915E67CFA493951B8F7C776559850FF74165005F7126690284857884",
+          "url": "b3ff24b1_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/language_data.xml",
+          "size": 422,
+          "sha256": "AE97C7C6A8A73B4C4B6E09CBFDA6B4E4709023AAE22FC40DEE164D0BFFF10D61",
+          "url": "ae97c7c6_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/sta_strings.xml",
+          "size": 4691,
+          "sha256": "928D5D6EFAE465FC5A3DC39427826B334044E4F412EF06781EA64E07248A5D9E",
+          "url": "928d5d6e_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/KO/language_data.xml",
+          "size": 416,
+          "sha256": "7938E18D8A0558C5A4EB94A57D97CE158A3689748F68386E8AC14B95F7678BEC",
+          "url": "7938e18d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/PL/language_data.xml",
+          "size": 404,
+          "sha256": "55513B7DD68F28D1EDA899AB491662D2826566BAF14C8C9F7BD55A18E6D43759",
+          "url": "55513b7d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/language_data.xml",
+          "size": 404,
+          "sha256": "781B787AC461E23326E4C148E3A5A6C4F1A8A50F863B6F5AED9F222E4711F40B",
+          "url": "781b787a_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/sta_strings.xml",
+          "size": 3124,
+          "sha256": "7AEE445E5F4FC64BAA52BBE37564280993BF10A69C0C175F89D248EBF774D6BA",
+          "url": "7aee445e_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/language_data.xml",
+          "size": 426,
+          "sha256": "3C08209B67FFAE7FA4CCE37460451EAC71D695ACD9773A8F6596D74A6AB57BE0",
+          "url": "3c08209b_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/sta_strings.xml",
+          "size": 5135,
+          "sha256": "4DF1AB3FD5733ECE7C373BE139C4ADF91C03E61AA746381F0CF51ACCB0A08AEA",
+          "url": "4df1ab3f_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/language_data.xml",
+          "size": 526,
+          "sha256": "986E48E60680B616C3D8F3C7FAADCB56DDDB5E55B94B8740A8D31F976F574E8D",
+          "url": "986e48e6_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/sta_strings.xml",
+          "size": 4325,
+          "sha256": "6CDBD1E0F6190612DD1F9142EB7D8F5D30B56F63A25BE1747D2E4F5855545C51",
+          "url": "6cdbd1e0_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/TR/language_data.xml",
+          "size": 411,
+          "sha256": "D67F024D3EE6C8ADAC25EEA73676CE771CDB0519B0DF013F2A50E1146116304D",
+          "url": "d67f024d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/language_data.xml",
+          "size": 432,
+          "sha256": "9657A83C8BF20F9886E714FD9C9FE8FDD780803A675DE6A364A4A746335E730B",
+          "url": "9657a83c_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/sta_strings.xml",
+          "size": 3753,
+          "sha256": "502710F5359D208454F21530BE523271FEAB6D9349E89229DD25BCE31F9D3C4E",
+          "url": "502710f5_sta_strings.xml"
+        },
+        {
+          "path": "SubModule.xml",
+          "size": 3287,
+          "sha256": "678284B932E2F08F5642001A706E60A79A21199B4C9CBE4FAA64CA0BB06E1E97",
+          "url": "678284b9_SubModule.xml"
+        }
+      ],
+      "sources": [
+        {
+          "type": "steam",
+          "workshopId": "2859238197",
+          "verified": true,
+          "timeUpdated": 1793787233
+        }
+      ]
+    },
+    {
+      "id": "Bannerlord.UIExtenderEx",
+      "folder": "Bannerlord.UIExtenderEx",
+      "name": "UIExtenderEx",
+      "version": "v3.0.3",
+      "files": [
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.CodeGenerator.dll",
+          "size": 199168,
+          "sha256": "BE71473096AF4B67B755F1055A084FC6880D7901D10AC977759AC7DA78078A62",
+          "url": "be714730_Bannerlord.UIExtenderEx.CodeGenerator.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.CodeGenerator.pdb",
+          "size": 80300,
+          "sha256": "8B0C1E7D139071BDCEFA3F51586A4DC76A80AFE99727DC82A08C1B31B3DDBF54",
+          "url": "8b0c1e7d_Bannerlord.UIExtenderEx.CodeGenerator.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.CompiledPrefabs.dll",
+          "size": 307712,
+          "sha256": "73EF9D64D64F6167B9123A5AEFA29A84AD185C9E95040BD8715112EA27FF34E9",
+          "url": "73ef9d64_Bannerlord.UIExtenderEx.CompiledPrefabs.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.CompiledPrefabs.pdb",
+          "size": 211568,
+          "sha256": "9F04C05F9F311E34B47ED74CBD2F215032E8753FF45F8F6338C9793141C53F1D",
+          "url": "9f04c05f_Bannerlord.UIExtenderEx.CompiledPrefabs.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.Compiler.dll",
+          "size": 12069888,
+          "sha256": "69872889C9071BB003A1A08EB3AD217ACC7F88222D4B4855525D192260113701",
+          "url": "69872889_Bannerlord.UIExtenderEx.Compiler.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.Compiler.pdb",
+          "size": 287236,
+          "sha256": "88DC603C59ECAFB697A65AB94ED15EC0D143A0CC3DEBE6F27DB708AAD2CE5535",
+          "url": "88dc603c_Bannerlord.UIExtenderEx.Compiler.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.dll",
+          "size": 331776,
+          "sha256": "EDDDF83C0AA397822773EDB4EA7ADA65CCFF36356248767DDC0EF741BB37C368",
+          "url": "edddf83c_Bannerlord.UIExtenderEx.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.GamePrefabs.dll",
+          "size": 75264,
+          "sha256": "A25F6B5C1A9AD465D0CFE136579A396E9C19D4B758263D8BDB6139E9C48BC822",
+          "url": "a25f6b5c_Bannerlord.UIExtenderEx.GamePrefabs.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.GamePrefabs.pdb",
+          "size": 107084,
+          "sha256": "9BACD1153E9638D0D58D3CFE4C6B451F7105754C896A1FF849BDA5D57B6EA40C",
+          "url": "9bacd115_Bannerlord.UIExtenderEx.GamePrefabs.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.pdb",
+          "size": 242320,
+          "sha256": "4702AAC7742547B4B3F797A0325EA27552D5C968FF45E7AC20D1DE9D466AE124",
+          "url": "4702aac7_Bannerlord.UIExtenderEx.pdb"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.XmlPrefabs.dll",
+          "size": 62976,
+          "sha256": "2B6012FBF9C495A345845E2A3B6493522ACAD4D55A6A6029217A8F52EE819267",
+          "url": "2b6012fb_Bannerlord.UIExtenderEx.XmlPrefabs.dll"
+        },
+        {
+          "path": "bin/Gaming.Desktop.x64_Shipping_Client/Bannerlord.UIExtenderEx.XmlPrefabs.pdb",
+          "size": 104768,
+          "sha256": "932703E2122438A50191C0F44948C6DC166BF6F3FDDAA6D846FC5AC4F66148F4",
+          "url": "932703e2_Bannerlord.UIExtenderEx.XmlPrefabs.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.CodeGenerator.dll",
+          "size": 199168,
+          "sha256": "BE71473096AF4B67B755F1055A084FC6880D7901D10AC977759AC7DA78078A62",
+          "url": "be714730_Bannerlord.UIExtenderEx.CodeGenerator.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.CodeGenerator.pdb",
+          "size": 80300,
+          "sha256": "8B0C1E7D139071BDCEFA3F51586A4DC76A80AFE99727DC82A08C1B31B3DDBF54",
+          "url": "8b0c1e7d_Bannerlord.UIExtenderEx.CodeGenerator.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.CompiledPrefabs.dll",
+          "size": 306176,
+          "sha256": "32FB884504C0B715E0A8924CD8A927FF764A7F258D04B80E6CD9FF87D7B8FD9F",
+          "url": "32fb8845_Bannerlord.UIExtenderEx.CompiledPrefabs.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.CompiledPrefabs.pdb",
+          "size": 222672,
+          "sha256": "E1F29C543B3F3C6B6F0BFDD8782BD7E87177CFA75D756E1458A24BD508DBC21A",
+          "url": "e1f29c54_Bannerlord.UIExtenderEx.CompiledPrefabs.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.Compiler.dll",
+          "size": 12255232,
+          "sha256": "B1F2E30C34D46AC0E908AF1D7660356FF07037A5D87C7670F68FAF7EB54D1D5C",
+          "url": "b1f2e30c_Bannerlord.UIExtenderEx.Compiler.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.Compiler.pdb",
+          "size": 310036,
+          "sha256": "0ABAAC22F84C5818686D95E9AAD247D9B10ADD130EF2A6FB16FEE20ADF500705",
+          "url": "0abaac22_Bannerlord.UIExtenderEx.Compiler.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.dll",
+          "size": 331776,
+          "sha256": "EDDDF83C0AA397822773EDB4EA7ADA65CCFF36356248767DDC0EF741BB37C368",
+          "url": "edddf83c_Bannerlord.UIExtenderEx.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.GamePrefabs.dll",
+          "size": 75264,
+          "sha256": "A25F6B5C1A9AD465D0CFE136579A396E9C19D4B758263D8BDB6139E9C48BC822",
+          "url": "a25f6b5c_Bannerlord.UIExtenderEx.GamePrefabs.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.GamePrefabs.pdb",
+          "size": 107084,
+          "sha256": "9BACD1153E9638D0D58D3CFE4C6B451F7105754C896A1FF849BDA5D57B6EA40C",
+          "url": "9bacd115_Bannerlord.UIExtenderEx.GamePrefabs.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.pdb",
+          "size": 242320,
+          "sha256": "4702AAC7742547B4B3F797A0325EA27552D5C968FF45E7AC20D1DE9D466AE124",
+          "url": "4702aac7_Bannerlord.UIExtenderEx.pdb"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.XmlPrefabs.dll",
+          "size": 62976,
+          "sha256": "2B6012FBF9C495A345845E2A3B6493522ACAD4D55A6A6029217A8F52EE819267",
+          "url": "2b6012fb_Bannerlord.UIExtenderEx.XmlPrefabs.dll"
+        },
+        {
+          "path": "bin/Win64_Shipping_Client/Bannerlord.UIExtenderEx.XmlPrefabs.pdb",
+          "size": 104768,
+          "sha256": "932703E2122438A50191C0F44948C6DC166BF6F3FDDAA6D846FC5AC4F66148F4",
+          "url": "932703e2_Bannerlord.UIExtenderEx.XmlPrefabs.pdb"
+        },
+        {
+          "path": "ModuleData/Languages/BR/language_data.xml",
+          "size": 423,
+          "sha256": "AB96347B01097FE2FEDB75978954FCFC1102EAC75B2D5CC487E903BDC91BEA72",
+          "url": "ab96347b_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/language_data.xml",
+          "size": 427,
+          "sha256": "B4D0F00AFF05B2B3DDD7896D8BFF9400F51867C2BD4369C6A0A3FA0C45E4245D",
+          "url": "b4d0f00a_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYc/sta_strings.xml",
+          "size": 1335,
+          "sha256": "83EE4DDED5DEDBFC5609C5CD4823EF07502C3E0652675D15BD7B8A24C9E70C0C",
+          "url": "83ee4dde_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/BYl/language_data.xml",
+          "size": 404,
+          "sha256": "56F3262E8C9CC5D3B390FACE0CE33BAF316EC91A849A82DF2BE131EEAC902FE1",
+          "url": "56f3262e_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/language_data.xml",
+          "size": 435,
+          "sha256": "77CCE9B4A5BEC0F392703112B85EFC62226B007B187DE5F26E236A5DA6ED63DC",
+          "url": "77cce9b4_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNs/sta_strings.xml",
+          "size": 1138,
+          "sha256": "40768947B7FB91219AF730E07F778AC681BEEB1B8EA614EDAE948F90155230BB",
+          "url": "40768947_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/CNt/language_data.xml",
+          "size": 424,
+          "sha256": "04D2FF445FF1E840BC7CD5A0DBE8D720107B6A7C472B233D31F66934FC3A2923",
+          "url": "04d2ff44_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/language_data.xml",
+          "size": 429,
+          "sha256": "6230B55E99D81CEFAB7813EED815EFC73CB2939CC349BF5B892F91CB640C2465",
+          "url": "6230b55e_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/DE/sta_strings.xml",
+          "size": 1236,
+          "sha256": "C2A410991913D5BEAFDD029EA7F433ED19059915A5A7677CFEA98220B42E43C0",
+          "url": "c2a41099_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/language_data.xml",
+          "size": 570,
+          "sha256": "55FE13819E451F5454666C3B3DFD55CB29304CC0CEEF6F2B618DC9BC1F918510",
+          "url": "55fe1381_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/EN/sta_strings.xml",
+          "size": 2185,
+          "sha256": "6381D4D1E6C7063ED14727F00AF36F4054D661E51459AFA3B249A3AB20D8FCF7",
+          "url": "6381d4d1_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/language_data.xml",
+          "size": 423,
+          "sha256": "89A3BB884E2D4A1FE9139F9E146AFF1ABECBB949C29DE4F2D3C59A51ADD6BEC3",
+          "url": "89a3bb88_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/FR/sta_strings.xml",
+          "size": 1254,
+          "sha256": "D1818A8D8DD351951C23AAD3E5E9867E63B89B74198C1481AE604EA41BAC2D14",
+          "url": "d1818a8d_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/IT/language_data.xml",
+          "size": 409,
+          "sha256": "70C5F48AD12810F7DDC74EA3C6BCD0BF53CD22D1B471BAE3D4E87356F5EC6616",
+          "url": "70c5f48a_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/language_data.xml",
+          "size": 417,
+          "sha256": "D76F010D2C0FBEC84943F6AAA7413A0DAB4463A184CB8132C34EB5540EB6F822",
+          "url": "d76f010d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/JP/sta_strings.xml",
+          "size": 1370,
+          "sha256": "C825269AD2159EE8242BDE96595F4358FF0AD29E9E7CFDB30C44FD683D525306",
+          "url": "c825269a_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/KO/language_data.xml",
+          "size": 411,
+          "sha256": "5D6F86F069F649E45EF0A21F8702796876886057B9B2498C1A30EAF2F44BC2D7",
+          "url": "5d6f86f0_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/PL/language_data.xml",
+          "size": 399,
+          "sha256": "702D129CADC9B406F805FD896A7729446C300071E736AEDA43556DB1C06468CF",
+          "url": "702d129c_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/language_data.xml",
+          "size": 399,
+          "sha256": "6C4E0C8D723E4177D7F64587CB5EBB9EBB697546E06A4BEF6B886E84ECCFA43E",
+          "url": "6c4e0c8d_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RO/sta_strings.xml",
+          "size": 1218,
+          "sha256": "ABF2C7B655D4D60D477DBFC2E1E49C4319909F7A01F2905ECAFA521DED82F87E",
+          "url": "abf2c7b6_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/language_data.xml",
+          "size": 421,
+          "sha256": "A3AF83EDA4D8533ADF8AB2AC4EADF3D35B0083D6FC2509A2CF7C86EA4164ACF9",
+          "url": "a3af83ed_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/RU/sta_strings.xml",
+          "size": 1353,
+          "sha256": "3936233A2FDF7C67A1A0F1E4AD4D41CE109A3A0EFD6EBF8EABEB92C4CF490BCD",
+          "url": "3936233a_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/language_data.xml",
+          "size": 521,
+          "sha256": "400C353976EA359BEA99F6874582EB45AB0AAE4BFD4A7FCF7A7993F96F58C984",
+          "url": "400c3539_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/SP/sta_strings.xml",
+          "size": 1232,
+          "sha256": "19D48751B9D5B26F8C9EFBC7777B67358801042D5FAAA95EC068F0C995D3DBC6",
+          "url": "19d48751_sta_strings.xml"
+        },
+        {
+          "path": "ModuleData/Languages/TR/language_data.xml",
+          "size": 406,
+          "sha256": "0B5FF1277680AE904BB98E1BF9657A63A15AB3C901210586083F7AEAA9B8D602",
+          "url": "0b5ff127_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/language_data.xml",
+          "size": 427,
+          "sha256": "93844B9F72A538587122E886B5A8A3DDDF1C6F04C24E8A10D5CA88363CA4B732",
+          "url": "93844b9f_language_data.xml"
+        },
+        {
+          "path": "ModuleData/Languages/UA/sta_strings.xml",
+          "size": 1485,
+          "sha256": "97F214C65F12F743643B8E15EA4F97BE22692659AD8F8261DF36A2F1C2DFAF2E",
+          "url": "97f214c6_sta_strings.xml"
+        },
+        {
+          "path": "SubModule.xml",
+          "size": 4518,
+          "sha256": "87CBB24849F321E1F0E1864FD4B35FA3795CE2DC9C34EF2A6D1122E75C068CB4",
+          "url": "87cbb248_SubModule.xml"
+        }
+      ],
+      "sources": [
+        {
+          "type": "steam",
+          "workshopId": "2859222409",
+          "verified": true,
+          "timeUpdated": 1791404718
         }
       ]
     }

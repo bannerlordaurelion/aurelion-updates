@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Module>
+  <Name value="Advanced Battle Formations - Battalion Command v1.0.5" />
+  <Id value="AdvancedBattleFormations" />
+  <Version value="v1.0.28" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <Official value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="Bannerlord.MBOptionScreen" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="Advanced Battle Formations" />
+      <DLLName value="AdvancedBattleFormations.dll" />
+      <SubModuleClassType value="AdvancedBattleFormations.BCSubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls />
+</Module>
