@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "F23F81380689A4BDB9A651B853D97059166AB1B9D39E814AF9C40F1D73930D08",
-          "url": "f23f8138_build.json"
+          "sha256": "7E779AB01D17DC71EE81DAF87C9104D80EB39B204F45E3B089CDCC905CDCF327",
+          "url": "7e779ab0_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 4652195,
-          "sha256": "7EBFAF05EBF75DEE907ADC55EF511D8E65164AE83ACDC133AE17B5854C810B0C",
-          "url": "7ebfaf05_studio-project.json"
+          "size": 4655867,
+          "sha256": "50CBE6288B9C3346160F6106B8A51657F3712DB5FEE0260309EABCDEFA1248D1",
+          "url": "50cbe628_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 3531264,
-          "sha256": "E73A615F75D2CBAB8C47D742957236F2D298E365B1A0F2399715CAB4A04A500B",
-          "url": "e73a615f_Aurelion.Core.dll"
+          "size": 3532288,
+          "sha256": "63910D5693AE7653687A7A91ADECA688EE40C446163D292A0A0DAEA2650FB7B7",
+          "url": "63910d56_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -777,9 +777,9 @@
         },
         {
           "path": "GUI/Prefabs/AurelionRealm.xml",
-          "size": 174795,
-          "sha256": "1DA31649CB101638342FF2302D53BB9BEDB36EC6CEA1189458A68F3D67B1A210",
-          "url": "1da31649_AurelionRealm.xml"
+          "size": 174825,
+          "sha256": "895505104D3EF1506C3DD4AEC5E52E622B52CBA79CE7640EDB76B37D76CB3B1E",
+          "url": "89550510_AurelionRealm.xml"
         },
         {
           "path": "GUI/Prefabs/AurelionShadow.xml",
