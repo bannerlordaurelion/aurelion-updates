@@ -1,0 +1,16 @@
+{
+  "maintenance": {
+    "enabled": false,
+    "message": "",
+    "messageAr": ""
+  },
+  "steamMods": [
+    {
+      "workshopId": "3814998977",
+      "id": "ShyizerArabic",
+      "name": "Shyizer Arabic",
+      "version": "v1.3.12",
+      "timeUpdated": 1798119920
+    }
+  ]
+}
