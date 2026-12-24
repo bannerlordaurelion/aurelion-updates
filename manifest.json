@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "CFCDA1BA10D1F602F44E435693FDC5C619F4ACC7F06B6A59555DCEDD19F8C031",
-          "url": "cfcda1ba_build.json"
+          "sha256": "F4DD5796EFA4F8735376DC01F03648D4A88A1B715724DF2A410047A97F4FF8ED",
+          "url": "f4dd5796_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 4662539,
-          "sha256": "261FB193B35BFCB8B78A119E8CA012FF2DEC40ABB2C9BF2344CAD8ADA8B76958",
-          "url": "261fb193_studio-project.json"
+          "size": 5005878,
+          "sha256": "59C967CE052AEBAB6D950F29DA8CACCCFAB032DCCA1AE28B5765C73323AFD46F",
+          "url": "59c967ce_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 3536384,
-          "sha256": "F5A46D1DA67F24A213D32E41888001CA1966B964332D9BCF074B5F5BA1E0BC3A",
-          "url": "f5a46d1d_Aurelion.Core.dll"
+          "size": 3813888,
+          "sha256": "D872DFA465E04CE7EC3B0BFE6A37CED22402B57A339E0C70C1C31D903FD9C849",
+          "url": "d872dfa4_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -792,6 +792,18 @@
           "size": 9661,
           "sha256": "D05E722E1E4467993FF95BB966CDC0076793D5EDC8884FF23461191C0A5C9747",
           "url": "d05e722e_AurelionEventsEn.xml"
+        },
+        {
+          "path": "GUI/Prefabs/AurelionParley.xml",
+          "size": 43970,
+          "sha256": "8918C72E06B64B698B50516EA86375A779D6D57BC1EE2BC7F2D8673337F77929",
+          "url": "8918c72e_AurelionParley.xml"
+        },
+        {
+          "path": "GUI/Prefabs/AurelionParleyEn.xml",
+          "size": 45116,
+          "sha256": "F36777E20CCEA7D7C82B6B67FD9A5B1047E70C9F33D3FA4924BD42E47678E236",
+          "url": "f36777e2_AurelionParleyEn.xml"
         },
         {
           "path": "GUI/Prefabs/AurelionRealm.xml",
