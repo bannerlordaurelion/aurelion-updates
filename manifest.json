@@ -1201,44 +1201,6 @@
           "type": "github"
         }
       ]
-    },
-    {
-      "id": "AurelionSlaves",
-      "folder": "AurelionSlaves",
-      "name": "Aurelion Slaves",
-      "version": "v1.0.0",
-      "files": [
-        {
-          "path": "ModuleData/SlavesChildren.xml",
-          "size": 25524,
-          "sha256": "FD4A21340BE57742C8B4D1FDACF74FE5754BE24020AD0A48AFE9C45D4354E01C",
-          "url": "fd4a2134_SlavesChildren.xml"
-        },
-        {
-          "path": "ModuleData/SlavesFallback.xml",
-          "size": 9770,
-          "sha256": "1D8EB7E36FFCDC28CD41A7C40645E13E312AEF1F62C7B8289946B3D12CB6F5B5",
-          "url": "1d8eb7e3_SlavesFallback.xml"
-        },
-        {
-          "path": "ModuleData/SlavesVan.xml",
-          "size": 4609,
-          "sha256": "C4C0FF16E668EB2443C60E61609026E3DF1C8F6AAA815EE61009AAEF87E04CCE",
-          "url": "c4c0ff16_SlavesVan.xml"
-        },
-        {
-          "path": "ModuleData/SlavesWomen.xml",
-          "size": 17791,
-          "sha256": "B3026F5E250C6A4B321B8C2273DBFC40F70AA866CC81EAFA7313AB06C782F9C7",
-          "url": "b3026f5e_SlavesWomen.xml"
-        },
-        {
-          "path": "SubModule.xml",
-          "size": 1478,
-          "sha256": "F9C85C6608FEEDFD8A1239C9FB7E1C82BB53D525676875D744772D32243D78FC",
-          "url": "f9c85c66_SubModule.xml"
-        }
-      ]
     }
   ],
   "news": [
