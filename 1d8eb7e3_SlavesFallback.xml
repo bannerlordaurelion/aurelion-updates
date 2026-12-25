@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+
+  <!-- Slave System Plus - cultureless fallback slaves (men/women/children, 3 tiers each). Used only when the mod does not know a culture (e.g. kingdoms added by other mods). -->
+  <NPCCharacter id="ssp_slave_fallback_men"
+                default_group="Infantry"
+                level="1"
+                name="{=ssp_slave_fallback_men_name}Slave"
+                culture="Culture.neutral_culture"
+                occupation="Soldier">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.ssp_slave_fallback_men_t2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_men_t2"
+                default_group="Infantry"
+                level="5"
+                name="{=ssp_slave_fallback_men_t2_name}Skilled Slave"
+                culture="Culture.neutral_culture"
+                occupation="Soldier">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.ssp_slave_fallback_men_t3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_men_t3"
+                default_group="Infantry"
+                level="10"
+                name="{=ssp_slave_fallback_men_t3_name}Veteran Slave"
+                culture="Culture.neutral_culture"
+                occupation="Soldier">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_women"
+                default_group="Infantry"
+                level="1"
+                name="{=ssp_slave_fallback_women_name}Slave Woman"
+                culture="Culture.neutral_culture"
+                is_female="true"
+                occupation="Soldier">
+    <face>
+      <face_key_template value="BodyProperty.townswoman_empire" />
+      <hair_tags>
+        <hair_tag name="empire" />
+      </hair_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.ssp_slave_fallback_women_t2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_women_t2"
+                default_group="Infantry"
+                level="5"
+                name="{=ssp_slave_fallback_women_t2_name}Skilled Slave Woman"
+                culture="Culture.neutral_culture"
+                is_female="true"
+                occupation="Soldier">
+    <face>
+      <face_key_template value="BodyProperty.townswoman_empire" />
+      <hair_tags>
+        <hair_tag name="empire" />
+      </hair_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.ssp_slave_fallback_women_t3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_women_t3"
+                default_group="Infantry"
+                level="10"
+                name="{=ssp_slave_fallback_women_t3_name}Veteran Slave Woman"
+                culture="Culture.neutral_culture"
+                is_female="true"
+                occupation="Soldier">
+    <face>
+      <face_key_template value="BodyProperty.townswoman_empire" />
+      <hair_tags>
+        <hair_tag name="empire" />
+      </hair_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_children"
+                default_group="Infantry"
+                level="1"
+                name="{=ssp_slave_fallback_children_name}Slave Child"
+                culture="Culture.neutral_culture"
+                occupation="Soldier"
+                age="10">
+    <face>
+      <BodyProperties version="4" age="8.5" weight="0.45" build="0.45" key="000500000000100F79B3595A684A88BBA35E866295A0967774414A498C8336860089760308A7B7A5000000000000000000000000000000000000000004B0C2003" />
+      <BodyPropertiesMax version="4" age="12" weight="0.55" build="0.55" key="00000C04C00010437C926B628456A5677577866254C69643C4B647398C95A0370047960304A7497300000000000000000000000000000000000000003A847002" />
+      <hair_tags>
+        <hair_tag name="empire" />
+      </hair_tags>
+      <beard_tags>
+        <beard_tag name="empire" />
+      </beard_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.ssp_slave_fallback_children_t2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_children_t2"
+                default_group="Infantry"
+                level="4"
+                name="{=ssp_slave_fallback_children_t2_name}Skilled Slave Child"
+                culture="Culture.neutral_culture"
+                occupation="Soldier"
+                age="10">
+    <face>
+      <BodyProperties version="4" age="8.5" weight="0.45" build="0.45" key="00000C0B800020467CA76B498AF7A5AC7577866254C69643C4B647398C95A03700A796030AA7497300000000000000000000000000000000000000003B647002" />
+      <BodyPropertiesMax version="4" age="12" weight="0.55" build="0.55" key="00020C08C00030427C7664876753888A7577866254C69643C4B647398C95A0370077760307A7497300000000000000000000000000000000000000003AF47002" />
+      <hair_tags>
+        <hair_tag name="empire" />
+      </hair_tags>
+      <beard_tags>
+        <beard_tag name="empire" />
+      </beard_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.ssp_slave_fallback_children_t3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="ssp_slave_fallback_children_t3"
+                default_group="Infantry"
+                level="8"
+                name="{=ssp_slave_fallback_children_t3_name}Veteran Slave Child"
+                culture="Culture.neutral_culture"
+                occupation="Soldier"
+                age="10">
+    <face>
+      <BodyProperties version="4" age="8.5" weight="0.45" build="0.45" key="00000C0D000030017CA76B498AF7A5AC7577866254C69643C4B647398C95A03700A796030AA7497300000000000000000000000000000000000000003B644003" />
+      <BodyPropertiesMax version="4" age="12" weight="0.55" build="0.55" key="0000000000001005797A2785686678B9A35E866295A0967774414A498C8336860047760304A7B7A500000000000000000000000000000000000000003C942003" />
+      <hair_tags>
+        <hair_tag name="empire" />
+      </hair_tags>
+      <beard_tags>
+        <beard_tag name="empire" />
+      </beard_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <Equipments>
+      <EquipmentRoster civilian="false">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+
+</NPCCharacters>

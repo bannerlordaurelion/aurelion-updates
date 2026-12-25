@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aurelion: slave troops (data only, no code) from "Slave System Plus" (SLave-main). The slave system itself runs in
+     Aurelion.Core (server + players' games). Must be the same on the server and every player. 22/12/2026 r59. -->
+<Module>
+  <Name value="Aurelion Slaves" />
+  <Id value="AurelionSlaves" />
+  <Version value="v1.0.0" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <Official value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+  </DependedModules>
+  <SubModules />
+  <Xmls>
+    <XmlNode><XmlName id="NPCCharacters" path="SlavesVan" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /></IncludedGameTypes></XmlNode>
+    <XmlNode><XmlName id="NPCCharacters" path="SlavesWomen" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /></IncludedGameTypes></XmlNode>
+    <XmlNode><XmlName id="NPCCharacters" path="SlavesChildren" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /></IncludedGameTypes></XmlNode>
+    <XmlNode><XmlName id="NPCCharacters" path="SlavesFallback" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /></IncludedGameTypes></XmlNode>
+  </Xmls>
+</Module>
