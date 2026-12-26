@@ -1,0 +1,136 @@
+﻿<Brushes>
+  <Brush Name="Aur.Slot.Card">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_slot\card_9" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Sprite="aur_slot\card_9" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Sprite="aur_slot\card_h_9" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Sprite="aur_slot\card_h_9" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Glow">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_slot\clear" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Sprite="aur_slot\clear" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Sprite="aur_slot\glow_9" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Sprite="aur_slot\glow_9" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Hit">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_slot\clear" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Sprite="aur_slot\clear" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Kicker" Font="Aurelion-SemiBold" FontSize="14" FontColor="#88A3C4E6" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="14" FontColor="#88A3C4E6" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Title" Font="Aurelion-Bold" FontSize="48" FontColor="#ECE7D6FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="48" FontColor="#ECE7D6FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Sub" Font="Aurelion-SemiBold" FontSize="18" FontColor="#9A9499FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="18" FontColor="#9A9499FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Badge" Font="Aurelion-Bold" FontSize="13" FontColor="#88A3C4FF" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="13" FontColor="#88A3C4FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.BadgeR" Font="Aurelion-Bold" FontSize="13" FontColor="#B47678FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="13" FontColor="#B47678FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Name" Font="Aurelion-Bold" FontSize="36" FontColor="#ECE7D6FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="36" FontColor="#ECE7D6FF" />
+      <Style Name="Hovered" Font="Aurelion-Bold" FontSize="36" FontColor="#ECE7D6FF" />
+      <Style Name="Pressed" Font="Aurelion-Bold" FontSize="36" FontColor="#ECE7D6FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Line" Font="Aurelion-SemiBold" FontSize="16" FontColor="#9A9499FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="16" FontColor="#9A9499FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.StatV" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6F2" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6F2" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.StatG" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.StatL" Font="Aurelion-SemiBold" FontSize="12" FontColor="#9A9499FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="12" FontColor="#9A9499FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.EmptyTitle" Font="Aurelion-Bold" FontSize="32" FontColor="#ECE7D6FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="32" FontColor="#ECE7D6FF" />
+      <Style Name="Hovered" Font="Aurelion-Bold" FontSize="32" FontColor="#ECE7D6FF" />
+      <Style Name="Pressed" Font="Aurelion-Bold" FontSize="32" FontColor="#ECE7D6FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.EmptySub" Font="Aurelion-SemiBold" FontSize="15" FontColor="#9A9499FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="15" FontColor="#9A9499FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Cta" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6FF" />
+      <Style Name="Hovered" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6FF" />
+      <Style Name="Pressed" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D6FF" />
+      <Style Name="Disabled" Font="Aurelion-Bold" FontSize="18" FontColor="#ECE7D666" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Warn" Font="Aurelion-SemiBold" FontSize="14" FontColor="#B47678FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="14" FontColor="#B47678FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Foot" Font="Aurelion-SemiBold" FontSize="14" FontColor="#ECE7D673" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="14" FontColor="#ECE7D673" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Live" Font="Aurelion-SemiBold" FontSize="15" FontColor="#ECE7D6CC" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="15" FontColor="#ECE7D6CC" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.Slot.Loading" Font="Aurelion-SemiBold" FontSize="18" FontColor="#9A9499FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="18" FontColor="#9A9499FF" />
+    </Styles>
+  </Brush>
+</Brushes>
