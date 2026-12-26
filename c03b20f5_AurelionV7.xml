@@ -1,0 +1,318 @@
+<Brushes>
+  <Brush Name="Aur.V7.H1" Font="Aurelion-Bold" FontSize="46" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="46" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.H2" Font="Aurelion-Bold" FontSize="30" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="30" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.H3" Font="Aurelion-Bold" FontSize="23" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="23" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Row" Font="Aurelion-Bold" FontSize="19" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="19" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Val" Font="Aurelion-Bold" FontSize="26" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="26" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.ValC" Font="Aurelion-Bold" FontSize="30" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="30" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.ValL" Font="Aurelion-Bold" FontSize="19" FontColor="#F7F2E0FF" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="19" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Num" Font="Aurelion-Bold" FontSize="20" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="20" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Body" Font="Aurelion-Regular" FontSize="18" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Regular" FontSize="18" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Say" Font="Aurelion-Regular" FontSize="21" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Regular" FontSize="21" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Cap" Font="Aurelion-Regular" FontSize="15" FontColor="#B8B4A8FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Regular" FontSize="15" FontColor="#B8B4A8FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.CapC" Font="Aurelion-Regular" FontSize="15" FontColor="#B8B4A8FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Regular" FontSize="15" FontColor="#B8B4A8FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.CapL" Font="Aurelion-Regular" FontSize="15" FontColor="#B8B4A8FF" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Regular" FontSize="15" FontColor="#B8B4A8FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.StatC" Font="Aurelion-Regular" FontSize="17" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Regular" FontSize="17" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Kick" Font="Aurelion-SemiBold" FontSize="15" FontColor="#80AEE8FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="15" FontColor="#80AEE8FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Nav" Font="Aurelion-SemiBold" FontSize="18" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="18" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Btn" Font="Aurelion-Bold" FontSize="18" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="18" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Btn2" Font="Aurelion-SemiBold" FontSize="17" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="17" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Tab" Font="Aurelion-SemiBold" FontSize="18" FontColor="#A6A296FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="18" FontColor="#A6A296FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.TabOn" Font="Aurelion-Bold" FontSize="18" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="18" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Badge" Font="Aurelion-Bold" FontSize="14" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="14" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Step" Font="Aurelion-Bold" FontSize="24" FontColor="#80AEE8FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="24" FontColor="#80AEE8FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Good" Font="Aurelion-SemiBold" FontSize="17" FontColor="#80AEE8FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="17" FontColor="#80AEE8FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Bad" Font="Aurelion-SemiBold" FontSize="17" FontColor="#F07A8CFF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="17" FontColor="#F07A8CFF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Opt" Font="Aurelion-SemiBold" FontSize="19" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="19" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Toast" Font="Aurelion-SemiBold" FontSize="18" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-SemiBold" FontSize="18" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.H2C" Font="Aurelion-Bold" FontSize="28" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="28" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.BodyC" Font="Aurelion-Regular" FontSize="20" FontColor="#F7F2E0E6" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Regular" FontSize="20" FontColor="#F7F2E0E6" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Input" Font="Aurelion-Bold" FontSize="21" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="21" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Key" Font="Aurelion-Bold" FontSize="14" FontColor="#F7F2E0FF" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="14" FontColor="#F7F2E0FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.BPr">
+    <Layers><BrushLayer Name="Default" Sprite="aur_v7\pr_9" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\pr_9" AlphaFactor="1" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\pr_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\pr_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\pr_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\pr_d_9" AlphaFactor="1" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.B2">
+    <Layers><BrushLayer Name="Default" Sprite="aur_v7\b2_9" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\b2_9" AlphaFactor="1" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\b2_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\b2_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\b2_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\b2_9" AlphaFactor="1" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.BOpt">
+    <Layers><BrushLayer Name="Default" Sprite="aur_v7\opt_9" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\opt_9" AlphaFactor="1" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\pr_9" AlphaFactor="1" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\pr_9" AlphaFactor="1" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\pr_9" AlphaFactor="1" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\opt_9" AlphaFactor="1" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.BNav">
+    <Layers><BrushLayer Name="Default" Sprite="aur_v7\nav_9" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\nav_9" AlphaFactor="1" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\nav_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\nav_on_9" AlphaFactor="1" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\nav_on_9" AlphaFactor="1" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\nav_9" AlphaFactor="1" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.BTab">
+    <Layers><BrushLayer Name="Default" Sprite="aur_v7\tab_h_9" AlphaFactor="0" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\tab_h_9" AlphaFactor="0" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\tab_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\tab_on_9" AlphaFactor="1" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\tab_on_9" AlphaFactor="1" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\tab_h_9" AlphaFactor="0" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.BRow">
+    <Layers><BrushLayer Name="Default" Sprite="aur_v7\card_9" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\card_9" AlphaFactor="1" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\card_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\card_on_9" AlphaFactor="1" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\card_on_9" AlphaFactor="1" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\card_9" AlphaFactor="1" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.BWar">
+    <Layers><BrushLayer Name="Default" Sprite="aur_v7\card_war_9" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\card_war_9" AlphaFactor="1" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\card_war_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\card_war_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\card_war_h_9" AlphaFactor="1" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\card_war_9" AlphaFactor="1" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudText" Font="Aurelion-Bold" FontSize="15" FontColor="#F7F2E0FF" TextHorizontalAlignment="Right" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" Font="Aurelion-Bold" FontSize="15" FontColor="#F7F2E0FF" TextOutlineColor="#000000FF" TextOutlineAmount="0.18" TextGlowColor="#000000FF" TextGlowRadius="0.2" TextBlur="0" TextShadowOffset="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudLifeIcon">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_hero" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudLifeFrame">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_frame" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudLifeCanvas">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_canvas" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudHorseIcon">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_mount" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudHorseFrame">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_hframe" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudHorseCanvas">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_hcanvas" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudShieldIcon">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_shield" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudShieldFrame">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_sframe" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.HudShieldCanvas">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="aur_v7\hud_scanvas" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Aur.V7.Sq" TransitionDuration="0.12"><Layers><BrushLayer Name="Default" Sprite="aur_v7\info_9" /></Layers><Styles><Style Name="Default"><BrushLayer Name="Default" Sprite="aur_v7\info_9" /></Style><Style Name="Hovered"><BrushLayer Name="Default" Sprite="aur_v7\card_h_9" /></Style><Style Name="Pressed"><BrushLayer Name="Default" Sprite="aur_v7\card_war_h_9" /></Style><Style Name="Selected"><BrushLayer Name="Default" Sprite="aur_v7\card_war_h_9" /></Style><Style Name="Disabled"><BrushLayer Name="Default" Sprite="aur_v7\info_9" /></Style></Styles></Brush>
+</Brushes>
