@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "13CD66C4CCCA36215FEFEAEA69F62CAA9282C373B6768BC68A376F3C14FEB8B3",
-          "url": "13cd66c4_build.json"
+          "sha256": "9534CEC0D0E996157C4074217ED70078D4449184F151D0E04FFF7DA579F9BC89",
+          "url": "9534cec0_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 6007351,
-          "sha256": "F582B063064B7848347D08DAF261A914BF89196E3270859D490ECF661F571720",
-          "url": "f582b063_studio-project.json"
+          "size": 6184261,
+          "sha256": "46C0EFA5ECEC1D05D7991FBD818AC88ED33AC38DEFD2B544D87A61851880E79C",
+          "url": "46c0efa5_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 4666880,
-          "sha256": "F37D807BAB120C8EB17DD4850E28C0D8ED5E4A51729E4C3377F5F431F8B477FF",
-          "url": "f37d807b_Aurelion.Core.dll"
+          "size": 4852736,
+          "sha256": "580110C0AFC5886764B63712321040BDA9A9E4FD123DD0B69E7E0D0CE6722D08",
+          "url": "580110c0_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -786,6 +786,18 @@
           "size": 4706,
           "sha256": "317C2A856AB6587A0614F29A1C219669B82D28E33968B0D5EED91628A18EF758",
           "url": "317c2a85_AurelionArmor.xml"
+        },
+        {
+          "path": "GUI/Prefabs/AurelionAuction.xml",
+          "size": 40654,
+          "sha256": "92104CC6D3CE3FCEDA4E3737AF4B231B01E3C496F6940C0862CC3BA9A0813DF3",
+          "url": "92104cc6_AurelionAuction.xml"
+        },
+        {
+          "path": "GUI/Prefabs/AurelionAuctionEn.xml",
+          "size": 41910,
+          "sha256": "4F6F89324FCABE4EDB2C69C533B2A3C18DC1C262BF050173142AEEB93E4493CB",
+          "url": "4f6f8932_AurelionAuctionEn.xml"
         },
         {
           "path": "GUI/Prefabs/AurelionBanner.xml",
