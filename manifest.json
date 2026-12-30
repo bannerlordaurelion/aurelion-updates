@@ -5,7 +5,7 @@
     "host": "185.132.133.85",
     "port": 4200
   },
-  "gameVersion": "v1.5.7",
+  "gameVersion": "v1.5.8",
   "baseUrl": "",
   "statusUrl": "http://185.132.133.85:4201/status",
   "links": {
