@@ -13,9 +13,9 @@
     "website": ""
   },
   "launcher": {
-    "version": "1.4.1",
-    "url": "BannerlordAurelion-1.4.1.exe",
-    "sha256": "179DC34CAAED277F4E3496E3EEFCCE01709573D90D5DC706A792193CE749CC5F"
+    "version": "1.4.2",
+    "url": "BannerlordAurelion-1.4.2.exe",
+    "sha256": "40C67B9F1B001961854BCECB38FF330EE7292D70A90023D2D9765DD9B94ADFAB"
   },
   "cleanExtraFiles": true,
   "modules": [
