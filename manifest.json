@@ -28,8 +28,8 @@
         {
           "path": "aurelion/build.json",
           "size": 77,
-          "sha256": "268B4D076C60A79A4988E403D17BDF86D5D1700DFF37629BF5B14A479B12E4D6",
-          "url": "268b4d07_build.json"
+          "sha256": "BA618F608D30EA821F328878B024A199DBB38D502A392C50786C3AD5CFEA6D88",
+          "url": "ba618f60_build.json"
         },
         {
           "path": "aurelion/prices.json",
@@ -51,9 +51,9 @@
         },
         {
           "path": "aurelion/studio-project.json",
-          "size": 6336538,
-          "sha256": "461B59B36807DC919E0F28835C9FD6EB957889D64087BF3437FD5B418E166815",
-          "url": "461b59b3_studio-project.json"
+          "size": 6335978,
+          "sha256": "73E757095677A713A72C0BCD32014F3D4829881E8DDC6FB9775EC80DF28185F6",
+          "url": "73e75709_studio-project.json"
         },
         {
           "path": "aurelion/update-server.ps1",
@@ -69,9 +69,9 @@
         },
         {
           "path": "bin/Win64_Shipping_Client/Aurelion.Core.dll",
-          "size": 4915712,
-          "sha256": "E2A5291546C7DC42316A46D23E878A35F9D89EB8D97AA63B23CF474D55B4177A",
-          "url": "e2a52915_Aurelion.Core.dll"
+          "size": 4915200,
+          "sha256": "7227137DA6676601479622DDEF4A185AAD760D2294AB6B09E22F908C9216B0BE",
+          "url": "7227137d_Aurelion.Core.dll"
         },
         {
           "path": "bin/Win64_Shipping_Client/Autofac.dll",
@@ -843,15 +843,15 @@
         },
         {
           "path": "GUI/Prefabs/AurelionRealm.xml",
-          "size": 140415,
-          "sha256": "CD1A2FED4AC034051933FFCD4BAB997F1070F3016532C8BCDEF146C13C2D538E",
-          "url": "cd1a2fed_AurelionRealm.xml"
+          "size": 137745,
+          "sha256": "A7B7F81DAE3F99692BB66261172F7DDE3D9B906CB413659455E816E0697590A0",
+          "url": "a7b7f81d_AurelionRealm.xml"
         },
         {
           "path": "GUI/Prefabs/AurelionRealmEn.xml",
-          "size": 140415,
-          "sha256": "CD1A2FED4AC034051933FFCD4BAB997F1070F3016532C8BCDEF146C13C2D538E",
-          "url": "cd1a2fed_AurelionRealmEn.xml"
+          "size": 137745,
+          "sha256": "A7B7F81DAE3F99692BB66261172F7DDE3D9B906CB413659455E816E0697590A0",
+          "url": "a7b7f81d_AurelionRealmEn.xml"
         },
         {
           "path": "GUI/Prefabs/AurelionShadow.xml",
